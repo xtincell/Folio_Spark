@@ -17,11 +17,11 @@ export const SELECTED_PROJECTS: ProjectReading[] = [
     slug: 'friesland-campina',
     reason: { fr: 'Tenir une marque à travers des moments de vie différents.', en: 'Keeping a brand recognisable across different moments in life.' },
     title: { fr: 'Changer de scène. Garder la marque.', en: 'A different scene. The same brand.' },
-    challenge: { fr: 'Le partage en famille et la performance sportive ne racontent pas la même chose. Les deux visuels doivent pourtant se lire comme du Bonnet Rouge.', en: 'Family time and sports performance tell different stories. Both visuals still need to read as Bonnet Rouge.' },
-    choice: { fr: 'La scène et l’accroche changent. Le logo en haut à gauche, la boîte mise en avant et la vague rouge et jaune en pied gardent leur place. Ces repères relient les créations sans répéter la même image.', en: 'The scene and headline change. The logo at the top left, the prominent tin and the red-and-yellow wave at the bottom keep their place. These cues connect the pieces without repeating the same image.' },
+    challenge: { fr: 'Le partage en famille et la rentrée scolaire ne racontent pas la même chose. Les deux visuels doivent pourtant se lire comme du Bonnet Rouge.', en: 'Family time and going back to school tell different stories. Both visuals still need to read as Bonnet Rouge.' },
+    choice: { fr: 'La scène et l’accroche changent. Le logo en haut à gauche, les boîtes mises en avant et la vague rouge et jaune en pied gardent leur place. Ces repères relient les créations sans répéter la même image.', en: 'The scene and headline change. The logo at the top left, the prominent tins and the red-and-yellow wave at the bottom keep their place. These cues connect the pieces without repeating the same image.' },
     evidence: [
-      { src: '/work/cases/friesland-campina/02.webp', caption: { fr: 'Le partage : la famille et le lait occupent la scène.', en: 'Sharing: family and milk take centre stage.' } },
-      { src: '/work/cases/friesland-campina/03.webp', caption: { fr: 'La performance : les mêmes repères de marque dans un autre contexte.', en: 'Performance: the same brand cues in a different setting.' } },
+      { src: '/work/cases/friesland-campina/03.webp', caption: { fr: 'Journée mondiale du lait : la famille et le lait occupent la scène.', en: 'World Milk Day: family and milk take centre stage.' } },
+      { src: '/work/cases/friesland-campina/04.webp', caption: { fr: 'Rentrée scolaire : les mêmes repères de marque dans un autre contexte.', en: 'Back to school: the same brand cues in a different setting.' } },
     ],
   },
   {

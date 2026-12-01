@@ -13,7 +13,7 @@ const scenes = [
  {id:'direction',fr:'La direction',en:'The direction',title:['Faire tenir','l’ensemble.'],english:['Make it all','come together.'],body:'Une idée, une équipe, des images. Trouver le fil et l’emmener jusqu’au bout.',bodyEn:'An idea, a team, images. Find the thread and follow it through.',href:'/work',cta:'Voir les projets',ctaEn:'See the projects'},
  {id:'fabrique',fr:'La fabrique',en:'The making',title:['Fabriquer','ce qui manque.'],english:['Make','what’s missing.'],body:'Parfois, la pièce qui manque est un outil. Alors je le construis.',bodyEn:'Sometimes the missing piece is a tool. So I build it.',href:'#fabrique',cta:'Explorer la fabrique',ctaEn:'Explore the making'},
 ] as const;
-const thumbs=['/work/galerie-pixieset/03-lydol-portrait.jpg','/work/cases/friesland-campina/02.webp','/studio/la-barre.svg'];
+const thumbs=['/work/galerie-pixieset/03-lydol-portrait.jpg','/work/cases/friesland-campina/03.webp','/work/cases/la-barre/hero.webp'];
 export function MagazineHero(){
  const {lang}=useLang(), fr=lang==='fr';
  const [index,setIndex]=useState(0), [paused,setPaused]=useState(false),[offscreen,setOffscreen]=useState(false);
@@ -50,8 +50,8 @@ export function MagazineHero(){
     <Link className={s.cta} href={scene.href}>{fr?scene.cta:scene.ctaEn}<span aria-hidden="true">↗</span></Link>
    </motion.div></AnimatePresence>
    <div className={s.photoStory} aria-hidden={scene.id!=='regard'} data-visible={scene.id==='regard'}><img src="/work/galerie-pixieset/03-lydol-portrait.jpg" alt={fr?'Lydol sur scène, photographie par Alexandre Djengue':'Lydol on stage, photographed by Alexandre Djengue'}/><small>LYDOL · LE REGARD</small></div>
-   <div className={s.campaign} aria-hidden={scene.id!=='direction'} data-visible={scene.id==='direction'}><img src="/work/cases/friesland-campina/02.webp" alt={fr?'Campagne Bonnet Rouge — création avec MATANGA':'Bonnet Rouge campaign — artwork with MATANGA'}/><small>BONNET ROUGE / MATANGA</small></div>
-   <div className={s.character}><MagazineCharacter pose={scene.id as Pose} paused={paused||offscreen} board={<div className={s.board}><div><span>LA FABRIQUE</span><b>La Barre.</b><p>{fr?'Donner une direction. Garder le fil.':'Set a direction. Keep the thread.'}</p></div><img src="/studio/la-barre.svg" alt=""/><small>{fr?'Schéma conceptuel · outil en construction':'Conceptual diagram · work in progress'}</small></div>}/></div>
+   <div className={s.campaign} aria-hidden={scene.id!=='direction'} data-visible={scene.id==='direction'}><img src="/work/cases/friesland-campina/03.webp" alt={fr?'Campagne Bonnet Rouge — création avec MATANGA':'Bonnet Rouge campaign — artwork with MATANGA'}/><small>BONNET ROUGE / MATANGA</small></div>
+   <div className={s.character}><MagazineCharacter pose={scene.id as Pose} paused={paused||offscreen} board={<div className={s.board}><div><span>LA FABRIQUE</span><b>La Barre.</b><p>{fr?'Donner une direction. Garder le fil.':'Set a direction. Keep the thread.'}</p></div><img src="/work/cases/la-barre/hero.webp" alt=""/><small>{fr?'Capture · la galerie des campagnes':'Screenshot · the campaign gallery'}</small></div>}/></div>
   </div>
   <div className={s.bottom}>
    <div className={s.chapters}>{scenes.slice(1).map((item,i)=><button type="button" key={item.id} onClick={()=>go(i+1)} aria-pressed={index===i+1} aria-label={`${fr?'Afficher':'Show'} ${fr?item.fr:item.en}`}><img src={thumbs[i]} alt=""/><span><small>0{i+1} /</small>{fr?item.fr:item.en}<i aria-hidden="true">↗</i></span></button>)}</div>

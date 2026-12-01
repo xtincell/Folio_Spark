@@ -54,7 +54,7 @@ Contradictions entre sources ou hypothèses de rattachement. Une fois tranché :
 - [La Fusée — Creative Industry OS](projets/la-fusee.md)
   - Rattachement de BrandForge (2025, privé, sans description) à la lignée La Fusée : hypothèse à confirmer.
   - Ordre et rôle exact de chaque version à confirmer.
-- [La Pasta — Saisons & Mighty](projets/lapasta.md)
+- [La Pasta — Pasta First et nouveau look](projets/lapasta.md)
   - Passage par MATANGA Agency déduit du portefeuille de l’agence : à confirmer.
 - [Locko — shooting ou tournage en combinaison orange](projets/evt-2021-07-26-locko-shooting-ou-tournage-en-combinaison-orange.md)
   - Fiabilité selon les notes de rangement : déduit.
@@ -752,7 +752,7 @@ Fiches créées automatiquement, à rédiger (contexte, rôle, démarche, résul
 - [L&J Décor](organisations/l-j-decor.md)
 - [L&J Décor — travaux](projets/l-j-decor-travaux.md)
 - [La Fusée — Blueprint](projets/la-fusee-blueprint.md)
-- [La Vache qui rit — Merch « For Good »](projets/la-vache-qui-rit.md)
+- [La Vache qui rit — For Good et rentrées scolaires](projets/la-vache-qui-rit.md)
 - [Lana](organisations/lana.md)
 - [Lana — travaux](projets/lana-travaux.md)
 - [Le Passionné — logo](projets/logo-le-passionne.md)
@@ -813,7 +813,7 @@ Fiches créées automatiquement, à rédiger (contexte, rôle, démarche, résul
 - [Nomad Soul](organisations/nomad-soul.md)
 - [Nomad Soul — travaux](projets/nomad-soul-travaux.md)
 - [NSIA Assurances](organisations/nsia-assurances.md)
-- [NSIA Tontines — Campagne assurance](projets/nsia.md)
+- [NSIA Tontines & Voyages — campagnes 2026](projets/nsia.md)
 - [NYAMA](organisations/nyama.md)
 - [NYAMA — travaux](projets/nyama-travaux.md)
 - [Oasis Art](organisations/oasis-art.md)
@@ -890,7 +890,7 @@ Fiches créées automatiquement, à rédiger (contexte, rôle, démarche, résul
 - [ToukyCon](organisations/toukycon.md)
 - [ToukyCon — travaux](projets/toukycon-travaux.md)
 - [Tradex](organisations/tradex.md)
-- [Tradex 2T — « Moto no di fail »](projets/tradex.md)
+- [Tradex — lubrifiants, 25 ans et activations](projets/tradex.md)
 - [Tu tires je tiens](projets/tu-tires-je-tiens.md)
 - [U'TAM Complexe](organisations/u-tam-complexe.md)
 - [U'TAM Complexe — travaux](projets/u-tam-complexe-travaux.md)

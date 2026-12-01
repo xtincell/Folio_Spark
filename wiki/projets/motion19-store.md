@@ -52,6 +52,7 @@ Une série de visuels pour présenter caméras, objectifs, drones et kits : anno
 <a href="../../public/work/cases/motion19-store/05.webp"><img src="../../public/work/cases/motion19-store/05.webp" alt="MOTION19 — Boutique audiovisuelle" width="240"></a>
 <a href="../../public/work/cases/motion19-store/06.webp"><img src="../../public/work/cases/motion19-store/06.webp" alt="MOTION19 — Boutique audiovisuelle" width="240"></a>
 <a href="../../public/work/cases/motion19-store/07.webp"><img src="../../public/work/cases/motion19-store/07.webp" alt="MOTION19 — Boutique audiovisuelle" width="240"></a>
+<a href="../../public/work/cases/motion19-store/08.webp"><img src="../../public/work/cases/motion19-store/08.webp" alt="MOTION19 — Boutique audiovisuelle" width="240"></a>
 <!-- /wiki:galerie -->
 
 ## Preuves et médias

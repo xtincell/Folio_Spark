@@ -34,7 +34,7 @@ _À documenter._
 ## Galerie
 
 <!-- wiki:galerie -->
-<a href="../projets/friesland-campina.md"><img src="../../public/work/cases/friesland-campina/hero.webp" alt="Peak & Bonnet Rouge — Campagnes saisonnières" width="240"></a>
+<a href="../projets/friesland-campina.md"><img src="../../public/work/cases/friesland-campina/hero.webp" alt="Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières" width="240"></a>
 <!-- /wiki:galerie -->
 
 ## Archives de travail
@@ -64,11 +64,11 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 
 <!-- wiki:projets -->
 - **2025** — [Bonnet Rouge — « Puissance Lactée » (TCG)](../projets/tcg-bonnet-rouge.md)
-- **2025–2026** — [Peak & Bonnet Rouge — Campagnes saisonnières](../projets/friesland-campina.md)
+- **2025–2026** — [Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières](../projets/friesland-campina.md)
 <!-- /wiki:projets -->
 
 
 <!-- wiki:liens-entrants -->
 ---
-**Pages liées** : [Bonnet Rouge — « Puissance Lactée » (TCG)](../projets/tcg-bonnet-rouge.md) · [Peak & Bonnet Rouge — Campagnes saisonnières](../projets/friesland-campina.md)
+**Pages liées** : [Bonnet Rouge — « Puissance Lactée » (TCG)](../projets/tcg-bonnet-rouge.md) · [Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières](../projets/friesland-campina.md)
 <!-- /wiki:liens-entrants -->

@@ -188,7 +188,7 @@ export function StudioHome() {
               </a>
               <a href="#direction">
                 <Image
-                  src="/work/cases/friesland-campina/02.webp"
+                  src="/work/cases/friesland-campina/03.webp"
                   alt={L(
                     "Création Bonnet Rouge avec MATANGA",
                     "Bonnet Rouge artwork with MATANGA",
@@ -203,10 +203,10 @@ export function StudioHome() {
               </a>
               <a href="#fabrique">
                 <Image
-                  src="/studio/la-barre.svg"
+                  src="/work/cases/la-barre/hero.webp"
                   alt={L(
-                    "La Barre, schéma conceptuel d’un outil de direction créative",
-                    "La Barre, conceptual diagram of a creative direction tool",
+                    "La Barre, la galerie des campagnes : capture de l’outil",
+                    "La Barre, the campaign gallery: screenshot of the tool",
                   )}
                   width={1600}
                   height={1000}
@@ -403,7 +403,7 @@ export function StudioHome() {
                   sizes="(max-width: 680px) 92vw, 43vw"
                 />
                 <Image
-                  src="/work/cases/friesland-campina/02.webp"
+                  src="/work/cases/friesland-campina/03.webp"
                   alt={L(
                     "Visuel Bonnet Rouge, Chez nous tout le monde aime le lait",
                     "Bonnet Rouge key visual, Chez nous tout le monde aime le lait",
@@ -564,10 +564,10 @@ export function StudioHome() {
                   className={`${s.makingImage} ${s.diagram}`}
                 >
                   <Image
-                    src="/studio/la-barre.svg"
+                    src="/work/cases/la-barre/hero.webp"
                     alt={L(
-                      "Schéma conceptuel de La Barre : du brief à la revue et à la livraison",
-                      "Conceptual diagram of La Barre: from brief to review and delivery",
+                      "La Barre : la galerie des campagnes, capture de l’outil",
+                      "La Barre: the campaign gallery, screenshot of the tool",
                     )}
                     width={1600}
                     height={1000}
@@ -589,8 +589,8 @@ export function StudioHome() {
                 </p>
                 <p className={s.credit}>
                   {L(
-                    "Conception produit · UX/UI · Développement assisté par IA. Schéma conceptuel.",
-                    "Product design · UX/UI · AI-assisted development. Conceptual diagram.",
+                    "Conception produit · UX/UI · Développement assisté par IA. Capture de l’outil.",
+                    "Product design · UX/UI · AI-assisted development. Screenshot of the tool.",
                   )}
                 </p>
                 <details className={s.scope}>

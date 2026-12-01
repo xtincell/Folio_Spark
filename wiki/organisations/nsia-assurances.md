@@ -45,11 +45,11 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 ## Projets
 
 <!-- wiki:projets -->
-- **2026** — [NSIA Tontines — Campagne assurance](../projets/nsia.md)
+- **2026** — [NSIA Tontines & Voyages — campagnes 2026](../projets/nsia.md)
 <!-- /wiki:projets -->
 
 
 <!-- wiki:liens-entrants -->
 ---
-**Pages liées** : [NSIA Tontines — Campagne assurance](../projets/nsia.md)
+**Pages liées** : [NSIA Tontines & Voyages — campagnes 2026](../projets/nsia.md)
 <!-- /wiki:liens-entrants -->

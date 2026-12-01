@@ -10,7 +10,7 @@ verifier: ["Delys est rattaché au Groupe Cadyst par déduction (dossier médias
 # Groupe Cadyst
 
 <!-- wiki:infobox -->
-![Groupe Cadyst](../../public/work/cases/delys/hero.webp)
+![Groupe Cadyst](../../public/work/cases/robuste-packaging/hero.webp)
 
 | Groupe Cadyst | |
 | --- | --- |
@@ -37,10 +37,10 @@ _À documenter._
 ## Galerie
 
 <!-- wiki:galerie -->
-<a href="../projets/robuste-packaging.md"><img src="../../public/work/cases/robuste-packaging/hero.webp" alt="Robuste — Packaging aliments" width="240"></a>
-<a href="../projets/amigo.md"><img src="../../public/work/cases/amigo/hero.webp" alt="Amigo — Boulangerie & beignets" width="240"></a>
+<a href="../projets/amigo.md"><img src="../../public/work/cases/amigo/hero.webp" alt="Amigo — farine Spécial Beignets et mascottes" width="240"></a>
 <a href="../projets/enseigne.md"><img src="../../public/work/cases/enseigne/hero.webp" alt="Cadyst Farming — Enseigne" width="240"></a>
-<a href="../projets/cadyst-grain.md"><img src="../../public/work/cases/cadyst-grain/hero.webp" alt="Cadyst Grain — Mascotte « Maître Tondo »" width="240"></a>
+<a href="../projets/cadyst-grain.md"><img src="../../public/work/cases/cadyst-grain/hero.webp" alt="Cadyst Grain — farines, jeux et temps forts" width="240"></a>
+<a href="../projets/delys.md"><img src="../../public/work/cases/delys/hero.webp" alt="Delys & Barka — fête des parents et Noël 2025" width="240"></a>
 <a href="../projets/robuste.md"><img src="../../public/work/cases/robuste/hero.webp" alt="Robuste — Aliments pour bétail" width="240"></a>
 <!-- /wiki:galerie -->
 
@@ -75,16 +75,16 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 ## Projets
 
 <!-- wiki:projets -->
-- **2026** — [Delys — Saint-Valentin](../projets/delys.md)
 - **2026** — [Robuste — Packaging aliments](../projets/robuste-packaging.md)
-- **2025** — [Amigo — Boulangerie & beignets](../projets/amigo.md)
+- **2025–2026** — [Amigo — farine Spécial Beignets et mascottes](../projets/amigo.md)
 - **2025** — [Cadyst Farming — Enseigne](../projets/enseigne.md)
-- **2025** — [Cadyst Grain — Mascotte « Maître Tondo »](../projets/cadyst-grain.md)
+- **2025–2026** — [Cadyst Grain — farines, jeux et temps forts](../projets/cadyst-grain.md)
+- **2025** — [Delys & Barka — fête des parents et Noël 2025](../projets/delys.md)
 - **2025** — [Robuste — Aliments pour bétail](../projets/robuste.md)
 <!-- /wiki:projets -->
 
 
 <!-- wiki:liens-entrants -->
 ---
-**Pages liées** : [Amigo — Boulangerie & beignets](../projets/amigo.md) · [Cadyst Farming — Enseigne](../projets/enseigne.md) · [Cadyst Grain — Mascotte « Maître Tondo »](../projets/cadyst-grain.md) · [Delys — Saint-Valentin](../projets/delys.md) · [Robuste — Aliments pour bétail](../projets/robuste.md) · [Robuste — Packaging aliments](../projets/robuste-packaging.md)
+**Pages liées** : [Amigo — farine Spécial Beignets et mascottes](../projets/amigo.md) · [Cadyst Farming — Enseigne](../projets/enseigne.md) · [Cadyst Grain — farines, jeux et temps forts](../projets/cadyst-grain.md) · [Delys & Barka — fête des parents et Noël 2025](../projets/delys.md) · [Robuste — Aliments pour bétail](../projets/robuste.md) · [Robuste — Packaging aliments](../projets/robuste-packaging.md)
 <!-- /wiki:liens-entrants -->

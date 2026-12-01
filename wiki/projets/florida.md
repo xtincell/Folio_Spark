@@ -6,6 +6,7 @@ casquette: "direction-artistique"
 debut: 2025
 fin: 2025
 client: "sofavinc"
+chaine: ["matanga-agency"]
 disciplines: ["KV-OOH","social","branding"]
 folio: "/work/florida"
 medias: ["public/work/cases/florida"]
@@ -20,6 +21,7 @@ etat: "ebauche"
 | Florida — Vin pétillant | |
 | --- | --- |
 | Client | [SoFaVinC](../organisations/sofavinc.md) |
+| Via | [MATANGA Agency](../organisations/matanga-agency.md) |
 | Période | 2025 |
 | Casquette | Direction créative & artistique |
 | Catégorie | Campagne |
@@ -28,7 +30,7 @@ etat: "ebauche"
 | État de la fiche | Ébauche |
 <!-- /wiki:infobox -->
 
-**Florida — Vin pétillant** est une campagne réalisée pour [SoFaVinC](../organisations/sofavinc.md) (2025).
+**Florida — Vin pétillant** est une campagne réalisée pour [SoFaVinC](../organisations/sofavinc.md), via [MATANGA Agency](../organisations/matanga-agency.md) (2025).
 
 ## Contexte
 

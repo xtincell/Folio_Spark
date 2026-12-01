@@ -1,5 +1,12 @@
 [
-  {"slug": "la-barre", "hero": "/studio/la-barre.svg", "gallery": []},
+  {
+    "slug": "la-barre",
+    "hero": "/work/cases/la-barre/hero.webp",
+    "gallery": [
+      "/work/cases/la-barre/02.webp",
+      "/work/cases/la-barre/03.webp"
+    ]
+  },
   {
     "slug": "friesland-campina",
     "hero": "/work/cases/friesland-campina/hero.webp",
@@ -11,7 +18,12 @@
       "/work/cases/friesland-campina/05.webp",
       "/work/cases/friesland-campina/06.webp",
       "/work/cases/friesland-campina/07.webp",
-      "/work/cases/friesland-campina/08.webp"
+      "/work/cases/friesland-campina/08.webp",
+      "/work/cases/friesland-campina/09.webp",
+      "/work/cases/friesland-campina/10.webp",
+      "/work/cases/friesland-campina/11.webp",
+      "/work/cases/friesland-campina/12.webp",
+      "/work/cases/friesland-campina/13.webp"
     ]
   },
   {
@@ -20,7 +32,13 @@
     "gallery": [
       "/work/cases/ecobank/01.webp",
       "/work/cases/ecobank/02.webp",
-      "/work/cases/ecobank/03.webp"
+      "/work/cases/ecobank/03.webp",
+      "/work/cases/ecobank/04.webp",
+      "/work/cases/ecobank/05.webp",
+      "/work/cases/ecobank/06.webp",
+      "/work/cases/ecobank/07.webp",
+      "/work/cases/ecobank/08.webp",
+      "/work/cases/ecobank/09.webp"
     ]
   },
   {
@@ -30,7 +48,10 @@
       "/work/cases/nsia/01.webp",
       "/work/cases/nsia/02.webp",
       "/work/cases/nsia/03.webp",
-      "/work/cases/nsia/04.webp"
+      "/work/cases/nsia/04.webp",
+      "/work/cases/nsia/05.webp",
+      "/work/cases/nsia/06.webp",
+      "/work/cases/nsia/07.webp"
     ]
   },
   {
@@ -38,7 +59,11 @@
     "hero": "/work/cases/la-vache-qui-rit/hero.webp",
     "gallery": [
       "/work/cases/la-vache-qui-rit/01.webp",
-      "/work/cases/la-vache-qui-rit/02.webp"
+      "/work/cases/la-vache-qui-rit/02.webp",
+      "/work/cases/la-vache-qui-rit/03.webp",
+      "/work/cases/la-vache-qui-rit/04.webp",
+      "/work/cases/la-vache-qui-rit/05.webp",
+      "/work/cases/la-vache-qui-rit/06.webp"
     ]
   },
   {
@@ -49,14 +74,24 @@
       "/work/cases/lapasta/02.webp",
       "/work/cases/lapasta/03.webp",
       "/work/cases/lapasta/04.webp",
-      "/work/cases/lapasta/05.webp"
+      "/work/cases/lapasta/05.webp",
+      "/work/cases/lapasta/06.webp",
+      "/work/cases/lapasta/07.webp",
+      "/work/cases/lapasta/08.webp",
+      "/work/cases/lapasta/09.webp",
+      "/work/cases/lapasta/10.webp"
     ]
   },
   {
     "slug": "cadyst-grain",
     "hero": "/work/cases/cadyst-grain/hero.webp",
     "gallery": [
-      "/work/cases/cadyst-grain/01.webp"
+      "/work/cases/cadyst-grain/01.webp",
+      "/work/cases/cadyst-grain/02.webp",
+      "/work/cases/cadyst-grain/03.webp",
+      "/work/cases/cadyst-grain/04.webp",
+      "/work/cases/cadyst-grain/05.webp",
+      "/work/cases/cadyst-grain/06.webp"
     ]
   },
   {
@@ -137,7 +172,8 @@
       "/work/cases/amigo/03.webp",
       "/work/cases/amigo/04.webp",
       "/work/cases/amigo/05.webp",
-      "/work/cases/amigo/06.webp"
+      "/work/cases/amigo/06.webp",
+      "/work/cases/amigo/07.webp"
     ]
   },
   {
@@ -147,7 +183,9 @@
       "/work/cases/tradex/01.webp",
       "/work/cases/tradex/02.webp",
       "/work/cases/tradex/03.webp",
-      "/work/cases/tradex/04.webp"
+      "/work/cases/tradex/04.webp",
+      "/work/cases/tradex/05.webp",
+      "/work/cases/tradex/06.webp"
     ]
   },
   {
@@ -160,14 +198,20 @@
       "/work/cases/spawt/04.webp",
       "/work/cases/spawt/05.webp",
       "/work/cases/spawt/06.webp",
-      "/work/cases/spawt/07.webp"
+      "/work/cases/spawt/07.webp",
+      "/work/cases/spawt/08.webp"
     ]
   },
   {
     "slug": "delys",
     "hero": "/work/cases/delys/hero.webp",
     "gallery": [
-      "/work/cases/delys/01.webp"
+      "/work/cases/delys/01.webp",
+      "/work/cases/delys/02.webp",
+      "/work/cases/delys/03.webp",
+      "/work/cases/delys/04.webp",
+      "/work/cases/delys/05.webp",
+      "/work/cases/delys/06.webp"
     ]
   },
   {
@@ -193,7 +237,8 @@
       "/work/cases/musina-festival/02.webp",
       "/work/cases/musina-festival/03.webp",
       "/work/cases/musina-festival/04.webp",
-      "/work/cases/musina-festival/05.webp"
+      "/work/cases/musina-festival/05.webp",
+      "/work/cases/musina-festival/06.webp"
     ]
   },
   {
@@ -237,7 +282,8 @@
       "/work/cases/motion19-store/04.webp",
       "/work/cases/motion19-store/05.webp",
       "/work/cases/motion19-store/06.webp",
-      "/work/cases/motion19-store/07.webp"
+      "/work/cases/motion19-store/07.webp",
+      "/work/cases/motion19-store/08.webp"
     ]
   },
   {
