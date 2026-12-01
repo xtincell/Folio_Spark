@@ -27,7 +27,7 @@ _À documenter._
 ## Projets
 
 <!-- wiki:projets -->
-- **2025** — [Frutas — Jus de fruits](../projets/frutas.md)
+- **2026** — [Frutas — Jus de fruits](../projets/frutas.md)
 <!-- /wiki:projets -->
 
 

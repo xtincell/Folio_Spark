@@ -27,7 +27,7 @@ _À documenter._
 ## Projets
 
 <!-- wiki:projets -->
-- **2025** — [Villa Corso — Élevage Cane Corso](../projets/villa-corso.md)
+- **2026** — [Villa Corso — Élevage Cane Corso](../projets/villa-corso.md)
 <!-- /wiki:projets -->
 
 

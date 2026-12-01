@@ -3,9 +3,10 @@ type: "projet"
 titre: "Frutas — Jus de fruits"
 categorie: "campagne"
 casquette: "direction-artistique"
-debut: 2025
-fin: 2025
+debut: 2026
+fin: 2026
 client: "frutas"
+chaine: ["matanga-agency"]
 disciplines: ["photography","social","KV-OOH"]
 folio: "/work/frutas"
 medias: ["public/work/cases/frutas"]
@@ -20,7 +21,8 @@ etat: "ebauche"
 | Frutas — Jus de fruits | |
 | --- | --- |
 | Client | [Frutas](../organisations/frutas.md) |
-| Période | 2025 |
+| Via | [MATANGA Agency](../organisations/matanga-agency.md) |
+| Période | 2026 |
 | Casquette | Direction créative & artistique |
 | Catégorie | Campagne |
 | Disciplines | photography · social · KV-OOH |
@@ -28,7 +30,7 @@ etat: "ebauche"
 | État de la fiche | Ébauche |
 <!-- /wiki:infobox -->
 
-**Frutas — Jus de fruits** est une campagne réalisée pour [Frutas](../organisations/frutas.md) (2025).
+**Frutas — Jus de fruits** est une campagne réalisée pour [Frutas](../organisations/frutas.md), via [MATANGA Agency](../organisations/matanga-agency.md) (2026).
 
 ## Contexte
 

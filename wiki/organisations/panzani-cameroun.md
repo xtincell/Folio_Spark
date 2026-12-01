@@ -33,11 +33,11 @@ _À documenter._
 ## Projets
 
 <!-- wiki:projets -->
-- **2025–2026** — [La Pasta — Saisons & Mighty](../projets/lapasta.md)
+- **2025–2026** — [La Pasta — Pasta First et nouveau look](../projets/lapasta.md)
 <!-- /wiki:projets -->
 
 
 <!-- wiki:liens-entrants -->
 ---
-**Pages liées** : [La Pasta — Saisons & Mighty](../projets/lapasta.md)
+**Pages liées** : [La Pasta — Pasta First et nouveau look](../projets/lapasta.md)
 <!-- /wiki:liens-entrants -->

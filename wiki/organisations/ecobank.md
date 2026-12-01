@@ -46,11 +46,11 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 ## Projets
 
 <!-- wiki:projets -->
-- **2026** — [Ecobank — 40 ans & ellever](../projets/ecobank.md)
+- **2025–2026** — [Ecobank — 40 ans, temps forts et prise de parole](../projets/ecobank.md)
 <!-- /wiki:projets -->
 
 
 <!-- wiki:liens-entrants -->
 ---
-**Pages liées** : [Ecobank — 40 ans & ellever](../projets/ecobank.md)
+**Pages liées** : [Ecobank — 40 ans, temps forts et prise de parole](../projets/ecobank.md)
 <!-- /wiki:liens-entrants -->

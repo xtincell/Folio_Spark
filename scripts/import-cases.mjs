@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
  * import-cases.mjs — importe + compresse les visuels des dossiers source
- * (~/Downloads/Mes travaux) vers public/work/cases/<slug>/ en WebP responsive.
+ * (« Mes travaux », rangé depuis le 13/10/2026 dans Work 2026/08 A TRIER) vers
+ * public/work/cases/<slug>/ en WebP responsive.
  *
  * Piloté par scripts/cases.config.json :
  *   [{ "slug": "...", "source": "<dossier dans SRC_ROOT>",
@@ -11,6 +12,12 @@
  * - files[i]  → NN.webp   (max 1600px, q≈80), NN = 01,02,...
  * - EXIF strippé, agrandissement interdit.
  * - PSD/TIFF : convertis en PNG via `sips` puis recompressés.
+ *
+ * Chemins : un nom simple est lu dans SRC_ROOT/<source>. Un chemin absolu ou
+ * commençant par « ~/ » est lu tel quel — c'est ainsi que les cases pro pointent
+ * vers le canon La Barre (~/MATANGA TRACKING/DOSSIER PROJETS — XTINCELL/…).
+ * Avec --only, le manifeste existant est complété, pas remplacé, et les
+ * NN.webp devenus orphelins du case réimporté sont retirés.
  *
  * Usage:  node scripts/import-cases.mjs [--only slug1,slug2] [--dry]
  */
@@ -22,7 +29,7 @@ import { promisify } from 'node:util';
 
 const execFileP = promisify(execFile);
 const ROOT = process.cwd();
-const SRC_ROOT = '/Users/imacmatanga1/Downloads/Mes travaux';
+const SRC_ROOT = path.join(os.homedir(), 'Downloads/Work 2026/08 A TRIER/Dossiers/Mes travaux');
 const DEST_ROOT = path.join(ROOT, 'public/work/cases');
 const CONFIG = path.join(ROOT, 'scripts/cases.spec.json');
 
@@ -52,6 +59,12 @@ async function toPngViaSips(srcPath) {
   const tmp = path.join(os.tmpdir(), `xc-${Date.now()}-${Math.abs(hashStr(srcPath))}.png`);
   await execFileP('sips', ['-s', 'format', 'png', srcPath, '--out', tmp]);
   return tmp;
+}
+/** Résout un fichier de la spec : absolu, « ~/… » ou relatif au dossier source. */
+function resolveSrc(srcDir, f) {
+  if (f.startsWith('~/')) return path.join(os.homedir(), f.slice(2));
+  if (path.isAbsolute(f)) return f;
+  return path.join(srcDir, f);
 }
 function hashStr(s) {
   let h = 0;
@@ -92,6 +105,9 @@ async function run() {
 
   for (const c of cases) {
     if (ONLY && !ONLY.includes(c.slug)) continue;
+    // Les cases « capture » (La Barre) ont des visuels produits à part :
+    // l'import ne les touche pas, le manifeste garde leur entrée.
+    if (c.capture) continue;
     const srcDir = path.join(SRC_ROOT, c.source);
     const destDir = path.join(DEST_ROOT, c.slug);
     if (!DRY) await fs.mkdir(destDir, { recursive: true });
@@ -101,7 +117,7 @@ async function run() {
     let heroOut = null;
     const heroName = c.heroFile || c.hero;
     if (heroName) {
-      const heroSrc = path.join(srcDir, heroName);
+      const heroSrc = resolveSrc(srcDir, heroName);
       try {
         await fs.access(heroSrc);
         heroOut = path.join(destDir, sharp ? 'hero.webp' : 'hero.jpg');
@@ -116,7 +132,7 @@ async function run() {
     let i = 0;
     const galleryOut = [];
     for (const f of c.files || []) {
-      const fsrc = path.join(srcDir, f);
+      const fsrc = resolveSrc(srcDir, f);
       try {
         await fs.access(fsrc);
         if (!isRaster(f) && !needsSips(f)) {
@@ -132,6 +148,16 @@ async function run() {
         console.warn(`   ⚠ manquant: ${f} (${e.code || e.message})`);
       }
     }
+    // Retire les NN.webp/jpg d'un import précédent plus long (orphelins).
+    if (!DRY) {
+      for (const name of await fs.readdir(destDir)) {
+        const m = name.match(/^(\d{2})\.(webp|jpg)$/);
+        if (m && Number(m[1]) > i) {
+          await fs.rm(path.join(destDir, name));
+          console.log(`   ✕ orphelin retiré: ${name}`);
+        }
+      }
+    }
     summary.push({
       slug: c.slug,
       hero: heroOut ? `/work/cases/${c.slug}/${path.basename(heroOut)}` : null,
@@ -143,7 +169,15 @@ async function run() {
   if (!DRY) {
     const manifestPath = path.join(DEST_ROOT, '_manifest.json');
     await fs.mkdir(DEST_ROOT, { recursive: true });
-    await fs.writeFile(manifestPath, JSON.stringify(summary, null, 2));
+    // Complète le manifeste existant : un import partiel (--only) ne doit pas
+    // effacer les autres cases, sinon gen-cases les ignore.
+    let previous = [];
+    try { previous = JSON.parse(await fs.readFile(manifestPath, 'utf8')); } catch {}
+    const bySlug = new Map(previous.map((m) => [m.slug, m]));
+    for (const m of summary) bySlug.set(m.slug, m);
+    const order = cases.map((c) => c.slug);
+    const merged = [...bySlug.values()].sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
+    await fs.writeFile(manifestPath, JSON.stringify(merged, null, 2));
     console.log(`\n✓ Manifeste écrit: ${path.relative(ROOT, manifestPath)}`);
   }
   console.log('\n✓ Import terminé.');

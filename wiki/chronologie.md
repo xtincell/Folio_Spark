@@ -233,6 +233,7 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [916 Web Talk « Lust » — storyboard](projets/storyboard-916-web-talk.md) — 2024 · perso · Direction créative & artistique · _hors folio_
 - [Alte — travaux](projets/alte-travaux.md) — 2024 · Alte · Exécution · _hors folio_
 - [Atelier régional sur la pêche étrangère déstabilisante dans le golfe de Guinée](projets/evt-2024-05-07-atelier-regional-sur-la-peche-etrangere-destabilisante-da.md) — 2024 · AMMCO · Exécution · _hors folio_
+- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2024–2026 · BanaHealth · Exécution
 - [Brasseries du Cameroun — XXL & Top](projets/brasseries-du-cameroun.md) — 2024–2025 · Les Brasseries du Cameroun (SABC) · Direction créative & artistique
 - [Charadesign Challenge (2024)](projets/charadesign-challenge-2024.md) — 2024 · perso · Direction créative & artistique · _hors folio_
 - [CLR Sneakers — travaux](projets/clr-sneakers-travaux.md) — 2024 · CLR Sneakers · Exécution · _hors folio_
@@ -263,29 +264,29 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [AG Partners Cameroun — travaux](projets/ag-partners-cameroun-travaux.md) — 2025 · AG Partners Cameroun · Exécution · _hors folio_
 - [AGIP — « Kwatta Vibes » (pochette)](projets/cover-musical.md) — 2025 · AGIP · Direction créative & artistique
 - [Akwa Palace — vidéo publicitaire](projets/akwa-palace.md) — 2025 · Akwa Palace · Exécution
-- [Amigo — Boulangerie & beignets](projets/amigo.md) — 2025 · Groupe Cadyst · Direction créative & artistique
+- [Amigo — farine Spécial Beignets et mascottes](projets/amigo.md) — 2025–2026 · Groupe Cadyst · Direction créative & artistique
 - [Application de comptabilité (Tauri)](projets/compta-tauri.md) — 2025–… · perso · Exécution · _hors folio_
 - [Audrey Obey — travaux](projets/audrey-obey-travaux.md) — 2025 · Audrey Obey · Exécution · _hors folio_
 - [BAMS & BTP — Identité corporate](projets/bams-btp.md) — 2025 · BAMS & BTP · Direction créative & artistique
-- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2025 · BanaHealth · Exécution
 - [Bonnet Rouge — « Puissance Lactée » (TCG)](projets/tcg-bonnet-rouge.md) — 2025 · FrieslandCampina · Direction créative & artistique
 - [Business Event Solution — travaux](projets/business-event-solution-travaux.md) — 2025 · Business Event Solution · Exécution · _hors folio_
 - [Cadyst Farming — Enseigne](projets/enseigne.md) — 2025 · Groupe Cadyst · Exécution
-- [Cadyst Grain — Mascotte « Maître Tondo »](projets/cadyst-grain.md) — 2025 · Groupe Cadyst · Direction créative & artistique
+- [Cadyst Grain — farines, jeux et temps forts](projets/cadyst-grain.md) — 2025–2026 · Groupe Cadyst · Direction créative & artistique
 - [Captain Lion](projets/captain-lion.md) — 2025 · perso · Direction créative & artistique · _hors folio_
 - [CFAO Mobility Cameroon — travaux](projets/cfao-mobility-cameroon-travaux.md) — 2025 · CFAO Mobility Cameroon · Exécution · _hors folio_
 - [Charadesign — Personnages afro-fantastiques](projets/charadesign.md) — 2025 · perso · Direction créative & artistique
 - [Cosmos Boba — Bubble tea](projets/cosmo-boba.md) — 2025 · Cosmos Boba · Direction créative & artistique
 - [Darkroom](projets/darkroom.md) — 2025 · perso · Direction créative & artistique · _hors folio_
+- [Delys & Barka — fête des parents et Noël 2025](projets/delys.md) — 2025 · Groupe Cadyst · Direction créative & artistique
 - [Drikito — travaux](projets/drikito-travaux.md) — 2025 · Drikito · Exécution · _hors folio_
 - [Ear Rings Store by Lyly — travaux](projets/ear-rings-store-by-lyly-travaux.md) — 2025 · Ear Rings Store by Lyly · Exécution · _hors folio_
+- [Ecobank — 40 ans, temps forts et prise de parole](projets/ecobank.md) — 2025–2026 · Ecobank · Direction créative & artistique
 - [Ennovative Gaming (BETMOMO) — travaux](projets/ennovative-gaming-betmomo-travaux.md) — 2025 · Ennovative Gaming (BETMOMO) · Exécution · _hors folio_
 - [Faire-part — Suite mémorielle](projets/faire-part.md) — 2025 · Exécution
 - [Fantribe — travaux](projets/fantribe-travaux.md) — 2025–2026 · Fantribe · Exécution · _hors folio_
 - [FECIAC — travaux](projets/feciac-travaux.md) — 2025 · FECIAC · Exécution · _hors folio_
 - [Florida — Vin pétillant](projets/florida.md) — 2025 · SoFaVinC · Direction créative & artistique
 - [FriendsFood 225 — Friends Afterwork](projets/friendsfood.md) — 2025 · FriendsFood 225 · Exécution
-- [Frutas — Jus de fruits](projets/frutas.md) — 2025 · Frutas · Direction créative & artistique
 - [Glow Up Lawyer — travaux](projets/glow-up-lawyer-travaux.md) — 2025 · Glow Up Lawyer · Exécution · _hors folio_
 - [Goodlocs — Soin des locs « ife »](projets/goodlocs.md) — 2025 · Goodlocs · Direction créative & artistique
 - [HK Group — travaux](projets/hk-group-travaux.md) — 2025 · HK Group · Exécution · _hors folio_
@@ -296,7 +297,8 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [KEAMS — travaux](projets/keams-travaux.md) — 2025 · KEAMS · Exécution · _hors folio_
 - [KOF — Kamer Otaku Festival](projets/kof-festival.md) — 2025 · Kamer Otaku Festival (KOF) · Direction créative & artistique
 - [La Fusée — Creative Industry OS](projets/la-fusee.md) — 2025–… · UPgraders · Stratégie · _hors folio_
-- [La Pasta — Saisons & Mighty](projets/lapasta.md) — 2025–2026 · Panzani Cameroun · Direction créative & artistique
+- [La Pasta — Pasta First et nouveau look](projets/lapasta.md) — 2025–2026 · Panzani Cameroun · Direction créative & artistique
+- [La Vache qui rit — For Good et rentrées scolaires](projets/la-vache-qui-rit.md) — 2025–2026 · Groupe Bel · Direction créative & artistique
 - [Lord Soda — travaux](projets/lord-soda-travaux.md) — 2025 · Lord Soda · Exécution · _hors folio_
 - [Massanda Awe Coffee — travaux](projets/massanda-awe-coffee-travaux.md) — 2025 · Massanda Awe Coffee · Exécution · _hors folio_
 - [MOTION19 — Boutique audiovisuelle](projets/motion19-store.md) — 2025 · Motion19 · Direction créative & artistique
@@ -304,15 +306,14 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [Orange Cameroun — événements 2025–2026](projets/orange-evenements-2025-2026.md) — 2025–2026 · Orange Cameroun · Exécution · _hors folio_
 - [Paradis des Anges — travaux](projets/paradis-des-anges-travaux.md) — 2025 · Paradis des Anges · Exécution · _hors folio_
 - [Paulhan Wetbe — travaux](projets/paulhan-wetbe-travaux.md) — 2025 · Paulhan Wetbe · Exécution · _hors folio_
-- [Peak & Bonnet Rouge — Campagnes saisonnières](projets/friesland-campina.md) — 2025–2026 · FrieslandCampina · Direction créative & artistique
+- [Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières](projets/friesland-campina.md) — 2025–2026 · FrieslandCampina · Direction créative & artistique
 - [Robuste — Aliments pour bétail](projets/robuste.md) — 2025 · Groupe Cadyst · Direction créative & artistique
 - [Shevolution — galerie photo](projets/photo-shevolution.md) — 2025 · Exécution · _hors folio_
 - [Sky Motors — travaux](projets/sky-motors-travaux.md) — 2025 · Sky Motors · Exécution · _hors folio_
 - [The Burger Bar — travaux](projets/the-burger-bar-travaux.md) — 2025 · The Burger Bar · Direction créative & artistique · _hors folio_
 - [The Popcorn Man — Série éditoriale](projets/popcorn-man.md) — 2025 · perso · Direction créative & artistique
-- [Tradex 2T — « Moto no di fail »](projets/tradex.md) — 2025 · Tradex · Direction créative & artistique
+- [Tradex — lubrifiants, 25 ans et activations](projets/tradex.md) — 2025–2026 · Tradex · Direction créative & artistique
 - [UPgraders — Identité d'agence](projets/upgraders-case.md) — 2025 · UPgraders · Stratégie
-- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2025 · Villa Corso · Direction créative & artistique
 - [Xcape Quest — travaux](projets/xcape-quest-travaux.md) — 2025 · Xcape Quest · Exécution · _hors folio_
 - [Zalimba — travaux](projets/zalimba-travaux.md) — 2025 · Zalimba · Exécution · _hors folio_
 
@@ -326,11 +327,10 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [Cérémonie de pose de la première pierre (vues de drone)](projets/evt-2026-09-25-ceremonie-de-pose-de-la-premiere-pierre-vues-de-drone.md) — 2026 · Exécution · _hors folio_
 - [Cosmic Machine](projets/cosmic-machine.md) — 2026–… · perso · Direction créative & artistique · _hors folio_
 - [DataCollector](projets/datacollector.md) — 2026–… · UPgraders · Stratégie · _hors folio_
-- [Delys — Saint-Valentin](projets/delys.md) — 2026 · Groupe Cadyst · Direction créative & artistique
-- [Ecobank — 40 ans & ellever](projets/ecobank.md) — 2026 · Ecobank · Direction créative & artistique
 - [Folio Spark — site portfolio](projets/folio-spark.md) — 2026–… · perso · Exécution · _hors folio_
 - [Forgemonde](projets/forgemonde.md) — 2026 · perso · Direction créative & artistique · _hors folio_
 - [Friends Studio — Studio photo premium](projets/friends-studio.md) — 2026 · Friends Photography Studio · Direction créative & artistique
+- [Frutas — Jus de fruits](projets/frutas.md) — 2026 · Frutas · Direction créative & artistique
 - [Galahad — équipe d'agents IA auto-hébergée](projets/galahad.md) — 2026–… · perso · Exécution · _hors folio_
 - [Générateur d'approches publicitaires](projets/generateur-approches.md) — 2026–… · UPgraders · Stratégie · _hors folio_
 - [Germinal — travaux](projets/germinal-travaux.md) — 2026 · Germinal · Exécution · _hors folio_
@@ -339,7 +339,6 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [KossKoss Select — travaux](projets/kosskoss-select-travaux.md) — 2026 · KossKoss Select · Exécution · _hors folio_
 - [La Barre — concevoir le poste de travail du DC](projets/la-barre.md) — 2026 · UPgraders · Stratégie
 - [La Fusée — Blueprint](projets/la-fusee-blueprint.md) — 2026–… · UPgraders · Stratégie · _hors folio_
-- [La Vache qui rit — Merch « For Good »](projets/la-vache-qui-rit.md) — 2026 · Groupe Bel · Exécution
 - [Mammy Watta — travaux](projets/mammy-watta-travaux.md) — 2026 · Mammy Watta · Exécution · _hors folio_
 - [Market Expansion System](projets/market-expansion-system.md) — 2026–… · UPgraders · Stratégie · _hors folio_
 - [MATANGA — Creative Dashboard](projets/matanga-creative-dashboard.md) — 2026–… · MATANGA Agency · Exécution · _hors folio_
@@ -347,7 +346,7 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [Moteurs de character design (LSI-CD, Character Engine)](projets/moteur-charadesign.md) — 2026–… · perso · Direction créative & artistique · _hors folio_
 - [Musina 9 — Festival](projets/musina-festival.md) — 2026 · Festival Musina · Direction créative & artistique
 - [NEO-KINARA : Le Tambour des Egun](projets/neo-kinara.md) — 2026–… · perso · Direction créative & artistique · _hors folio_
-- [NSIA Tontines — Campagne assurance](projets/nsia.md) — 2026 · NSIA Assurances · Direction créative & artistique
+- [NSIA Tontines & Voyages — campagnes 2026](projets/nsia.md) — 2026 · NSIA Assurances · Direction créative & artistique
 - [Perso — Carnet d'art personnel](projets/perso-sketchbook.md) — 2026 · perso · Direction créative & artistique · _hors folio_
 - [Radar](projets/radar.md) — 2026–… · perso · Exécution · _hors folio_
 - [Robuste — Packaging aliments](projets/robuste-packaging.md) — 2026 · Groupe Cadyst · Exécution
@@ -356,6 +355,7 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [Stoneshed Asset Management — travaux](projets/stoneshed-asset-management-travaux.md) — 2026 · Stoneshed Asset Management · Exécution · _hors folio_
 - [Stylisme — Mode africaine](projets/stylisme.md) — 2026 · perso · Direction créative & artistique
 - [Vernissage et résidence d'artistes (janvier 2026)](projets/evt-2026-01-29-vernissage-et-residence-d-artistes-janvier-2026.md) — 2026 · IFC Douala · Exécution · _hors folio_
+- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2026 · Villa Corso · Direction créative & artistique
 
 ## Sans date
 

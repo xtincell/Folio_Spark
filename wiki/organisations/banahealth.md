@@ -71,7 +71,7 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 ## Projets
 
 <!-- wiki:projets -->
-- **2025** — [BanaHealth — Facilitation médicale](../projets/banahealth.md)
+- **2024–2026** — [BanaHealth — Facilitation médicale](../projets/banahealth.md)
 <!-- /wiki:projets -->
 
 

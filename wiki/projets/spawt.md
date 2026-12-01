@@ -54,6 +54,7 @@ Logo, recherches de mascotte et visuels de communication autour de la découvert
 <a href="../../public/work/cases/spawt/05.webp"><img src="../../public/work/cases/spawt/05.webp" alt="Spawt — La carte du bon goût" width="240"></a>
 <a href="../../public/work/cases/spawt/06.webp"><img src="../../public/work/cases/spawt/06.webp" alt="Spawt — La carte du bon goût" width="240"></a>
 <a href="../../public/work/cases/spawt/07.webp"><img src="../../public/work/cases/spawt/07.webp" alt="Spawt — La carte du bon goût" width="240"></a>
+<a href="../../public/work/cases/spawt/08.webp"><img src="../../public/work/cases/spawt/08.webp" alt="Spawt — La carte du bon goût" width="240"></a>
 <!-- /wiki:galerie -->
 
 ## Preuves et médias

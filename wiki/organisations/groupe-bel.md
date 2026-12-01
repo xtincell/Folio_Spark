@@ -51,11 +51,11 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 ## Projets
 
 <!-- wiki:projets -->
-- **2026** — [La Vache qui rit — Merch « For Good »](../projets/la-vache-qui-rit.md)
+- **2025–2026** — [La Vache qui rit — For Good et rentrées scolaires](../projets/la-vache-qui-rit.md)
 <!-- /wiki:projets -->
 
 
 <!-- wiki:liens-entrants -->
 ---
-**Pages liées** : [La Vache qui rit — Merch « For Good »](../projets/la-vache-qui-rit.md)
+**Pages liées** : [La Vache qui rit — For Good et rentrées scolaires](../projets/la-vache-qui-rit.md)
 <!-- /wiki:liens-entrants -->

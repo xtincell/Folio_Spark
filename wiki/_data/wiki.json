@@ -607,12 +607,12 @@
       "type": "projet",
       "slug": "amigo",
       "path": "wiki/projets/amigo.md",
-      "titre": "Amigo — Boulangerie & beignets",
-      "resume": "Amigo — Boulangerie & beignets est une campagne réalisée pour Groupe Cadyst, via MATANGA Agency (2025).",
+      "titre": "Amigo — farine Spécial Beignets et mascottes",
+      "resume": "Amigo — farine Spécial Beignets et mascottes est une campagne réalisée pour Groupe Cadyst, via MATANGA Agency (2025–2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2025,
-      "fin": 2025,
+      "fin": 2026,
       "client": "groupe-cadyst",
       "chaine": [
         "matanga-agency"
@@ -634,32 +634,36 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/amigo/hero.webp",
-        "alt": "Amigo — Boulangerie & beignets"
+        "alt": "Amigo — farine Spécial Beignets et mascottes"
       },
       "galerie": [
         {
           "src": "/work/cases/amigo/01.webp",
-          "alt": "Amigo — Boulangerie & beignets"
+          "alt": "Amigo — farine Spécial Beignets et mascottes"
         },
         {
           "src": "/work/cases/amigo/02.webp",
-          "alt": "Amigo — Boulangerie & beignets"
+          "alt": "Amigo — farine Spécial Beignets et mascottes"
         },
         {
           "src": "/work/cases/amigo/03.webp",
-          "alt": "Amigo — Boulangerie & beignets"
+          "alt": "Amigo — farine Spécial Beignets et mascottes"
         },
         {
           "src": "/work/cases/amigo/04.webp",
-          "alt": "Amigo — Boulangerie & beignets"
+          "alt": "Amigo — farine Spécial Beignets et mascottes"
         },
         {
           "src": "/work/cases/amigo/05.webp",
-          "alt": "Amigo — Boulangerie & beignets"
+          "alt": "Amigo — farine Spécial Beignets et mascottes"
         },
         {
           "src": "/work/cases/amigo/06.webp",
-          "alt": "Amigo — Boulangerie & beignets"
+          "alt": "Amigo — farine Spécial Beignets et mascottes"
+        },
+        {
+          "src": "/work/cases/amigo/07.webp",
+          "alt": "Amigo — farine Spécial Beignets et mascottes"
         }
       ]
     },
@@ -1148,11 +1152,11 @@
       "slug": "banahealth",
       "path": "wiki/projets/banahealth.md",
       "titre": "BanaHealth — Facilitation médicale",
-      "resume": "BanaHealth — Facilitation médicale est une campagne réalisée pour BanaHealth (2025).",
+      "resume": "BanaHealth — Facilitation médicale est une campagne réalisée pour BanaHealth (2024–2026).",
       "categorie": "campagne",
       "casquette": "execution",
-      "debut": 2025,
-      "fin": 2025,
+      "debut": 2024,
+      "fin": 2026,
       "client": "banahealth",
       "disciplines": [
         "social",
@@ -1570,19 +1574,20 @@
       "type": "projet",
       "slug": "cadyst-grain",
       "path": "wiki/projets/cadyst-grain.md",
-      "titre": "Cadyst Grain — Mascotte « Maître Tondo »",
-      "resume": "Cadyst Grain — Mascotte « Maître Tondo » est une campagne réalisée pour Groupe Cadyst, via MATANGA Agency (2025).",
+      "titre": "Cadyst Grain — farines, jeux et temps forts",
+      "resume": "Cadyst Grain — farines, jeux et temps forts est une campagne réalisée pour Groupe Cadyst, via MATANGA Agency (2025–2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2025,
-      "fin": 2025,
+      "fin": 2026,
       "client": "groupe-cadyst",
       "chaine": [
         "matanga-agency"
       ],
       "disciplines": [
-        "illustration",
-        "branding"
+        "social",
+        "branding",
+        "illustration"
       ],
       "folio": "/work/cadyst-grain",
       "medias": [
@@ -1597,36 +1602,56 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/cadyst-grain/hero.webp",
-        "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+        "alt": "Cadyst Grain — farines, jeux et temps forts"
       },
       "galerie": [
         {
           "src": "/work/cases/cadyst-grain/01.webp",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
+        },
+        {
+          "src": "/work/cases/cadyst-grain/02.webp",
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
+        },
+        {
+          "src": "/work/cases/cadyst-grain/03.webp",
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
+        },
+        {
+          "src": "/work/cases/cadyst-grain/04.webp",
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
+        },
+        {
+          "src": "/work/cases/cadyst-grain/05.webp",
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
+        },
+        {
+          "src": "/work/cases/cadyst-grain/06.webp",
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
         },
         {
           "src": "/work/tier23/cadyst-grain-flours/cadyst-grain-flours-01.jpg",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
         },
         {
           "src": "/work/tier23/cadyst-grain-flours/cadyst-grain-flours-02.jpg",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
         },
         {
           "src": "/work/tier23/cadyst-grain-flours/cadyst-grain-flours-03.jpg",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
         },
         {
           "src": "/work/tier23/cadyst-grain-flours/cadyst-grain-flours-04.jpg",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
         },
         {
           "src": "/work/tier23/cadyst-grain-flours/cadyst-grain-flours-05.jpg",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
         },
         {
           "src": "/work/tier23/cadyst-grain-flours/cadyst-grain-flours-06.jpg",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »"
+          "alt": "Cadyst Grain — farines, jeux et temps forts"
         }
       ]
     },
@@ -2820,12 +2845,12 @@
       "type": "projet",
       "slug": "delys",
       "path": "wiki/projets/delys.md",
-      "titre": "Delys — Saint-Valentin",
-      "resume": "Delys — Saint-Valentin est une campagne réalisée pour Groupe Cadyst, via MATANGA Agency (2026).",
+      "titre": "Delys & Barka — fête des parents et Noël 2025",
+      "resume": "Delys & Barka — fête des parents et Noël 2025 est une campagne réalisée pour Groupe Cadyst, via MATANGA Agency (2025).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
-      "debut": 2026,
-      "fin": 2026,
+      "debut": 2025,
+      "fin": 2025,
       "client": "groupe-cadyst",
       "chaine": [
         "matanga-agency"
@@ -2833,7 +2858,7 @@
       "disciplines": [
         "social",
         "KV-OOH",
-        "photography"
+        "packaging"
       ],
       "folio": "/work/delys",
       "medias": [
@@ -2848,36 +2873,56 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/delys/hero.webp",
-        "alt": "Delys — Saint-Valentin"
+        "alt": "Delys & Barka — fête des parents et Noël 2025"
       },
       "galerie": [
         {
           "src": "/work/cases/delys/01.webp",
-          "alt": "Delys — Saint-Valentin"
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
+        },
+        {
+          "src": "/work/cases/delys/02.webp",
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
+        },
+        {
+          "src": "/work/cases/delys/03.webp",
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
+        },
+        {
+          "src": "/work/cases/delys/04.webp",
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
+        },
+        {
+          "src": "/work/cases/delys/05.webp",
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
+        },
+        {
+          "src": "/work/cases/delys/06.webp",
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
         },
         {
           "src": "/work/tier23/cadyst-delys-barka-biscuits/cadyst-delys-barka-biscuits-01.jpg",
-          "alt": "Delys — Saint-Valentin"
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
         },
         {
           "src": "/work/tier23/cadyst-delys-barka-biscuits/cadyst-delys-barka-biscuits-02.jpg",
-          "alt": "Delys — Saint-Valentin"
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
         },
         {
           "src": "/work/tier23/cadyst-delys-barka-biscuits/cadyst-delys-barka-biscuits-03.jpg",
-          "alt": "Delys — Saint-Valentin"
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
         },
         {
           "src": "/work/tier23/cadyst-delys-barka-biscuits/cadyst-delys-barka-biscuits-04.jpg",
-          "alt": "Delys — Saint-Valentin"
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
         },
         {
           "src": "/work/tier23/cadyst-delys-barka-biscuits/cadyst-delys-barka-biscuits-05.jpg",
-          "alt": "Delys — Saint-Valentin"
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
         },
         {
           "src": "/work/tier23/cadyst-delys-barka-biscuits/cadyst-delys-barka-biscuits-06.jpg",
-          "alt": "Delys — Saint-Valentin"
+          "alt": "Delys & Barka — fête des parents et Noël 2025"
         }
       ]
     },
@@ -3298,11 +3343,11 @@
       "type": "projet",
       "slug": "ecobank",
       "path": "wiki/projets/ecobank.md",
-      "titre": "Ecobank — 40 ans & ellever",
-      "resume": "Ecobank — 40 ans & ellever est une campagne réalisée pour Ecobank, via MATANGA Agency (2026).",
+      "titre": "Ecobank — 40 ans, temps forts et prise de parole",
+      "resume": "Ecobank — 40 ans, temps forts et prise de parole est une campagne réalisée pour Ecobank, via MATANGA Agency (2025–2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
-      "debut": 2026,
+      "debut": 2025,
       "fin": 2026,
       "client": "ecobank",
       "chaine": [
@@ -3310,8 +3355,7 @@
       ],
       "disciplines": [
         "social",
-        "KV-OOH",
-        "branding"
+        "KV-OOH"
       ],
       "folio": "/work/ecobank",
       "medias": [
@@ -3325,20 +3369,44 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/ecobank/hero.webp",
-        "alt": "Ecobank — 40 ans & ellever"
+        "alt": "Ecobank — 40 ans, temps forts et prise de parole"
       },
       "galerie": [
         {
           "src": "/work/cases/ecobank/01.webp",
-          "alt": "Ecobank — 40 ans & ellever"
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
         },
         {
           "src": "/work/cases/ecobank/02.webp",
-          "alt": "Ecobank — 40 ans & ellever"
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
         },
         {
           "src": "/work/cases/ecobank/03.webp",
-          "alt": "Ecobank — 40 ans & ellever"
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
+        },
+        {
+          "src": "/work/cases/ecobank/04.webp",
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
+        },
+        {
+          "src": "/work/cases/ecobank/05.webp",
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
+        },
+        {
+          "src": "/work/cases/ecobank/06.webp",
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
+        },
+        {
+          "src": "/work/cases/ecobank/07.webp",
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
+        },
+        {
+          "src": "/work/cases/ecobank/08.webp",
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
+        },
+        {
+          "src": "/work/cases/ecobank/09.webp",
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole"
         }
       ]
     },
@@ -8376,12 +8444,15 @@
       "slug": "florida",
       "path": "wiki/projets/florida.md",
       "titre": "Florida — Vin pétillant",
-      "resume": "Florida — Vin pétillant est une campagne réalisée pour SoFaVinC (2025).",
+      "resume": "Florida — Vin pétillant est une campagne réalisée pour SoFaVinC, via MATANGA Agency (2025).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2025,
       "fin": 2025,
       "client": "sofavinc",
+      "chaine": [
+        "matanga-agency"
+      ],
       "disciplines": [
         "KV-OOH",
         "social",
@@ -8579,8 +8650,8 @@
       "type": "projet",
       "slug": "friesland-campina",
       "path": "wiki/projets/friesland-campina.md",
-      "titre": "Peak & Bonnet Rouge — Campagnes saisonnières",
-      "resume": "Peak & Bonnet Rouge — Campagnes saisonnières est une campagne réalisée pour FrieslandCampina, via MATANGA Agency (2025–2026).",
+      "titre": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières",
+      "resume": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières est une campagne réalisée pour FrieslandCampina, via MATANGA Agency (2025–2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2025,
@@ -8608,88 +8679,100 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/friesland-campina/hero.webp",
-        "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+        "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
       },
       "galerie": [
         {
           "src": "/work/cases/friesland-campina/01.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/cases/friesland-campina/02.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/cases/friesland-campina/03.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/cases/friesland-campina/04.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/cases/friesland-campina/05.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/cases/friesland-campina/06.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/cases/friesland-campina/07.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/cases/friesland-campina/08.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
+        },
+        {
+          "src": "/work/cases/friesland-campina/09.webp",
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
+        },
+        {
+          "src": "/work/cases/friesland-campina/10.webp",
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
+        },
+        {
+          "src": "/work/cases/friesland-campina/11.webp",
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/peak/peak-01.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/peak/peak-02.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/peak/peak-03.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/peak/peak-04.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/peak/peak-05.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/peak/peak-06.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/bonnet-rouge/bonnet-rouge-01.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/bonnet-rouge/bonnet-rouge-02.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/bonnet-rouge/bonnet-rouge-03.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/bonnet-rouge/bonnet-rouge-04.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/bonnet-rouge/bonnet-rouge-05.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         },
         {
           "src": "/work/bonnet-rouge/bonnet-rouge-06.jpg",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières"
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières"
         }
       ]
     },
@@ -8699,12 +8782,15 @@
       "slug": "frutas",
       "path": "wiki/projets/frutas.md",
       "titre": "Frutas — Jus de fruits",
-      "resume": "Frutas — Jus de fruits est une campagne réalisée pour Frutas (2025).",
+      "resume": "Frutas — Jus de fruits est une campagne réalisée pour Frutas, via MATANGA Agency (2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
-      "debut": 2025,
-      "fin": 2025,
+      "debut": 2026,
+      "fin": 2026,
       "client": "frutas",
+      "chaine": [
+        "matanga-agency"
+      ],
       "disciplines": [
         "photography",
         "social",
@@ -10579,19 +10665,20 @@
       "type": "projet",
       "slug": "la-vache-qui-rit",
       "path": "wiki/projets/la-vache-qui-rit.md",
-      "titre": "La Vache qui rit — Merch « For Good »",
-      "resume": "La Vache qui rit — Merch « For Good » est une campagne réalisée pour Groupe Bel (2026).",
+      "titre": "La Vache qui rit — For Good et rentrées scolaires",
+      "resume": "La Vache qui rit — For Good et rentrées scolaires est une campagne réalisée pour Groupe Bel (2025–2026).",
       "categorie": "campagne",
-      "casquette": "execution",
-      "debut": 2026,
+      "casquette": "direction-artistique",
+      "debut": 2025,
       "fin": 2026,
       "client": "groupe-bel",
       "chaine": [
         "matanga-agency"
       ],
       "disciplines": [
-        "branding",
-        "packaging"
+        "KV-OOH",
+        "social",
+        "branding"
       ],
       "folio": "/work/la-vache-qui-rit",
       "medias": [
@@ -10605,16 +10692,32 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/la-vache-qui-rit/hero.webp",
-        "alt": "La Vache qui rit — Merch « For Good »"
+        "alt": "La Vache qui rit — For Good et rentrées scolaires"
       },
       "galerie": [
         {
           "src": "/work/cases/la-vache-qui-rit/01.webp",
-          "alt": "La Vache qui rit — Merch « For Good »"
+          "alt": "La Vache qui rit — For Good et rentrées scolaires"
         },
         {
           "src": "/work/cases/la-vache-qui-rit/02.webp",
-          "alt": "La Vache qui rit — Merch « For Good »"
+          "alt": "La Vache qui rit — For Good et rentrées scolaires"
+        },
+        {
+          "src": "/work/cases/la-vache-qui-rit/03.webp",
+          "alt": "La Vache qui rit — For Good et rentrées scolaires"
+        },
+        {
+          "src": "/work/cases/la-vache-qui-rit/04.webp",
+          "alt": "La Vache qui rit — For Good et rentrées scolaires"
+        },
+        {
+          "src": "/work/cases/la-vache-qui-rit/05.webp",
+          "alt": "La Vache qui rit — For Good et rentrées scolaires"
+        },
+        {
+          "src": "/work/cases/la-vache-qui-rit/06.webp",
+          "alt": "La Vache qui rit — For Good et rentrées scolaires"
         }
       ]
     },
@@ -10675,8 +10778,8 @@
       "type": "projet",
       "slug": "lapasta",
       "path": "wiki/projets/lapasta.md",
-      "titre": "La Pasta — Saisons & Mighty",
-      "resume": "La Pasta — Saisons & Mighty est une campagne réalisée pour Panzani Cameroun, via MATANGA Agency (2025–2026).",
+      "titre": "La Pasta — Pasta First et nouveau look",
+      "resume": "La Pasta — Pasta First et nouveau look est une campagne réalisée pour Panzani Cameroun, via MATANGA Agency (2025–2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2025,
@@ -10706,48 +10809,68 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/lapasta/hero.webp",
-        "alt": "La Pasta — Saisons & Mighty"
+        "alt": "La Pasta — Pasta First et nouveau look"
       },
       "galerie": [
         {
           "src": "/work/cases/lapasta/01.webp",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/cases/lapasta/02.webp",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/cases/lapasta/03.webp",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/cases/lapasta/04.webp",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/cases/lapasta/05.webp",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
+        },
+        {
+          "src": "/work/cases/lapasta/06.webp",
+          "alt": "La Pasta — Pasta First et nouveau look"
+        },
+        {
+          "src": "/work/cases/lapasta/07.webp",
+          "alt": "La Pasta — Pasta First et nouveau look"
+        },
+        {
+          "src": "/work/cases/lapasta/08.webp",
+          "alt": "La Pasta — Pasta First et nouveau look"
+        },
+        {
+          "src": "/work/cases/lapasta/09.webp",
+          "alt": "La Pasta — Pasta First et nouveau look"
+        },
+        {
+          "src": "/work/cases/lapasta/10.webp",
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/panzani/panzani-01.png",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/panzani/panzani-02.jpg",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/panzani/panzani-03.jpg",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/panzani/panzani-04.jpg",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         },
         {
           "src": "/work/panzani/panzani-05.jpg",
-          "alt": "La Pasta — Saisons & Mighty"
+          "alt": "La Pasta — Pasta First et nouveau look"
         }
       ]
     },
@@ -11862,6 +11985,10 @@
         {
           "src": "/work/cases/motion19-store/07.webp",
           "alt": "MOTION19 — Boutique audiovisuelle"
+        },
+        {
+          "src": "/work/cases/motion19-store/08.webp",
+          "alt": "MOTION19 — Boutique audiovisuelle"
         }
       ]
     },
@@ -12073,6 +12200,10 @@
         },
         {
           "src": "/work/cases/musina-festival/05.webp",
+          "alt": "Musina 9 — Festival"
+        },
+        {
+          "src": "/work/cases/musina-festival/06.webp",
           "alt": "Musina 9 — Festival"
         }
       ]
@@ -12386,8 +12517,8 @@
       "type": "projet",
       "slug": "nsia",
       "path": "wiki/projets/nsia.md",
-      "titre": "NSIA Tontines — Campagne assurance",
-      "resume": "NSIA Tontines — Campagne assurance est une campagne réalisée pour NSIA Assurances (2026).",
+      "titre": "NSIA Tontines & Voyages — campagnes 2026",
+      "resume": "NSIA Tontines & Voyages — campagnes 2026 est une campagne réalisée pour NSIA Assurances (2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2026,
@@ -12398,7 +12529,7 @@
       ],
       "disciplines": [
         "KV-OOH",
-        "photography"
+        "social"
       ],
       "folio": "/work/nsia",
       "medias": [
@@ -12412,24 +12543,36 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/nsia/hero.webp",
-        "alt": "NSIA Tontines — Campagne assurance"
+        "alt": "NSIA Tontines & Voyages — campagnes 2026"
       },
       "galerie": [
         {
           "src": "/work/cases/nsia/01.webp",
-          "alt": "NSIA Tontines — Campagne assurance"
+          "alt": "NSIA Tontines & Voyages — campagnes 2026"
         },
         {
           "src": "/work/cases/nsia/02.webp",
-          "alt": "NSIA Tontines — Campagne assurance"
+          "alt": "NSIA Tontines & Voyages — campagnes 2026"
         },
         {
           "src": "/work/cases/nsia/03.webp",
-          "alt": "NSIA Tontines — Campagne assurance"
+          "alt": "NSIA Tontines & Voyages — campagnes 2026"
         },
         {
           "src": "/work/cases/nsia/04.webp",
-          "alt": "NSIA Tontines — Campagne assurance"
+          "alt": "NSIA Tontines & Voyages — campagnes 2026"
+        },
+        {
+          "src": "/work/cases/nsia/05.webp",
+          "alt": "NSIA Tontines & Voyages — campagnes 2026"
+        },
+        {
+          "src": "/work/cases/nsia/06.webp",
+          "alt": "NSIA Tontines & Voyages — campagnes 2026"
+        },
+        {
+          "src": "/work/cases/nsia/07.webp",
+          "alt": "NSIA Tontines & Voyages — campagnes 2026"
         }
       ]
     },
@@ -14470,6 +14613,10 @@
         {
           "src": "/work/cases/spawt/07.webp",
           "alt": "Spawt — La carte du bon goût"
+        },
+        {
+          "src": "/work/cases/spawt/08.webp",
+          "alt": "Spawt — La carte du bon goût"
         }
       ]
     },
@@ -15241,19 +15388,19 @@
       "type": "projet",
       "slug": "tradex",
       "path": "wiki/projets/tradex.md",
-      "titre": "Tradex 2T — « Moto no di fail »",
-      "resume": "Tradex 2T — « Moto no di fail » est une campagne réalisée pour Tradex (2025).",
+      "titre": "Tradex — lubrifiants, 25 ans et activations",
+      "resume": "Tradex — lubrifiants, 25 ans et activations est une campagne réalisée pour Tradex (2025–2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2025,
-      "fin": 2025,
+      "fin": 2026,
       "client": "tradex",
       "chaine": [
         "matanga-agency"
       ],
       "disciplines": [
         "KV-OOH",
-        "photography"
+        "social"
       ],
       "folio": "/work/tradex",
       "medias": [
@@ -15267,24 +15414,32 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/tradex/hero.webp",
-        "alt": "Tradex 2T — « Moto no di fail »"
+        "alt": "Tradex — lubrifiants, 25 ans et activations"
       },
       "galerie": [
         {
           "src": "/work/cases/tradex/01.webp",
-          "alt": "Tradex 2T — « Moto no di fail »"
+          "alt": "Tradex — lubrifiants, 25 ans et activations"
         },
         {
           "src": "/work/cases/tradex/02.webp",
-          "alt": "Tradex 2T — « Moto no di fail »"
+          "alt": "Tradex — lubrifiants, 25 ans et activations"
         },
         {
           "src": "/work/cases/tradex/03.webp",
-          "alt": "Tradex 2T — « Moto no di fail »"
+          "alt": "Tradex — lubrifiants, 25 ans et activations"
         },
         {
           "src": "/work/cases/tradex/04.webp",
-          "alt": "Tradex 2T — « Moto no di fail »"
+          "alt": "Tradex — lubrifiants, 25 ans et activations"
+        },
+        {
+          "src": "/work/cases/tradex/05.webp",
+          "alt": "Tradex — lubrifiants, 25 ans et activations"
+        },
+        {
+          "src": "/work/cases/tradex/06.webp",
+          "alt": "Tradex — lubrifiants, 25 ans et activations"
         }
       ]
     },
@@ -15643,11 +15798,11 @@
       "slug": "villa-corso",
       "path": "wiki/projets/villa-corso.md",
       "titre": "Villa Corso — Élevage Cane Corso",
-      "resume": "Villa Corso — Élevage Cane Corso est une campagne réalisée pour Villa Corso (2025).",
+      "resume": "Villa Corso — Élevage Cane Corso est une campagne réalisée pour Villa Corso (2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
-      "debut": 2025,
-      "fin": 2025,
+      "debut": 2026,
+      "fin": 2026,
       "client": "villa-corso",
       "disciplines": [
         "branding",
@@ -17262,7 +17417,7 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/ecobank/hero.webp",
-        "alt": "Ecobank — 40 ans & ellever",
+        "alt": "Ecobank — 40 ans, temps forts et prise de parole",
         "href": "/wiki/projets/ecobank"
       },
       "galerie": []
@@ -17503,7 +17658,7 @@
       "galerie": [
         {
           "src": "/work/cases/friesland-campina/hero.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières",
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières",
           "href": "/wiki/projets/friesland-campina"
         }
       ]
@@ -17722,7 +17877,7 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/la-vache-qui-rit/hero.webp",
-        "alt": "La Vache qui rit — Merch « For Good »",
+        "alt": "La Vache qui rit — For Good et rentrées scolaires",
         "href": "/wiki/projets/la-vache-qui-rit"
       },
       "galerie": []
@@ -17749,19 +17904,14 @@
       ],
       "enfants": [],
       "image": {
-        "src": "/work/cases/delys/hero.webp",
-        "alt": "Delys — Saint-Valentin",
-        "href": "/wiki/projets/delys"
+        "src": "/work/cases/robuste-packaging/hero.webp",
+        "alt": "Robuste — Packaging aliments",
+        "href": "/wiki/projets/robuste-packaging"
       },
       "galerie": [
         {
-          "src": "/work/cases/robuste-packaging/hero.webp",
-          "alt": "Robuste — Packaging aliments",
-          "href": "/wiki/projets/robuste-packaging"
-        },
-        {
           "src": "/work/cases/amigo/hero.webp",
-          "alt": "Amigo — Boulangerie & beignets",
+          "alt": "Amigo — farine Spécial Beignets et mascottes",
           "href": "/wiki/projets/amigo"
         },
         {
@@ -17771,8 +17921,13 @@
         },
         {
           "src": "/work/cases/cadyst-grain/hero.webp",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »",
+          "alt": "Cadyst Grain — farines, jeux et temps forts",
           "href": "/wiki/projets/cadyst-grain"
+        },
+        {
+          "src": "/work/cases/delys/hero.webp",
+          "alt": "Delys & Barka — fête des parents et Noël 2025",
+          "href": "/wiki/projets/delys"
         },
         {
           "src": "/work/cases/robuste/hero.webp",
@@ -18698,19 +18853,9 @@
       },
       "galerie": [
         {
-          "src": "/work/cases/delys/hero.webp",
-          "alt": "Delys — Saint-Valentin",
-          "href": "/wiki/projets/delys"
-        },
-        {
-          "src": "/work/cases/ecobank/hero.webp",
-          "alt": "Ecobank — 40 ans & ellever",
-          "href": "/wiki/projets/ecobank"
-        },
-        {
-          "src": "/work/cases/la-vache-qui-rit/hero.webp",
-          "alt": "La Vache qui rit — Merch « For Good »",
-          "href": "/wiki/projets/la-vache-qui-rit"
+          "src": "/work/cases/frutas/hero.webp",
+          "alt": "Frutas — Jus de fruits",
+          "href": "/wiki/projets/frutas"
         },
         {
           "src": "/work/cases/matanga-agency/hero.webp",
@@ -18719,7 +18864,7 @@
         },
         {
           "src": "/work/cases/nsia/hero.webp",
-          "alt": "NSIA Tontines — Campagne assurance",
+          "alt": "NSIA Tontines & Voyages — campagnes 2026",
           "href": "/wiki/projets/nsia"
         },
         {
@@ -18729,7 +18874,7 @@
         },
         {
           "src": "/work/cases/amigo/hero.webp",
-          "alt": "Amigo — Boulangerie & beignets",
+          "alt": "Amigo — farine Spécial Beignets et mascottes",
           "href": "/wiki/projets/amigo"
         },
         {
@@ -18749,17 +18894,37 @@
         },
         {
           "src": "/work/cases/cadyst-grain/hero.webp",
-          "alt": "Cadyst Grain — Mascotte « Maître Tondo »",
+          "alt": "Cadyst Grain — farines, jeux et temps forts",
           "href": "/wiki/projets/cadyst-grain"
         },
         {
+          "src": "/work/cases/delys/hero.webp",
+          "alt": "Delys & Barka — fête des parents et Noël 2025",
+          "href": "/wiki/projets/delys"
+        },
+        {
+          "src": "/work/cases/ecobank/hero.webp",
+          "alt": "Ecobank — 40 ans, temps forts et prise de parole",
+          "href": "/wiki/projets/ecobank"
+        },
+        {
+          "src": "/work/cases/florida/hero.webp",
+          "alt": "Florida — Vin pétillant",
+          "href": "/wiki/projets/florida"
+        },
+        {
           "src": "/work/cases/lapasta/hero.webp",
-          "alt": "La Pasta — Saisons & Mighty",
+          "alt": "La Pasta — Pasta First et nouveau look",
           "href": "/wiki/projets/lapasta"
         },
         {
+          "src": "/work/cases/la-vache-qui-rit/hero.webp",
+          "alt": "La Vache qui rit — For Good et rentrées scolaires",
+          "href": "/wiki/projets/la-vache-qui-rit"
+        },
+        {
           "src": "/work/cases/friesland-campina/hero.webp",
-          "alt": "Peak & Bonnet Rouge — Campagnes saisonnières",
+          "alt": "Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières",
           "href": "/wiki/projets/friesland-campina"
         },
         {
@@ -18769,7 +18934,7 @@
         },
         {
           "src": "/work/cases/tradex/hero.webp",
-          "alt": "Tradex 2T — « Moto no di fail »",
+          "alt": "Tradex — lubrifiants, 25 ans et activations",
           "href": "/wiki/projets/tradex"
         }
       ]
@@ -19166,7 +19331,7 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/nsia/hero.webp",
-        "alt": "NSIA Tontines — Campagne assurance",
+        "alt": "NSIA Tontines & Voyages — campagnes 2026",
         "href": "/wiki/projets/nsia"
       },
       "galerie": []
@@ -19296,7 +19461,7 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/lapasta/hero.webp",
-        "alt": "La Pasta — Saisons & Mighty",
+        "alt": "La Pasta — Pasta First et nouveau look",
         "href": "/wiki/projets/lapasta"
       },
       "galerie": []
@@ -19990,7 +20155,7 @@
       "enfants": [],
       "image": {
         "src": "/work/cases/tradex/hero.webp",
-        "alt": "Tradex 2T — « Moto no di fail »",
+        "alt": "Tradex — lubrifiants, 25 ans et activations",
         "href": "/wiki/projets/tradex"
       },
       "galerie": []

@@ -42,6 +42,7 @@ Identité et affiche du festival Musina 9 (février 2026, thème « L'ancestrali
 <a href="../../public/work/cases/musina-festival/03.webp"><img src="../../public/work/cases/musina-festival/03.webp" alt="Musina 9 — Festival" width="240"></a>
 <a href="../../public/work/cases/musina-festival/04.webp"><img src="../../public/work/cases/musina-festival/04.webp" alt="Musina 9 — Festival" width="240"></a>
 <a href="../../public/work/cases/musina-festival/05.webp"><img src="../../public/work/cases/musina-festival/05.webp" alt="Musina 9 — Festival" width="240"></a>
+<a href="../../public/work/cases/musina-festival/06.webp"><img src="../../public/work/cases/musina-festival/06.webp" alt="Musina 9 — Festival" width="240"></a>
 <!-- /wiki:galerie -->
 
 ## Preuves et médias

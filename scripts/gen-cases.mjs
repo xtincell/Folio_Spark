@@ -73,7 +73,8 @@ async function main() {
     const prompt = buildPrompt(s, mt);
     // galerie = tout sauf 01.webp (doublon du hero)
     const gallery = (m.gallery || []).filter((g) => !/\/01\.(webp|jpg)$/.test(g));
-    const refs = [s.heroFile, ...(s.files || []).slice(1, 3)].filter(Boolean);
+    // Noms de fichiers seulement : les chemins locaux du canon ne partent pas dans le bundle.
+    const refs = [s.heroFile, ...(s.files || []).slice(1, 3)].filter(Boolean).map((r) => path.basename(r));
 
     const galleryTs = gallery
       .map((src, i) => `    { src: ${J(src)}${i === 0 ? ", span: 'full' as const" : ''} },`)

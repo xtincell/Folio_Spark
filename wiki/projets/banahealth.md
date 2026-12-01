@@ -3,8 +3,8 @@ type: "projet"
 titre: "BanaHealth — Facilitation médicale"
 categorie: "campagne"
 casquette: "execution"
-debut: 2025
-fin: 2025
+debut: 2024
+fin: 2026
 client: "banahealth"
 disciplines: ["social","branding"]
 folio: "/work/banahealth"
@@ -21,7 +21,7 @@ etat: "ebauche"
 | BanaHealth — Facilitation médicale | |
 | --- | --- |
 | Client | [BanaHealth](../organisations/banahealth.md) |
-| Période | 2025 |
+| Période | 2024–2026 |
 | Casquette | Exécution |
 | Catégorie | Campagne |
 | Disciplines | social · branding |
@@ -30,7 +30,7 @@ etat: "ebauche"
 | État de la fiche | Ébauche |
 <!-- /wiki:infobox -->
 
-**BanaHealth — Facilitation médicale** est une campagne réalisée pour [BanaHealth](../organisations/banahealth.md) (2025).
+**BanaHealth — Facilitation médicale** est une campagne réalisée pour [BanaHealth](../organisations/banahealth.md) (2024–2026).
 
 ## Contexte
 

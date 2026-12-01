@@ -91,8 +91,8 @@ export function CaseStudyClient({
             {c.slug === 'la-barre' && (
               <>
                 {L(
-                  'Schéma de fonctionnement — illustration conceptuelle',
-                  'Workflow diagram — conceptual illustration'
+                  'Capture de La Barre — la galerie des campagnes',
+                  'La Barre screenshot — the campaign gallery'
                 )}
                 {agency && ' · '}
               </>

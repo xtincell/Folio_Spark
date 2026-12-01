@@ -44,11 +44,11 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 ## Projets
 
 <!-- wiki:projets -->
-- **2025** — [Tradex 2T — « Moto no di fail »](../projets/tradex.md)
+- **2025–2026** — [Tradex — lubrifiants, 25 ans et activations](../projets/tradex.md)
 <!-- /wiki:projets -->
 
 
 <!-- wiki:liens-entrants -->
 ---
-**Pages liées** : [Tradex 2T — « Moto no di fail »](../projets/tradex.md)
+**Pages liées** : [Tradex — lubrifiants, 25 ans et activations](../projets/tradex.md)
 <!-- /wiki:liens-entrants -->

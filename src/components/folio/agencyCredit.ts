@@ -33,6 +33,11 @@ export const CASE_AGENCY: Record<string, string> = {
   'robuste-packaging': 'MATANGA Agency', // Robuste (Cadyst Farming)
   nsia: 'MATANGA Agency', // NSIA Assurances
   'la-vache-qui-rit': 'MATANGA Agency', // La Vache qui rit (Bel)
+  // Autres comptes Matanga, d'après La Barre (dépôt et 01 CAMPAGNES)
+  'cap-esterias': 'MATANGA Agency', // Cap Esterias (SOFAVINC)
+  florida: 'MATANGA Agency', // Florida (SOFAVINC)
+  frutas: 'MATANGA Agency', // Frutas (SOFAVINC)
+  'bams-btp': 'MATANGA Agency', // BAMS & BTP
   // Bimstr (relay agency)
   'brasseries-du-cameroun': 'Bimstr', // Top — Brasseries du Cameroun
   // Imperial (talent agency — artist covers / UMA lineage)

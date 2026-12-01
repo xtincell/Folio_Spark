@@ -151,13 +151,13 @@ const BUILDS: Build[] = [
     status: { fr: 'Refonte UX/UI · 2026', en: 'UX/UI redesign · 2026' },
     role: { fr: 'Conception produit · UX/UI · Développement assisté par IA', en: 'Product conception · UX/UI · AI-assisted development' },
     desc: {
-      fr: 'Un outil conçu à partir du suivi des briefs, des versions et des retours dans mon travail de directeur créatif. La refonte organise la revue par pièce. La Barre appartient à Shinkiro ; les échanges automatiques entre ses produits restent à construire. L’illustration présente un schéma conceptuel, pas une capture.',
-      en: 'A tool built around briefs, versions and feedback in my creative-direction work. The redesign organises asset-by-asset review. La Barre is part of Shinkiro; automated exchanges between its products remain to be built. The illustration is a conceptual diagram, not a screenshot.',
+      fr: 'Un outil conçu à partir du suivi des briefs, des versions et des retours dans mon travail de directeur créatif. La refonte organise la revue par pièce. La Barre appartient à Shinkiro ; les échanges automatiques entre ses produits restent à construire. L’image est une capture de l’outil : la galerie des campagnes.',
+      en: 'A tool built around briefs, versions and feedback in my creative-direction work. The redesign organises asset-by-asset review. La Barre is part of Shinkiro; automated exchanges between its products remain to be built. The image is a screenshot of the tool: the campaign gallery.',
     },
     stack: ['Product design', 'UX/UI', 'JavaScript', 'CSS', 'Local-first'],
     href: '/work/la-barre',
     linkLabel: { fr: 'Lire le cas La Barre', en: 'Read the La Barre case study' },
-    thumb: '/studio/la-barre.svg',
+    thumb: '/work/cases/la-barre/hero.webp',
   },
   {
     name: 'Galahad',
@@ -442,7 +442,7 @@ export function TechClient() {
                           // eslint-disable-next-line @next/next/no-img-element
                           <img
                             src={b.thumb}
-                            alt={b.name === 'La Barre / Shinkiro' ? (lang === 'fr' ? 'La Barre — schéma conceptuel, pas une capture du logiciel' : 'La Barre — conceptual diagram, not a software screenshot') : `${tr(b.name)} — ${lang === 'en' ? 'preview' : 'aperçu'}`}
+                            alt={b.name === 'La Barre / Shinkiro' ? (lang === 'fr' ? 'La Barre — capture de la galerie des campagnes' : 'La Barre — screenshot of the campaign gallery') : `${tr(b.name)} — ${lang === 'en' ? 'preview' : 'aperçu'}`}
                             loading="lazy"
                           />
                         ) : (

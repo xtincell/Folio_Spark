@@ -41,47 +41,48 @@
 - [Tu tires je tiens](projets/tu-tires-je-tiens.md)
 - [Whatever Maid Café et lectures](projets/whatever-maid-cafe.md)
 
-### Direction créative & artistique (77)
+### Direction créative & artistique (78)
 
 - [15B Stories](projets/15b-stories.md) — 2026–…
 - [An Atlas of Recorded Sound](projets/atlas-of-recorded-sound.md) — 2026–…
 - [Cap Esterias Rosé — Élégance de l'instant](projets/cap-esterias.md) — 2026
 - [Cosmic Machine](projets/cosmic-machine.md) — 2026–…
-- [Delys — Saint-Valentin](projets/delys.md) — 2026
-- [Ecobank — 40 ans & ellever](projets/ecobank.md) — 2026
 - [Forgemonde](projets/forgemonde.md) — 2026
 - [Friends Studio — Studio photo premium](projets/friends-studio.md) — 2026
+- [Frutas — Jus de fruits](projets/frutas.md) — 2026
 - [Hero Shot — Portraits éditoriaux cinématiques](projets/hero-shot.md) — 2026
 - [Matanga Agency — Casting & marque](projets/matanga-agency.md) — 2026
 - [Moteurs de character design (LSI-CD, Character Engine)](projets/moteur-charadesign.md) — 2026–…
 - [Musina 9 — Festival](projets/musina-festival.md) — 2026
 - [NEO-KINARA : Le Tambour des Egun](projets/neo-kinara.md) — 2026–…
-- [NSIA Tontines — Campagne assurance](projets/nsia.md) — 2026
+- [NSIA Tontines & Voyages — campagnes 2026](projets/nsia.md) — 2026
 - [Perso — Carnet d'art personnel](projets/perso-sketchbook.md) — 2026
 - [Spawt — La carte du bon goût](projets/spawt.md) — 2026
 - [Stylisme — Mode africaine](projets/stylisme.md) — 2026
+- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2026
 - [AGIP — « Kwatta Vibes » (pochette)](projets/cover-musical.md) — 2025
-- [Amigo — Boulangerie & beignets](projets/amigo.md) — 2025
+- [Amigo — farine Spécial Beignets et mascottes](projets/amigo.md) — 2025–2026
 - [BAMS & BTP — Identité corporate](projets/bams-btp.md) — 2025
 - [Bonnet Rouge — « Puissance Lactée » (TCG)](projets/tcg-bonnet-rouge.md) — 2025
-- [Cadyst Grain — Mascotte « Maître Tondo »](projets/cadyst-grain.md) — 2025
+- [Cadyst Grain — farines, jeux et temps forts](projets/cadyst-grain.md) — 2025–2026
 - [Captain Lion](projets/captain-lion.md) — 2025
 - [Charadesign — Personnages afro-fantastiques](projets/charadesign.md) — 2025
 - [Cosmos Boba — Bubble tea](projets/cosmo-boba.md) — 2025
 - [Darkroom](projets/darkroom.md) — 2025
+- [Delys & Barka — fête des parents et Noël 2025](projets/delys.md) — 2025
+- [Ecobank — 40 ans, temps forts et prise de parole](projets/ecobank.md) — 2025–2026
 - [Florida — Vin pétillant](projets/florida.md) — 2025
-- [Frutas — Jus de fruits](projets/frutas.md) — 2025
 - [Goodlocs — Soin des locs « ife »](projets/goodlocs.md) — 2025
 - [Hogwarts — Récit court illustré](projets/hogwarts-short-story.md) — 2025
 - [KOF — Kamer Otaku Festival](projets/kof-festival.md) — 2025
-- [La Pasta — Saisons & Mighty](projets/lapasta.md) — 2025–2026
+- [La Pasta — Pasta First et nouveau look](projets/lapasta.md) — 2025–2026
+- [La Vache qui rit — For Good et rentrées scolaires](projets/la-vache-qui-rit.md) — 2025–2026
 - [MOTION19 — Boutique audiovisuelle](projets/motion19-store.md) — 2025
-- [Peak & Bonnet Rouge — Campagnes saisonnières](projets/friesland-campina.md) — 2025–2026
+- [Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières](projets/friesland-campina.md) — 2025–2026
 - [Robuste — Aliments pour bétail](projets/robuste.md) — 2025
 - [The Burger Bar — travaux](projets/the-burger-bar-travaux.md) — 2025
 - [The Popcorn Man — Série éditoriale](projets/popcorn-man.md) — 2025
-- [Tradex 2T — « Moto no di fail »](projets/tradex.md) — 2025
-- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2025
+- [Tradex — lubrifiants, 25 ans et activations](projets/tradex.md) — 2025–2026
 - [916 Web Talk « Lust » — storyboard](projets/storyboard-916-web-talk.md) — 2024
 - [Brasseries du Cameroun — XXL & Top](projets/brasseries-du-cameroun.md) — 2024–2025
 - [Charadesign Challenge (2024)](projets/charadesign-challenge-2024.md) — 2024
@@ -121,7 +122,7 @@
 - [Sons of the Lions](projets/sons-of-the-lions.md)
 - [The Battle of the Baddest](projets/battle-of-the-baddest.md)
 
-### Exécution (255)
+### Exécution (254)
 
 - [Arc en Ciel — travaux](projets/arc-en-ciel-travaux.md) — 2026
 - [Cérémonie de pose de la première pierre (vues de drone)](projets/evt-2026-09-25-ceremonie-de-pose-de-la-premiere-pierre-vues-de-drone.md) — 2026
@@ -129,7 +130,6 @@
 - [Galahad — équipe d'agents IA auto-hébergée](projets/galahad.md) — 2026–…
 - [Germinal — travaux](projets/germinal-travaux.md) — 2026
 - [KossKoss Select — travaux](projets/kosskoss-select-travaux.md) — 2026
-- [La Vache qui rit — Merch « For Good »](projets/la-vache-qui-rit.md) — 2026
 - [Mammy Watta — travaux](projets/mammy-watta-travaux.md) — 2026
 - [MATANGA — Creative Dashboard](projets/matanga-creative-dashboard.md) — 2026–…
 - [Radar](projets/radar.md) — 2026–…
@@ -140,7 +140,6 @@
 - [Akwa Palace — vidéo publicitaire](projets/akwa-palace.md) — 2025
 - [Application de comptabilité (Tauri)](projets/compta-tauri.md) — 2025–…
 - [Audrey Obey — travaux](projets/audrey-obey-travaux.md) — 2025
-- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2025
 - [Business Event Solution — travaux](projets/business-event-solution-travaux.md) — 2025
 - [Cadyst Farming — Enseigne](projets/enseigne.md) — 2025
 - [CFAO Mobility Cameroon — travaux](projets/cfao-mobility-cameroon-travaux.md) — 2025
@@ -169,6 +168,7 @@
 - [Zalimba — travaux](projets/zalimba-travaux.md) — 2025
 - [Alte — travaux](projets/alte-travaux.md) — 2024
 - [Atelier régional sur la pêche étrangère déstabilisante dans le golfe de Guinée](projets/evt-2024-05-07-atelier-regional-sur-la-peche-etrangere-destabilisante-da.md) — 2024
+- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2024–2026
 - [CLR Sneakers — travaux](projets/clr-sneakers-travaux.md) — 2024
 - [Cocktailors — travaux (MATANGA)](projets/cocktailors-travaux.md) — 2024
 - [Concert « Nite » — interviews et spectacle](projets/evt-2024-05-18-concert-nite-interviews-et-spectacle.md) — 2024
@@ -384,37 +384,37 @@
 ### Campagne (43)
 
 - [Cap Esterias Rosé — Élégance de l'instant](projets/cap-esterias.md) — 2026
-- [Delys — Saint-Valentin](projets/delys.md) — 2026
-- [Ecobank — 40 ans & ellever](projets/ecobank.md) — 2026
 - [Friends Studio — Studio photo premium](projets/friends-studio.md) — 2026
-- [La Vache qui rit — Merch « For Good »](projets/la-vache-qui-rit.md) — 2026
+- [Frutas — Jus de fruits](projets/frutas.md) — 2026
 - [Matanga Agency — Casting & marque](projets/matanga-agency.md) — 2026
 - [Musina 9 — Festival](projets/musina-festival.md) — 2026
-- [NSIA Tontines — Campagne assurance](projets/nsia.md) — 2026
+- [NSIA Tontines & Voyages — campagnes 2026](projets/nsia.md) — 2026
 - [Robuste — Packaging aliments](projets/robuste-packaging.md) — 2026
 - [Spawt — La carte du bon goût](projets/spawt.md) — 2026
+- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2026
 - [AGIP — « Kwatta Vibes » (pochette)](projets/cover-musical.md) — 2025
-- [Amigo — Boulangerie & beignets](projets/amigo.md) — 2025
+- [Amigo — farine Spécial Beignets et mascottes](projets/amigo.md) — 2025–2026
 - [BAMS & BTP — Identité corporate](projets/bams-btp.md) — 2025
-- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2025
 - [Bonnet Rouge — « Puissance Lactée » (TCG)](projets/tcg-bonnet-rouge.md) — 2025
 - [Cadyst Farming — Enseigne](projets/enseigne.md) — 2025
-- [Cadyst Grain — Mascotte « Maître Tondo »](projets/cadyst-grain.md) — 2025
+- [Cadyst Grain — farines, jeux et temps forts](projets/cadyst-grain.md) — 2025–2026
 - [Cosmos Boba — Bubble tea](projets/cosmo-boba.md) — 2025
+- [Delys & Barka — fête des parents et Noël 2025](projets/delys.md) — 2025
+- [Ecobank — 40 ans, temps forts et prise de parole](projets/ecobank.md) — 2025–2026
 - [Faire-part — Suite mémorielle](projets/faire-part.md) — 2025
 - [Florida — Vin pétillant](projets/florida.md) — 2025
 - [FriendsFood 225 — Friends Afterwork](projets/friendsfood.md) — 2025
-- [Frutas — Jus de fruits](projets/frutas.md) — 2025
 - [Goodlocs — Soin des locs « ife »](projets/goodlocs.md) — 2025
 - [KOF — Kamer Otaku Festival](projets/kof-festival.md) — 2025
-- [La Pasta — Saisons & Mighty](projets/lapasta.md) — 2025–2026
+- [La Pasta — Pasta First et nouveau look](projets/lapasta.md) — 2025–2026
+- [La Vache qui rit — For Good et rentrées scolaires](projets/la-vache-qui-rit.md) — 2025–2026
 - [MOTION19 — Boutique audiovisuelle](projets/motion19-store.md) — 2025
-- [Peak & Bonnet Rouge — Campagnes saisonnières](projets/friesland-campina.md) — 2025–2026
+- [Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières](projets/friesland-campina.md) — 2025–2026
 - [Robuste — Aliments pour bétail](projets/robuste.md) — 2025
 - [The Burger Bar — travaux](projets/the-burger-bar-travaux.md) — 2025
-- [Tradex 2T — « Moto no di fail »](projets/tradex.md) — 2025
+- [Tradex — lubrifiants, 25 ans et activations](projets/tradex.md) — 2025–2026
 - [UPgraders — Identité d'agence](projets/upgraders-case.md) — 2025
-- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2025
+- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2024–2026
 - [Brasseries du Cameroun — XXL & Top](projets/brasseries-du-cameroun.md) — 2024–2025
 - [LuckiaBet — travaux](projets/luckiabet-travaux.md) — 2024–2025
 - [Xtincell — Marque personnelle](projets/xtincell-brand.md) — 2024–2025
@@ -896,7 +896,7 @@
 
 ### BanaHealth (1)
 
-- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2025
+- [BanaHealth — Facilitation médicale](projets/banahealth.md) — 2024–2026
 
 ### BCSnU — Grand défilé (2)
 
@@ -1067,7 +1067,7 @@
 
 ### Ecobank (1)
 
-- [Ecobank — 40 ans & ellever](projets/ecobank.md) — 2026
+- [Ecobank — 40 ans, temps forts et prise de parole](projets/ecobank.md) — 2025–2026
 
 ### EJARA (1)
 
@@ -1104,11 +1104,11 @@
 ### FrieslandCampina (2)
 
 - [Bonnet Rouge — « Puissance Lactée » (TCG)](projets/tcg-bonnet-rouge.md) — 2025
-- [Peak & Bonnet Rouge — Campagnes saisonnières](projets/friesland-campina.md) — 2025–2026
+- [Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières](projets/friesland-campina.md) — 2025–2026
 
 ### Frutas (1)
 
-- [Frutas — Jus de fruits](projets/frutas.md) — 2025
+- [Frutas — Jus de fruits](projets/frutas.md) — 2026
 
 ### FUL (2)
 
@@ -1146,15 +1146,15 @@
 
 ### Groupe Bel (1)
 
-- [La Vache qui rit — Merch « For Good »](projets/la-vache-qui-rit.md) — 2026
+- [La Vache qui rit — For Good et rentrées scolaires](projets/la-vache-qui-rit.md) — 2025–2026
 
 ### Groupe Cadyst (6)
 
-- [Delys — Saint-Valentin](projets/delys.md) — 2026
 - [Robuste — Packaging aliments](projets/robuste-packaging.md) — 2026
-- [Amigo — Boulangerie & beignets](projets/amigo.md) — 2025
+- [Amigo — farine Spécial Beignets et mascottes](projets/amigo.md) — 2025–2026
 - [Cadyst Farming — Enseigne](projets/enseigne.md) — 2025
-- [Cadyst Grain — Mascotte « Maître Tondo »](projets/cadyst-grain.md) — 2025
+- [Cadyst Grain — farines, jeux et temps forts](projets/cadyst-grain.md) — 2025–2026
+- [Delys & Barka — fête des parents et Noël 2025](projets/delys.md) — 2025
 - [Robuste — Aliments pour bétail](projets/robuste.md) — 2025
 
 ### Groupe Cible (Cible RH) (1)
@@ -1394,7 +1394,7 @@
 
 ### NSIA Assurances (1)
 
-- [NSIA Tontines — Campagne assurance](projets/nsia.md) — 2026
+- [NSIA Tontines & Voyages — campagnes 2026](projets/nsia.md) — 2026
 
 ### NYAMA (1)
 
@@ -1421,7 +1421,7 @@
 
 ### Panzani Cameroun (1)
 
-- [La Pasta — Saisons & Mighty](projets/lapasta.md) — 2025–2026
+- [La Pasta — Pasta First et nouveau look](projets/lapasta.md) — 2025–2026
 
 ### Paradis des Anges (1)
 
@@ -1604,7 +1604,7 @@
 
 ### Tradex (1)
 
-- [Tradex 2T — « Moto no di fail »](projets/tradex.md) — 2025
+- [Tradex — lubrifiants, 25 ans et activations](projets/tradex.md) — 2025–2026
 
 ### U'TAM Complexe (1)
 
@@ -1650,7 +1650,7 @@
 
 ### Villa Corso (1)
 
-- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2025
+- [Villa Corso — Élevage Cane Corso](projets/villa-corso.md) — 2026
 
 ### Voilà Moi (2)
 
@@ -1684,7 +1684,7 @@
 
 - [Bimstr Agency](organisations/bimstr.md) — 2019–2021 · 0 projet(s)
 - [Intelcia](organisations/intelcia.md) — 2015–2016 · 0 projet(s)
-- [MATANGA Agency](organisations/matanga-agency.md) — 2025–… · 18 projet(s)
+- [MATANGA Agency](organisations/matanga-agency.md) — 2025–… · 20 projet(s)
 - [Motion19](organisations/motion19.md) — 2021–2023 · 3 projet(s)
 - [Sellkako](organisations/sellkako.md) — 2016 · 0 projet(s)
 - [Studio Graphique 44](organisations/studio44.md) — 2018 · 1 projet(s)
