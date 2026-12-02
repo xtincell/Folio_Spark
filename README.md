@@ -28,7 +28,11 @@ npm run lint              # next lint
 
 > Le port est forcé à **1009** (depuis `package.json`) au lieu du 3000 par défaut.
 
-Le PDF de la page Projets est recomposé à chaque démarrage en développement et à chaque build depuis le catalogue public, les crédits agence et la sélection éditoriale. Pour le générer seul, lancer `npm run folio:pdf`. Le fichier servi est `public/folio.pdf`.
+Le site recompose `public/folio.pdf` au démarrage en développement et à chaque build. Pour le générer seul, lancer `npm run folio:pdf`.
+
+Chaque page A4 présente deux projets. Le fichier `scripts/folio/edition.fr.json` fixe les paires, les titres, les textes, les légendes et le format de chaque planche (4:3 ou 3:4). Les noms des clients, crédits d’agence, métiers, années et liens proviennent du catalogue du site. Le générateur vérifie que chaque projet public de l’édition figure une seule fois et signale les projets à renseigner avant publication. La fiche Dr Ikito est exclue du PDF.
+
+Pour composer une planche, sélectionner au moins deux vues dans `views`. Utiliser `hero` pour le visuel principal, le numéro de galerie (par exemple `02`) pour une autre création et `mockup` pour une mise en situation existante. Les supports `poster`, `phone`, `screen` et `sleeve` sont composés par `scripts/folio/board.mjs` à partir du visuel principal, ou d’une vue précise comme `phone:03`. Identifier les simulations et les détails agrandis dans la légende. Les visuels complémentaires propres au PDF, dont la story de sortie de Kwatta Vibes, sont fournis avec le générateur.
 
 ---
 
