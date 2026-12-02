@@ -34,6 +34,8 @@ Chaque page A4 présente deux projets. Le fichier `scripts/folio/edition.fr.json
 
 Les couvertures du site et le PDF partagent les planches de `public/folio-planches/`. Chaque mise en situation est produite avec ImageGen sur fond blanc à partir des masters choisis pour le projet. Les imprimés apparaissent sur leur support physique et les contenus numériques sur téléphone. Pour les captures d’interface et les publications à tarif ou à texte précis, on reporte les pixels du master sur le support photographique généré.
 
+Le champ `social` d’une source indique comment présenter le visuel sur un téléphone. Le fil affiche la publication en pleine largeur et peut montrer la suivante du même compte. Les stories associent le master à un décor de campagne ImageGen conservé dans `scripts/folio/assets/social/`. Les variantes de partage et de lecture gardent respectivement le lien et les commandes en dehors du visuel. Chaque légende signale la simulation. Aucun compteur d’audience ou d’engagement n’est ajouté.
+
 Pour actualiser une fiche, vérifier d’abord les masters de campagne ou la version distribuée du produit. Le champ `artwork` conserve les sources, leur empreinte SHA-256 et la description des supports. Régénérer et contrôler la planche, enregistrer le WebP en 1440 × 1080 ou 1080 × 1440, puis mettre à jour les empreintes et la légende. Le build signale tout remplacement de source que la planche ne prend pas encore en compte. Les supports ImageGen et leurs coordonnées de projection sont conservés dans `scripts/folio/assets/supports/` et `scripts/folio/supports.json`. À chaque build, les planches calibrées sont recomposées à partir des masters. Les autres reprennent la photographie de présentation validée.
 
 ---

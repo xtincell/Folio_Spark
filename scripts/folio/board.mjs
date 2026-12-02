@@ -6,6 +6,7 @@ import { randomUUID } from 'node:crypto';
 import { join } from 'node:path';
 import sharp from 'sharp';
 import { renderImprints } from './imprint.mjs';
+import { socialScreen } from './social-screen.mjs';
 
 const supports = JSON.parse(await readFile(new URL('./supports.json', import.meta.url), 'utf8'));
 
@@ -27,7 +28,23 @@ export async function makeBoard(root, project, entry) {
   const support = supports[project.slug];
   if (support) {
     const plate = join(root, 'scripts/folio/assets/supports', project.slug + '.webp');
-    const board = await renderImprints(plate, support.surfaces, originals, dimensions, support.crop);
+    const frames = await Promise.all(
+      sources.map(async ({ social }, index) => {
+        if (!social) return originals[index];
+        const neighbours = sources.map((_, offset) => (index + offset + 1) % sources.length);
+        const next = neighbours.find(
+          (i) => i !== index && sources[i].social?.account === social.account,
+        );
+        return socialScreen(
+          root,
+          originals[index],
+          social,
+          next === undefined ? undefined : originals[next],
+          support.surfaces[index].face,
+        );
+      }),
+    );
+    const board = await renderImprints(plate, support.surfaces, frames, dimensions, support.crop);
     const temporary = target + '.' + randomUUID() + '.tmp';
     try {
       await writeFile(temporary, board);

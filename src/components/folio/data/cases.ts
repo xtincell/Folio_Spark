@@ -69,7 +69,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three contemporary smartphones held horizontally in landscape orientation, in a compact cascading stack with screens entirely visible and visually distinct. Put the real wide screenshots of the creative review tool on their screens without inventing a native mobile interface. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Première capture de La Barre sur un téléphone en mode paysage. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le bureau de revue », La Barre). Troisième capture de La Barre sur un téléphone en mode paysage. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/la-barre/hero.webp","public/work/cases/la-barre/02.webp","public/work/cases/la-barre/03.webp"],
     },
   },
@@ -102,7 +102,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Two printed Ramadan campaign posters in their source proportions and one modern mobile showing the back-to-school campaign. All master artworks are uncropped. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Affiche Ramadan imprimée. Seconde affiche Ramadan imprimée. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nourrissons leurs rêves ! », Bonnet Rouge). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/friesland-campina/hero.webp","public/work/cases/friesland-campina/12.webp","public/work/cases/friesland-campina/04.webp"],
     },
   },
@@ -131,7 +131,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three smartphones, each displaying one distinct complete social post as a square centered in a white full-screen photo viewer. Show all three designs at large size. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« La carte prépayée Ecobank, simplement. », Ecobank). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Prix CEMAC de la plus forte croissance. », Ecobank). Fil social sur téléphone, avec la publication en pleine largeur (« Soutenez vos enfants même de loin. », Ecobank). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/ecobank/hero.webp","public/work/cases/ecobank/03.webp","public/work/cases/ecobank/06.webp"],
     },
   },
@@ -158,7 +158,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Two freestanding printed landscape advertising panels for the English and French Tontines campaigns and a smartphone for the Voyages social artwork. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Panneau imprimé Tontines en français. Panneau imprimé Tontines en anglais. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« NSIA Voyages », NSIA Assurances). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/nsia/hero.webp","public/work/cases/nsia/04.webp","public/work/cases/nsia/07.webp"],
     },
   },
@@ -184,7 +184,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1080×1440",
-      prompt: "A genuine upright 40 by 60 cm printed poster plus a modern smartphone with the square school campaign displayed entirely. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Affiche For Good imprimée au format 40 × 60 cm. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« La rentrée a plus de goût ! », La Vache qui rit). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/la-vache-qui-rit/05.webp","public/work/cases/la-vache-qui-rit/04.webp"],
     },
   },
@@ -240,7 +240,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three sleek smartphones with the real original square social posts, shown centered and completely visible in white picture viewers. Offset the middle phone slightly forward. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Combien de farines vois-tu ? », Cadyst Grain). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Quel lion ouvrira le score ? », Cadyst Grain). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Cadyst Grain). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/cadyst-grain/hero.webp","public/work/cases/cadyst-grain/02.webp","public/work/cases/cadyst-grain/03.webp"],
     },
   },
@@ -327,7 +327,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1080×1440",
-      prompt: "The genuine round printed Cosmos Boba cup with its straw and printed branded takeaway packaging plus a large smartphone presenting the campaign photograph from the third reference. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Gobelet Cosmos Boba avec sa paille. Emballage imprimé de la marque. Téléphone présentant la photographie de campagne dans une simulation de story. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/cosmo-boba/hero.webp","public/work/cases/cosmo-boba/04.webp","public/work/cases/cosmo-boba/03.webp"],
     },
   },
@@ -348,7 +348,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Two smartphones displaying the final Facebook XXL and Twitter Top posts. Preserve the artwork and do not add fabricated social metrics or handles. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Comment souhaites-tu boire ton XXL Energy ? », XXL Energy). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« La fraîcheur en saison des pluies », Top). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/brasseries-du-cameroun/hero.webp","public/work/cases/brasseries-du-cameroun/03.webp"],
     },
   },
@@ -368,7 +368,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Two smartphones side by side in a gentle stagger showing the full original holiday social posts centered on pure white photo-viewer screens, without added copy. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Your 2026 story starts now. », BanaHealth). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Being there for those you love. », BanaHealth). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/banahealth/hero.webp","public/work/cases/banahealth/02.webp"],
     },
   },
@@ -415,7 +415,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three smartphones display the genuine finished square game, product and celebration posts, one complete post per phone. Crisp product photographs. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Interro surprise. Joue et gagne ! », Amigo). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Les bonnes farines font les bons beignets. », Amigo). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Amigo). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/amigo/hero.webp","public/work/cases/amigo/02.webp","public/work/cases/amigo/03.webp"],
     },
   },
@@ -441,7 +441,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "One physical wide printed OOH landscape outdoor panel, one smartphone showing the anniversary square social post, one physical freestanding slender printed vertical Promote banner. All three isolated on white. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Panneau grand format imprimé pour la campagne 2T. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nos gagnants à Bertoua. », Tradex). Kakémono Promote. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/tradex/hero.webp","public/work/cases/tradex/03.webp","public/work/cases/tradex/06.webp"],
     },
   },
@@ -464,7 +464,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Two identical modern near-front-facing smartphones, TWO separate unobstructed screens, each contains the corresponding actual complete screenshot in the exact reference order. Respect SPAWT’s current cream, black and lime brand and the artwork already present. Avoid any invented app UI, older logo or stand-alone mascot. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Accueil actuel de SPAWT sur téléphone, avec la typographie, les couleurs et les images de la capture. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« spawt.online », SPAWT). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/spawt/accueil.webp","public/work/cases/spawt/kaiten.webp"],
     },
   },
@@ -525,7 +525,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "One art-printed square record sleeve, with the black vinyl disc partly visible behind, and a contemporary smartphone showing the distinct original release story, upright. Exact artist, tracklist layout and art. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Pochette carrée imprimée de Kwatta Vibes avec le disque vinyle en partie visible. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Kwatta Vibes est disponible. », AGIP). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/cover-musical/hero.webp","public/folio-masters/kwatta-sortie.webp"],
     },
   },
@@ -549,7 +549,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Final poster from the first source displayed on an upright printed panel; smartphone showing the final ticket-office announcement from the second; third digital programme on a smartphone. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Affiche imprimée de la 9e édition. Fil social sur téléphone, avec la publication en pleine largeur (« La billetterie est ouverte. », Festival Musina). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Matinée écologique et sportive », Festival Musina). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/musina-festival/05.webp","public/folio-masters/musina-pass.webp","public/folio-masters/musina-eco.webp"],
     },
   },
@@ -569,7 +569,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three smartphones each showing exactly one original social announcement for FriendsFood, including the Friends Afterwork flyer. Display each post fully within the screen. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Friends Afterwork à Cocody. », FriendsFood 225). Fil social sur téléphone, avec la publication en pleine largeur (« Réouverture du resto-grill. », FriendsFood 225). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Resto-grill FriendsFood », FriendsFood 225). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/friendsfood/hero.webp","public/work/historique/15-friendsfood-restau/15-friendsfood-restau-01.jpg","public/work/historique/15-friendsfood-restau/15-friendsfood-restau-02.jpg"],
     },
   },
@@ -617,7 +617,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1080×1440",
-      prompt: "An upright smartphone showing the actual mobile homepage screenshot exactly and a small professional printed signature card reproducing only the actual Xtincell brand artwork. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« xtincell.powerupgraders.com », Xtincell). Carte de signature Spark imprimée. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/folio-masters/xtincell.webp","public/work/cases/xtincell-brand/hero.webp"],
     },
   },
@@ -645,7 +645,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three smartphones, each shows one final e-commerce campaign visual. Square social media posts seen completely in their photo viewers. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Sony A7 IV · boîtier nu », MOTION19). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nikon Z6 III », MOTION19). Fil social sur téléphone, avec la publication en pleine largeur (« Canon RF 50 mm f/1.8 STM », MOTION19). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/motion19-store/hero.webp","public/work/cases/motion19-store/08.webp","public/work/cases/motion19-store/06.webp"],
     },
   },
@@ -669,7 +669,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three smartphones with the authentic studio-rental and opening posts from the reference sources, visibly different layouts on device screens. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Arrête de souffrir pour créer. », Friends Studio). Fil social sur téléphone, avec la publication en pleine largeur (« La facture du stress. », Friends Studio). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nous sommes ouverts ! », Friends Studio). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/friends-studio/hero.webp","public/work/cases/friends-studio/02.webp","public/work/cases/friends-studio/04.webp"],
     },
   },
@@ -693,7 +693,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three mobile phones showing three distinct finished Matanga casting campaign posts. Respect original talent portraits and headlines, show entire each post. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« J’aime être avec les autres. », Matanga Agency). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Silence… La présidente va parler ! », Matanga Agency). Fil social sur téléphone, avec la publication en pleine largeur (« Je suis bâtisseuse. », Matanga Agency). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/matanga-agency/hero.webp","public/work/cases/matanga-agency/02.webp","public/work/cases/matanga-agency/03.webp"],
     },
   },
@@ -720,7 +720,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1080×1440",
-      prompt: "A smartphone containing the Miss and Master digital release and tangible printed festival entry passes made from the final badge artwork in the second reference. Distinct types are separately readable. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Téléphone montrant le visuel Miss & Master dans une simulation de story. Pass imprimés du festival avec les illustrations et la typographie du master. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/kof-festival/hero.webp","public/work/cases/kof-festival/05.webp"],
     },
   },
@@ -905,7 +905,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Three smartphones in landscape orientation showing the original three wide colour-graded advertising scenes as horizontal video stills on actual mobile screens. No invented playback controls or text. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Composer sur un fond de studio blanc. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« À la terrasse », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Un jus à partager », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le goût de l’orange », Frutas). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
       references: ["public/work/cases/frutas/hero.webp","public/work/cases/frutas/03.webp","public/work/cases/frutas/05.webp"],
     },
   },

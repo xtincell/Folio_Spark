@@ -9,9 +9,9 @@
         "context": "FrieslandCampina décline Peak, Bonnet Rouge et ses autres marques laitières selon les marchés et le calendrier.",
         "challenge": "Comment passer du Ramadan à la rentrée sans perdre les repères propres à chaque marque ?",
         "solution": "Pour le Ramadan, Peak et Bonnet Rouge gardent chacun leurs couleurs et leur signature. À la rentrée, le visuel Bonnet Rouge met en avant l’offre dans un format adapté au téléphone.",
-        "caption": "Affiches du Ramadan pour Peak et Bonnet Rouge, puis publication de rentrée sur mobile.",
+        "caption": "Affiches du Ramadan et simulation de story Bonnet Rouge.",
         "artwork": {
-          "brief": "Two printed Ramadan campaign posters in their source proportions and one modern mobile showing the back-to-school campaign. All master artworks are uncropped.",
+          "brief": "Composer sur un fond de studio blanc. Affiche Ramadan imprimée. Seconde affiche Ramadan imprimée. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nourrissons leurs rêves ! », Bonnet Rouge). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/friesland-campina/hero.webp",
@@ -23,7 +23,14 @@
             },
             {
               "file": "public/work/cases/friesland-campina/04.webp",
-              "sha256": "06a15979d6d4769ee0ea611d6df77683e37df29f2e070c6aa76916169822101a"
+              "sha256": "06a15979d6d4769ee0ea611d6df77683e37df29f2e070c6aa76916169822101a",
+              "social": {
+                "format": "story",
+                "account": "Bonnet Rouge",
+                "accent": "#a5222a",
+                "label": "Nourrissons leurs rêves !",
+                "backdrop": "scripts/folio/assets/social/friesland-campina.webp"
+              }
             }
           ]
         }
@@ -66,21 +73,40 @@
         "context": "Ecobank communique sur ses offres et sur son quarantième anniversaire, notamment en Centrafrique.",
         "challenge": "Donner à une carte prépayée, à un prix institutionnel et à un message aux parents une signature commune.",
         "solution": "Le bleu et le logo anniversaire stabilisent le cadre. Le portrait, le bloc titre et le produit prennent tour à tour la première place.",
-        "caption": "Trois publications Ecobank sur mobile, de la carte prépayée au soutien aux familles.",
+        "caption": "Carte prépayée, prix CEMAC et message aux familles en simulation de fil et de story.",
         "artwork": {
-          "brief": "Three smartphones, each displaying one distinct complete social post as a square centered in a white full-screen photo viewer. Show all three designs at large size.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« La carte prépayée Ecobank, simplement. », Ecobank). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Prix CEMAC de la plus forte croissance. », Ecobank). Fil social sur téléphone, avec la publication en pleine largeur (« Soutenez vos enfants même de loin. », Ecobank). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/ecobank/hero.webp",
-              "sha256": "711fb422f3d58b319eff9da9b22682c00400a72792a7ccdd1d0d6187eec804d3"
+              "sha256": "711fb422f3d58b319eff9da9b22682c00400a72792a7ccdd1d0d6187eec804d3",
+              "social": {
+                "format": "feed",
+                "account": "Ecobank",
+                "accent": "#007dab",
+                "label": "La carte prépayée Ecobank, simplement."
+              }
             },
             {
               "file": "public/work/cases/ecobank/03.webp",
-              "sha256": "2cb82a8a576e8835a0c4fd96cdfe8aab07c02b512ff686ca00e2522a3259ad70"
+              "sha256": "2cb82a8a576e8835a0c4fd96cdfe8aab07c02b512ff686ca00e2522a3259ad70",
+              "social": {
+                "format": "story",
+                "account": "Ecobank",
+                "accent": "#007dab",
+                "label": "Prix CEMAC de la plus forte croissance.",
+                "backdrop": "scripts/folio/assets/social/ecobank.webp"
+              }
             },
             {
               "file": "public/work/cases/ecobank/06.webp",
-              "sha256": "7e886beaaacf31b9742edbbc5ebf642d610cc9d6fab2aee44818fc2677f6efc0"
+              "sha256": "7e886beaaacf31b9742edbbc5ebf642d610cc9d6fab2aee44818fc2677f6efc0",
+              "social": {
+                "format": "feed",
+                "account": "Ecobank",
+                "accent": "#007dab",
+                "label": "Soutenez vos enfants même de loin."
+              }
             }
           ]
         }
@@ -92,9 +118,9 @@
         "context": "Avec NSIA Tontines, l’assureur prend en charge certaines obligations de la tontine en cas de décès ou d’invalidité.",
         "challenge": "Expliquer une protection financière dans le temps de lecture d’une affiche de rue.",
         "solution": "Chaque affiche part d’un métier reconnaissable et donne un contact WhatsApp. Les versions française et anglaise partagent un bandeau marine. Voyages reprend le couple image et promesse.",
-        "caption": "Affiches NSIA Tontines et publication NSIA Voyages sur mobile.",
+        "caption": "Affiches Tontines et simulation de lecture sociale du visuel NSIA Voyages.",
         "artwork": {
-          "brief": "Two freestanding printed landscape advertising panels for the English and French Tontines campaigns and a smartphone for the Voyages social artwork.",
+          "brief": "Composer sur un fond de studio blanc. Panneau imprimé Tontines en français. Panneau imprimé Tontines en anglais. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« NSIA Voyages », NSIA Assurances). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/nsia/hero.webp",
@@ -106,7 +132,13 @@
             },
             {
               "file": "public/work/cases/nsia/07.webp",
-              "sha256": "1b2f502300946eee350231f519a6c3b37117aa3b2b057c33b9c8b24cd8c48860"
+              "sha256": "1b2f502300946eee350231f519a6c3b37117aa3b2b057c33b9c8b24cd8c48860",
+              "social": {
+                "format": "player",
+                "account": "NSIA Assurances",
+                "accent": "#234b85",
+                "label": "NSIA Voyages"
+              }
             }
           ]
         }
@@ -123,9 +155,9 @@
         "context": "Bel décline For Good en Afrique de l’Ouest et du Centre. Une boîte achetée correspond à une portion donnée aux enfants des villages SOS.",
         "challenge": "Faire comprendre le geste solidaire et conserver la familiarité de la marque entre deux rentrées.",
         "solution": "L’affiche For Good associe le repas familial à la promesse de don. Sur le post de rentrée, le cartable, la boîte et les portions traduisent l’offre en un goûter concret.",
-        "caption": "Affiche For Good et publication mobile de la rentrée 2026.",
+        "caption": "Affiche For Good et simulation de story pour la rentrée.",
         "artwork": {
-          "brief": "A genuine upright 40 by 60 cm printed poster plus a modern smartphone with the square school campaign displayed entirely.",
+          "brief": "Composer sur un fond de studio blanc. Affiche For Good imprimée au format 40 × 60 cm. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« La rentrée a plus de goût ! », La Vache qui rit). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/la-vache-qui-rit/05.webp",
@@ -133,7 +165,14 @@
             },
             {
               "file": "public/work/cases/la-vache-qui-rit/04.webp",
-              "sha256": "d3a212c366d98ab1e8a43c9e7784ca8aac650586738f291de94d196ea06ce18e"
+              "sha256": "d3a212c366d98ab1e8a43c9e7784ca8aac650586738f291de94d196ea06ce18e",
+              "social": {
+                "format": "story",
+                "account": "La Vache qui rit",
+                "accent": "#c92a2c",
+                "label": "La rentrée a plus de goût !",
+                "backdrop": "scripts/folio/assets/social/la-vache-qui-rit.webp"
+              }
             }
           ]
         }
@@ -172,21 +211,40 @@
         "context": "Cadyst Grain, meunier du groupe Cadyst, anime ses publications autour des farines, de la CAN et du calendrier local.",
         "challenge": "Inviter le public à participer même lorsque le sujet du jour change complètement.",
         "solution": "Le premier post fait compter les sacs. Le suivant invite à pronostiquer un but. Une vague rouge et les deux logos en pied assurent la continuité.",
-        "caption": "Jeu de comptage, pronostic de la CAN et message de l’Assomption sur mobile.",
+        "caption": "Comptage, CAN et Assomption en simulation de fil et de story.",
         "artwork": {
-          "brief": "Three sleek smartphones with the real original square social posts, shown centered and completely visible in white picture viewers. Offset the middle phone slightly forward.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Combien de farines vois-tu ? », Cadyst Grain). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Quel lion ouvrira le score ? », Cadyst Grain). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Cadyst Grain). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/cadyst-grain/hero.webp",
-              "sha256": "252b25f30b2e0843f20267779311fcbaa0d9f8b1eae86dd3cb7b71a77409272d"
+              "sha256": "252b25f30b2e0843f20267779311fcbaa0d9f8b1eae86dd3cb7b71a77409272d",
+              "social": {
+                "format": "feed",
+                "account": "Cadyst Grain",
+                "accent": "#b02125",
+                "label": "Combien de farines vois-tu ?"
+              }
             },
             {
               "file": "public/work/cases/cadyst-grain/02.webp",
-              "sha256": "a259fd40ea2075512e253c7d7073395ee8aed193214bda966f6b9002826eb38b"
+              "sha256": "a259fd40ea2075512e253c7d7073395ee8aed193214bda966f6b9002826eb38b",
+              "social": {
+                "format": "story",
+                "account": "Cadyst Grain",
+                "accent": "#b02125",
+                "label": "Quel lion ouvrira le score ?",
+                "backdrop": "scripts/folio/assets/social/cadyst-grain.webp"
+              }
             },
             {
               "file": "public/work/cases/cadyst-grain/03.webp",
-              "sha256": "e792768302d28c858616e1e14c8ab864c6cc0830b7b008aeb7ef4a82f70dd699"
+              "sha256": "e792768302d28c858616e1e14c8ab864c6cc0830b7b008aeb7ef4a82f70dd699",
+              "social": {
+                "format": "feed",
+                "account": "Cadyst Grain",
+                "accent": "#b02125",
+                "label": "Bonne fête de l’Assomption."
+              }
             }
           ]
         }
@@ -198,21 +256,40 @@
         "context": "Amigo est la farine Spécial Beignets de Cadyst Grain. À la rentrée, la marque lance une « interro surprise ».",
         "challenge": "Faire reconnaître la farine à travers trois publications qui parlent de jeu, de cuisine et de fête.",
         "solution": "Le tableau de classe lance le jeu. Les beignets illustrent la promesse produit. La signature Amigo en pied relie les trois publications.",
-        "caption": "Jeu de rentrée, promesse produit et publication de l’Assomption sur mobile.",
+        "caption": "Rentrée, beignets et Assomption en simulation de fil et de story.",
         "artwork": {
-          "brief": "Three smartphones display the genuine finished square game, product and celebration posts, one complete post per phone. Crisp product photographs.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Interro surprise. Joue et gagne ! », Amigo). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Les bonnes farines font les bons beignets. », Amigo). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Amigo). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/amigo/hero.webp",
-              "sha256": "c90adf2cfc602dbef94d09f01cdd28aa887a0e21648012b0fbcf41f3b156f436"
+              "sha256": "c90adf2cfc602dbef94d09f01cdd28aa887a0e21648012b0fbcf41f3b156f436",
+              "social": {
+                "format": "feed",
+                "account": "Amigo",
+                "accent": "#b31a2a",
+                "label": "Interro surprise. Joue et gagne !"
+              }
             },
             {
               "file": "public/work/cases/amigo/02.webp",
-              "sha256": "a9fd3d146a903d6fde572dcf75c5b7a7830b020377a9b475c5fc335fd641f0dd"
+              "sha256": "a9fd3d146a903d6fde572dcf75c5b7a7830b020377a9b475c5fc335fd641f0dd",
+              "social": {
+                "format": "story",
+                "account": "Amigo",
+                "accent": "#b31a2a",
+                "label": "Les bonnes farines font les bons beignets.",
+                "backdrop": "scripts/folio/assets/social/amigo.webp"
+              }
             },
             {
               "file": "public/work/cases/amigo/03.webp",
-              "sha256": "4b64109020c3c35ecc64b4c46eaa011d06fc184f235834b324c73328c0b89610"
+              "sha256": "4b64109020c3c35ecc64b4c46eaa011d06fc184f235834b324c73328c0b89610",
+              "social": {
+                "format": "feed",
+                "account": "Amigo",
+                "accent": "#b31a2a",
+                "label": "Bonne fête de l’Assomption."
+              }
             }
           ]
         }
@@ -282,9 +359,9 @@
         "context": "Tradex présente son lubrifiant 2T JASO FC, puis célèbre les 25 ans du distributeur et ses opérations en station.",
         "challenge": "Faire le lien entre la référence technique de l’huile et la journée de travail d’un conducteur.",
         "solution": "Le motard porte le master « Ton moteur, mon combat ». Le rouge, le produit et la signature restent lisibles sur les supports anniversaire et en station.",
-        "caption": "Affichage lubrifiant 2T, publication anniversaire sur mobile et kakémono Promote.",
+        "caption": "Affiche 2T, simulation de story anniversaire et kakémono Promote.",
         "artwork": {
-          "brief": "One physical wide printed OOH landscape outdoor panel, one smartphone showing the anniversary square social post, one physical freestanding slender printed vertical Promote banner. All three isolated on white.",
+          "brief": "Composer sur un fond de studio blanc. Panneau grand format imprimé pour la campagne 2T. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nos gagnants à Bertoua. », Tradex). Kakémono Promote. Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/tradex/hero.webp",
@@ -292,7 +369,14 @@
             },
             {
               "file": "public/work/cases/tradex/03.webp",
-              "sha256": "0010beb78fc03a9d6c480686acaa623ceaa0e5f10dc04ba2c987690c563ca5bc"
+              "sha256": "0010beb78fc03a9d6c480686acaa623ceaa0e5f10dc04ba2c987690c563ca5bc",
+              "social": {
+                "format": "story",
+                "account": "Tradex",
+                "accent": "#b71e32",
+                "label": "Nos gagnants à Bertoua.",
+                "backdrop": "scripts/folio/assets/social/tradex.webp"
+              }
             },
             {
               "file": "public/work/cases/tradex/06.webp",
@@ -308,21 +392,40 @@
         "context": "MOTION19 vend du matériel audiovisuel au Cameroun. La série associe les boîtiers Sony et Nikon à des offres d’objectifs.",
         "challenge": "Permettre de comparer des références techniques dès la lecture du post.",
         "solution": "Le produit, sa référence et son prix occupent chacun une zone distincte. Sur mobile, le lecteur peut comparer les offres sans quitter la publication.",
-        "caption": "Offres Sony A7 IV, Nikon Z6 III et objectif Canon sur mobile.",
+        "caption": "Sony, Nikon et Canon dans un fil et une story de démonstration.",
         "artwork": {
-          "brief": "Three smartphones, each shows one final e-commerce campaign visual. Square social media posts seen completely in their photo viewers.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Sony A7 IV · boîtier nu », MOTION19). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nikon Z6 III », MOTION19). Fil social sur téléphone, avec la publication en pleine largeur (« Canon RF 50 mm f/1.8 STM », MOTION19). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/motion19-store/hero.webp",
-              "sha256": "dd2caf22eaac27e0332b1c2c33192b001cde0b7834808a5fb6d05835a071b14f"
+              "sha256": "dd2caf22eaac27e0332b1c2c33192b001cde0b7834808a5fb6d05835a071b14f",
+              "social": {
+                "format": "feed",
+                "account": "MOTION19",
+                "accent": "#29489b",
+                "label": "Sony A7 IV · boîtier nu"
+              }
             },
             {
               "file": "public/work/cases/motion19-store/08.webp",
-              "sha256": "5c3902c1bd575975bd9d779cd5de5dfe041156d572ea7a2ae3f7881fab2dff3b"
+              "sha256": "5c3902c1bd575975bd9d779cd5de5dfe041156d572ea7a2ae3f7881fab2dff3b",
+              "social": {
+                "format": "story",
+                "account": "MOTION19",
+                "accent": "#29489b",
+                "label": "Nikon Z6 III",
+                "backdrop": "scripts/folio/assets/social/motion19-store.webp"
+              }
             },
             {
               "file": "public/work/cases/motion19-store/06.webp",
-              "sha256": "dcba2a83e60c1cd73968f9021fbab71932c1daa979d6a2938e44ac4918ac8b3f"
+              "sha256": "dcba2a83e60c1cd73968f9021fbab71932c1daa979d6a2938e44ac4918ac8b3f",
+              "social": {
+                "format": "feed",
+                "account": "MOTION19",
+                "accent": "#29489b",
+                "label": "Canon RF 50 mm f/1.8 STM"
+              }
             }
           ]
         }
@@ -418,17 +521,30 @@
         "context": "BanaHealth facilite les parcours de soins entre pays africains et l’Afrique du Sud. Ses publications accompagnent Noël et le Nouvel An.",
         "challenge": "Rester identifiable pendant les fêtes tout en adoptant une parole plus personnelle.",
         "solution": "Le feu d’artifice accompagne les vœux du Nouvel An. À Noël, le portrait de famille et le message de présence donnent à la marque un ton plus personnel.",
-        "caption": "Les deux publications de vœux de BanaHealth sur mobile.",
+        "caption": "Vœux du Nouvel An et de Noël en simulation de fil et de story.",
         "artwork": {
-          "brief": "Two smartphones side by side in a gentle stagger showing the full original holiday social posts centered on pure white photo-viewer screens, without added copy.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Your 2026 story starts now. », BanaHealth). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Being there for those you love. », BanaHealth). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/banahealth/hero.webp",
-              "sha256": "f296ec304f2c06584713b8e6a2dd5d5f2da098f1bf745bd2d02168d9547ff396"
+              "sha256": "f296ec304f2c06584713b8e6a2dd5d5f2da098f1bf745bd2d02168d9547ff396",
+              "social": {
+                "format": "feed",
+                "account": "BanaHealth",
+                "accent": "#19796f",
+                "label": "Your 2026 story starts now."
+              }
             },
             {
               "file": "public/work/cases/banahealth/02.webp",
-              "sha256": "b1eb1292617d3be222ebac865ddee0bc2dc6c3e486fea7b22de7e2b6da07ab42"
+              "sha256": "b1eb1292617d3be222ebac865ddee0bc2dc6c3e486fea7b22de7e2b6da07ab42",
+              "social": {
+                "format": "story",
+                "account": "BanaHealth",
+                "accent": "#19796f",
+                "label": "Being there for those you love.",
+                "backdrop": "scripts/folio/assets/social/banahealth.webp"
+              }
             }
           ]
         }
@@ -445,9 +561,9 @@
         "context": "À Yaoundé, le Kamer Otaku Festival célèbre ses cinq ans. Après la photographie de la première édition, la direction artistique se poursuit avec UPgraders.",
         "challenge": "Donner une identité au festival tout en aidant les visiteurs à distinguer les accès.",
         "solution": "Le visuel Miss & Master présente les participants. Les pass imprimés reprennent l’univers du festival et différencient les accès par leur graphisme.",
-        "caption": "Campagne Miss & Master sur mobile et badges d’accès imprimés.",
+        "caption": "Simulation de story Miss & Master et pass imprimés du festival.",
         "artwork": {
-          "brief": "A smartphone containing the Miss and Master digital release and tangible printed festival entry passes made from the final badge artwork in the second reference. Distinct types are separately readable.",
+          "brief": "Composer sur un fond de studio blanc. Téléphone montrant le visuel Miss & Master dans une simulation de story. Pass imprimés du festival avec les illustrations et la typographie du master. Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/kof-festival/hero.webp",
@@ -467,9 +583,9 @@
         "context": "La neuvième édition du festival Musina prend pour thème « L’ancestralité dans la modernité ».",
         "challenge": "Traduire le thème en une image que l’on puisse décliner de l’affiche aux annonces pratiques.",
         "solution": "La spirale de poissons porte l’affiche. La billetterie présente les tarifs dans un tableau. La matinée écologique et sportive s’annonce avec une photographie de terrain.",
-        "caption": "Affiche de Musina 9, billetterie et matinée écologique sur mobile.",
+        "caption": "Affiche Musina 9, billetterie en fil et matinée en story simulés.",
         "artwork": {
-          "brief": "Final poster from the first source displayed on an upright printed panel; smartphone showing the final ticket-office announcement from the second; third digital programme on a smartphone.",
+          "brief": "Composer sur un fond de studio blanc. Affiche imprimée de la 9e édition. Fil social sur téléphone, avec la publication en pleine largeur (« La billetterie est ouverte. », Festival Musina). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Matinée écologique et sportive », Festival Musina). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/musina-festival/05.webp",
@@ -477,11 +593,24 @@
             },
             {
               "file": "public/folio-masters/musina-pass.webp",
-              "sha256": "a739f7f3d1405413d8fbfd6946dbc3ddc304652966f2cd49823c2ad67db9cda3"
+              "sha256": "a739f7f3d1405413d8fbfd6946dbc3ddc304652966f2cd49823c2ad67db9cda3",
+              "social": {
+                "format": "feed",
+                "account": "Festival Musina",
+                "accent": "#154e60",
+                "label": "La billetterie est ouverte."
+              }
             },
             {
               "file": "public/folio-masters/musina-eco.webp",
-              "sha256": "e539c40d30525b8e2996d5d076ee96aefe49203c5626efd585babb2c95706677"
+              "sha256": "e539c40d30525b8e2996d5d076ee96aefe49203c5626efd585babb2c95706677",
+              "social": {
+                "format": "story",
+                "account": "Festival Musina",
+                "accent": "#154e60",
+                "label": "Matinée écologique et sportive",
+                "backdrop": "scripts/folio/assets/social/musina-festival.webp"
+              }
             }
           ]
         }
@@ -498,9 +627,9 @@
         "context": "SPAWT aide à choisir où manger à Abidjan. Sa vitrine mobile donne accès aux trouvailles de la Bande et à l’application Android.",
         "challenge": "Passer d’une envie de sortie à une adresse dont on comprend le quartier, le budget et les avis.",
         "solution": "L’accueil invite à découvrir les tables. La fiche Kaiten réunit l’adresse, les repères de budget et l’avis de la Bande. Le téléchargement Android reste accessible depuis la vitrine.",
-        "caption": "Captures de l’accueil mobile de SPAWT et de la fiche publique du restaurant Kaiten.",
+        "caption": "Accueil mobile de SPAWT et simulation de partage de la fiche Kaiten en story.",
         "artwork": {
-          "brief": "Two identical modern near-front-facing smartphones, TWO separate unobstructed screens, each contains the corresponding actual complete screenshot in the exact reference order. Respect SPAWT’s current cream, black and lime brand and the artwork already present. Avoid any invented app UI, older logo or stand-alone mascot.",
+          "brief": "Composer sur un fond de studio blanc. Accueil actuel de SPAWT sur téléphone, avec la typographie, les couleurs et les images de la capture. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« spawt.online », SPAWT). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/spawt/accueil.webp",
@@ -508,7 +637,13 @@
             },
             {
               "file": "public/work/cases/spawt/kaiten.webp",
-              "sha256": "fcb70e5ce5bfd144ff9b85f3334ce16cdd46f3d69ec2af50fd5520729fc5ac86"
+              "sha256": "fcb70e5ce5bfd144ff9b85f3334ce16cdd46f3d69ec2af50fd5520729fc5ac86",
+              "social": {
+                "format": "link",
+                "account": "SPAWT",
+                "accent": "#264d36",
+                "label": "spawt.online"
+              }
             }
           ],
           "verified": {
@@ -529,9 +664,9 @@
         "context": "La Barre, outil du programme Shinkiro porté par UPgraders, réunit briefs, pistes et versions dans le poste de travail du directeur créatif.",
         "challenge": "Les premiers retours pointaient l’effort nécessaire pour atteindre une décision de revue.",
         "solution": "Le bureau réunit une pièce, sa version et ses retours. La galerie et la liste des projets offrent deux accès au même fonds de travail.",
-        "caption": "Galerie, bureau de revue et liste des projets de La Barre, présentés sur écrans mobiles.",
+        "caption": "Captures de La Barre. Le bureau de revue est présenté dans un lecteur social simulé.",
         "artwork": {
-          "brief": "Three contemporary smartphones held horizontally in landscape orientation, in a compact cascading stack with screens entirely visible and visually distinct. Put the real wide screenshots of the creative review tool on their screens without inventing a native mobile interface.",
+          "brief": "Composer sur un fond de studio blanc. Première capture de La Barre sur un téléphone en mode paysage. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le bureau de revue », La Barre). Troisième capture de La Barre sur un téléphone en mode paysage. Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/la-barre/hero.webp",
@@ -539,7 +674,13 @@
             },
             {
               "file": "public/work/cases/la-barre/02.webp",
-              "sha256": "d3cc2c0d1f9b7308e4523a820e3d013ba35a5bb89c6927e886c6ffa2fb73a17f"
+              "sha256": "d3cc2c0d1f9b7308e4523a820e3d013ba35a5bb89c6927e886c6ffa2fb73a17f",
+              "social": {
+                "format": "player",
+                "account": "La Barre",
+                "accent": "#28455d",
+                "label": "Le bureau de revue"
+              }
             },
             {
               "file": "public/work/cases/la-barre/03.webp",
@@ -609,21 +750,39 @@
         "context": "Pour les jus en brique Frutas de SOFAVINC, la campagne passe du bureau à la terrasse en fin de journée.",
         "challenge": "Montrer la place de la boisson dans des moments collectifs sans perdre de vue la brique.",
         "solution": "Le vert relie les scènes. Le geste de boire ou de tendre la brique replace le produit entre les personnages.",
-        "caption": "Trois images de campagne Frutas en lecture mobile horizontale.",
+        "caption": "Trois scènes de campagne dans une simulation de diaporama social.",
         "artwork": {
-          "brief": "Three smartphones in landscape orientation showing the original three wide colour-graded advertising scenes as horizontal video stills on actual mobile screens. No invented playback controls or text.",
+          "brief": "Composer sur un fond de studio blanc. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« À la terrasse », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Un jus à partager », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le goût de l’orange », Frutas). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/frutas/hero.webp",
-              "sha256": "97b0ee6532800ec6bca81a942e1fbb3882a3b95141f8917efaf84cc5e443e48e"
+              "sha256": "97b0ee6532800ec6bca81a942e1fbb3882a3b95141f8917efaf84cc5e443e48e",
+              "social": {
+                "format": "player",
+                "account": "Frutas",
+                "accent": "#387a43",
+                "label": "À la terrasse"
+              }
             },
             {
               "file": "public/work/cases/frutas/03.webp",
-              "sha256": "4fcc80db7a3ea9c5b950a5eb123154fc37821ae5445ea6c44f99b64cd5ea043d"
+              "sha256": "4fcc80db7a3ea9c5b950a5eb123154fc37821ae5445ea6c44f99b64cd5ea043d",
+              "social": {
+                "format": "player",
+                "account": "Frutas",
+                "accent": "#387a43",
+                "label": "Un jus à partager"
+              }
             },
             {
               "file": "public/work/cases/frutas/05.webp",
-              "sha256": "dfd435a3dd80a9963dfc8d5f768f0e121132a46f9a175f1c8996ddf850c718ad"
+              "sha256": "dfd435a3dd80a9963dfc8d5f768f0e121132a46f9a175f1c8996ddf850c718ad",
+              "social": {
+                "format": "player",
+                "account": "Frutas",
+                "accent": "#387a43",
+                "label": "Le goût de l’orange"
+              }
             }
           ]
         }
@@ -635,9 +794,9 @@
         "context": "Cosmos Boba construit un univers cosmique autour du bubble tea et de son gobelet rond.",
         "challenge": "Faire fonctionner la même idée dans le logo, sur le contenant et dans la campagne.",
         "solution": "La paille et la forme du gobelet entrent dans le dessin du signe. La signature manuscrite revient sur le pack et dans les visuels d’ambiance.",
-        "caption": "Gobelet imprimé, signature Cosmos Boba et photographie de campagne sur mobile.",
+        "caption": "Gobelet, emballage imprimé et simulation de story Cosmos Boba.",
         "artwork": {
-          "brief": "The genuine round printed Cosmos Boba cup with its straw and printed branded takeaway packaging plus a large smartphone presenting the campaign photograph from the third reference.",
+          "brief": "Composer sur un fond de studio blanc. Gobelet Cosmos Boba avec sa paille. Emballage imprimé de la marque. Téléphone présentant la photographie de campagne dans une simulation de story. Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/cosmo-boba/hero.webp",
@@ -666,21 +825,39 @@
         "context": "FriendsFood 225 réunit son public à Cocody, à Abidjan, autour de grillades et de soirées afterwork.",
         "challenge": "Faire lire l’occasion et les informations pratiques en un coup d’œil sur mobile.",
         "solution": "Le titre Friends Afterwork occupe le haut du flyer. Grillades et boisson installent l’ambiance. Les autres supports invitent à retrouver le restaurant.",
-        "caption": "Le flyer Friends Afterwork et deux publications du restaurant sur mobile.",
+        "caption": "Afterwork et réouverture du restaurant en simulation de fil et de story.",
         "artwork": {
-          "brief": "Three smartphones each showing exactly one original social announcement for FriendsFood, including the Friends Afterwork flyer. Display each post fully within the screen.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Friends Afterwork à Cocody. », FriendsFood 225). Fil social sur téléphone, avec la publication en pleine largeur (« Réouverture du resto-grill. », FriendsFood 225). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Resto-grill FriendsFood », FriendsFood 225). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/friendsfood/hero.webp",
-              "sha256": "ec1058358f8ead99b71d715dad55f8bb1aadd2fdca774f6c9c74a947984e934f"
+              "sha256": "ec1058358f8ead99b71d715dad55f8bb1aadd2fdca774f6c9c74a947984e934f",
+              "social": {
+                "format": "feed",
+                "account": "FriendsFood 225",
+                "accent": "#74542e",
+                "label": "Friends Afterwork à Cocody."
+              }
             },
             {
               "file": "public/work/historique/15-friendsfood-restau/15-friendsfood-restau-01.jpg",
-              "sha256": "e2a3e6ee22c617ea9e7a007376bf544adc1aabb1d885475fcb1202c5381e7a14"
+              "sha256": "e2a3e6ee22c617ea9e7a007376bf544adc1aabb1d885475fcb1202c5381e7a14",
+              "social": {
+                "format": "feed",
+                "account": "FriendsFood 225",
+                "accent": "#74542e",
+                "label": "Réouverture du resto-grill."
+              }
             },
             {
               "file": "public/work/historique/15-friendsfood-restau/15-friendsfood-restau-02.jpg",
-              "sha256": "a63e3305bf1df233c9234999eedc76e5d4b1d244a49022315090bf9b1b376518"
+              "sha256": "a63e3305bf1df233c9234999eedc76e5d4b1d244a49022315090bf9b1b376518",
+              "social": {
+                "format": "story",
+                "account": "FriendsFood 225",
+                "accent": "#74542e",
+                "label": "Resto-grill FriendsFood"
+              }
             }
           ]
         }
@@ -692,17 +869,30 @@
         "context": "Les Brasseries du Cameroun prennent la parole sur les réseaux avec XXL Energy et le soda Top.",
         "challenge": "Faire participer les lecteurs tout en donnant à chaque marque son propre ton.",
         "solution": "XXL invite le lecteur à choisir son niveau de froid. Top joue avec les types de fraîcheur en saison des pluies, dans un format horizontal adapté à la lecture sur téléphone.",
-        "caption": "Publications de XXL Energy et Top sur mobile.",
+        "caption": "Story XXL Energy et publication Top en lecture horizontale simulée.",
         "artwork": {
-          "brief": "Two smartphones displaying the final Facebook XXL and Twitter Top posts. Preserve the artwork and do not add fabricated social metrics or handles.",
+          "brief": "Composer sur un fond de studio blanc. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Comment souhaites-tu boire ton XXL Energy ? », XXL Energy). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« La fraîcheur en saison des pluies », Top). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/brasseries-du-cameroun/hero.webp",
-              "sha256": "31b14e8805af5111e7a4749e94db78ff6d6c9b978b2b0dd7541195c46ffad0a1"
+              "sha256": "31b14e8805af5111e7a4749e94db78ff6d6c9b978b2b0dd7541195c46ffad0a1",
+              "social": {
+                "format": "story",
+                "account": "XXL Energy",
+                "accent": "#705d13",
+                "label": "Comment souhaites-tu boire ton XXL Energy ?",
+                "backdrop": "scripts/folio/assets/social/brasseries-du-cameroun.webp"
+              }
             },
             {
               "file": "public/work/cases/brasseries-du-cameroun/03.webp",
-              "sha256": "ec789f86b136974cdb64672c3218075790d0edc45c36d24b0dd810a17206feeb"
+              "sha256": "ec789f86b136974cdb64672c3218075790d0edc45c36d24b0dd810a17206feeb",
+              "social": {
+                "format": "player",
+                "account": "Top",
+                "accent": "#705d13",
+                "label": "La fraîcheur en saison des pluies"
+              }
             }
           ]
         }
@@ -772,13 +962,19 @@
         "context": "Xtincell est la signature d’Alexandre Djengue, directeur créatif et photographe. Son portfolio présente sa pratique et ses projets.",
         "challenge": "Relier l’emblème Spark à une expérience de lecture adaptée au téléphone.",
         "solution": "La signature donne son nom au site. L’accueil situe le métier et la ville, puis ouvre le parcours vers les projets. Sur papier, la flamme et le lettrage portent seuls l’identité.",
-        "caption": "La vitrine Xtincell sur mobile et la signature Spark imprimée.",
+        "caption": "Simulation de story renvoyant au portfolio et carte de signature Spark.",
         "artwork": {
-          "brief": "An upright smartphone showing the actual mobile homepage screenshot exactly and a small professional printed signature card reproducing only the actual Xtincell brand artwork.",
+          "brief": "Composer sur un fond de studio blanc. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« xtincell.powerupgraders.com », Xtincell). Carte de signature Spark imprimée. Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/folio-masters/xtincell.webp",
-              "sha256": "8e9e9d68cf38dba91318b0c0e26e44fb7a172f2c5c7da02e9822a0ab436613b7"
+              "sha256": "8e9e9d68cf38dba91318b0c0e26e44fb7a172f2c5c7da02e9822a0ab436613b7",
+              "social": {
+                "format": "link",
+                "account": "Xtincell",
+                "accent": "#a64328",
+                "label": "xtincell.powerupgraders.com"
+              }
             },
             {
               "file": "public/work/cases/xtincell-brand/hero.webp",
@@ -794,21 +990,40 @@
         "context": "Matanga Agency décline sa communication entre appels à casting et contenus de marque.",
         "challenge": "Permettre aux candidats de se reconnaître dans l’appel tout en identifiant l’agence qui le porte.",
         "solution": "Les portraits et les accroches à la première personne dominent les visuels de casting. Le rouge orangé et le logo signent aussi les contenus de marque.",
-        "caption": "Trois appels à casting de Matanga Agency sur mobile.",
+        "caption": "Trois visuels de casting en simulation de fil et de story.",
         "artwork": {
-          "brief": "Three mobile phones showing three distinct finished Matanga casting campaign posts. Respect original talent portraits and headlines, show entire each post.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« J’aime être avec les autres. », Matanga Agency). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Silence… La présidente va parler ! », Matanga Agency). Fil social sur téléphone, avec la publication en pleine largeur (« Je suis bâtisseuse. », Matanga Agency). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/matanga-agency/hero.webp",
-              "sha256": "460064674f28b835a880152db90fcaba02e956bb540880b6202feaf3aefbaae3"
+              "sha256": "460064674f28b835a880152db90fcaba02e956bb540880b6202feaf3aefbaae3",
+              "social": {
+                "format": "feed",
+                "account": "Matanga Agency",
+                "accent": "#b7401d",
+                "label": "J’aime être avec les autres."
+              }
             },
             {
               "file": "public/work/cases/matanga-agency/02.webp",
-              "sha256": "34e99e9266eb2a5856231fb3e46b687ba8f4d9017dfaf1ec65a6fa2700d584a0"
+              "sha256": "34e99e9266eb2a5856231fb3e46b687ba8f4d9017dfaf1ec65a6fa2700d584a0",
+              "social": {
+                "format": "story",
+                "account": "Matanga Agency",
+                "accent": "#b7401d",
+                "label": "Silence… La présidente va parler !",
+                "backdrop": "scripts/folio/assets/social/matanga-agency.webp"
+              }
             },
             {
               "file": "public/work/cases/matanga-agency/03.webp",
-              "sha256": "eff0101806f493212ee11a83c68ca16645672af5918c22cc2212e33bef31d6e2"
+              "sha256": "eff0101806f493212ee11a83c68ca16645672af5918c22cc2212e33bef31d6e2",
+              "social": {
+                "format": "feed",
+                "account": "Matanga Agency",
+                "accent": "#b7401d",
+                "label": "Je suis bâtisseuse."
+              }
             }
           ]
         }
@@ -825,21 +1040,39 @@
         "context": "Friends Studio propose à la location un studio photo à Bonamoussadi, Douala.",
         "challenge": "Expliquer l’intérêt d’un espace équipé aux personnes qui organisent leurs prises de vue.",
         "solution": "La « facture du stress » transforme les difficultés de production en accroche. Les vues du lieu et les annonces d’ouverture rendent l’offre concrète.",
-        "caption": "Publications de location et d’ouverture du studio sur mobile.",
+        "caption": "Location et ouverture du studio en simulation de fil et de story.",
         "artwork": {
-          "brief": "Three smartphones with the authentic studio-rental and opening posts from the reference sources, visibly different layouts on device screens.",
+          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Arrête de souffrir pour créer. », Friends Studio). Fil social sur téléphone, avec la publication en pleine largeur (« La facture du stress. », Friends Studio). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nous sommes ouverts ! », Friends Studio). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/friends-studio/hero.webp",
-              "sha256": "fdadcbb1e93073b6989c1cdfb6187f1e9193b2924f918f585d90371ba16fe149"
+              "sha256": "fdadcbb1e93073b6989c1cdfb6187f1e9193b2924f918f585d90371ba16fe149",
+              "social": {
+                "format": "feed",
+                "account": "Friends Studio",
+                "accent": "#925721",
+                "label": "Arrête de souffrir pour créer."
+              }
             },
             {
               "file": "public/work/cases/friends-studio/02.webp",
-              "sha256": "45ec1d9dc522b854532b7ac4669add93235610301027f02ba945d288f327d61e"
+              "sha256": "45ec1d9dc522b854532b7ac4669add93235610301027f02ba945d288f327d61e",
+              "social": {
+                "format": "feed",
+                "account": "Friends Studio",
+                "accent": "#925721",
+                "label": "La facture du stress."
+              }
             },
             {
               "file": "public/work/cases/friends-studio/04.webp",
-              "sha256": "9de0c06ca50208193c90dd4b47e08bd6a273bac29552c642993c9a1ac4b2f83b"
+              "sha256": "9de0c06ca50208193c90dd4b47e08bd6a273bac29552c642993c9a1ac4b2f83b",
+              "social": {
+                "format": "story",
+                "account": "Friends Studio",
+                "accent": "#925721",
+                "label": "Nous sommes ouverts !"
+              }
             }
           ]
         }
@@ -851,9 +1084,9 @@
         "context": "« Kwatta Vibes » prend la forme d’une mixtape illustrée pour AGIP. Le portrait s’inscrit dans un quartier populaire à l’heure dorée.",
         "challenge": "Faire cohabiter le titre, le portrait et une liste de neuf morceaux sur un carré.",
         "solution": "Le titre jaune au pinceau domine la pochette. La tracklist s’aligne à gauche. L’annonce verticale conserve les mêmes signes pour la sortie.",
-        "caption": "Pochette de Kwatta Vibes et story de sortie sur mobile.",
+        "caption": "Pochette imprimée et simulation de story de sortie de Kwatta Vibes.",
         "artwork": {
-          "brief": "One art-printed square record sleeve, with the black vinyl disc partly visible behind, and a contemporary smartphone showing the distinct original release story, upright. Exact artist, tracklist layout and art.",
+          "brief": "Composer sur un fond de studio blanc. Pochette carrée imprimée de Kwatta Vibes avec le disque vinyle en partie visible. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Kwatta Vibes est disponible. », AGIP). Conserver les textes, les logos et les couleurs des créations finales.",
           "sources": [
             {
               "file": "public/work/cases/cover-musical/hero.webp",
@@ -861,7 +1094,13 @@
             },
             {
               "file": "public/folio-masters/kwatta-sortie.webp",
-              "sha256": "21817eafc34f6f7aee37a4e21d3a995d454d2e7c36d0d1387e4d5bbcf0b9c157"
+              "sha256": "21817eafc34f6f7aee37a4e21d3a995d454d2e7c36d0d1387e4d5bbcf0b9c157",
+              "social": {
+                "format": "story",
+                "account": "AGIP",
+                "accent": "#8a572c",
+                "label": "Kwatta Vibes est disponible."
+              }
             }
           ]
         }
