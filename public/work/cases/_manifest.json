@@ -106,20 +106,17 @@
   },
   {
     "slug": "goodlocs",
-    "hero": "/work/cases/goodlocs/hero.webp",
+    "hero": "/folio-masters/ife-huile.webp",
     "gallery": [
-      "/work/cases/goodlocs/01.webp",
-      "/work/cases/goodlocs/02.webp",
-      "/work/cases/goodlocs/03.webp",
-      "/work/cases/goodlocs/04.webp",
-      "/work/cases/goodlocs/05.webp"
+      "/folio-masters/ife-shampoing.webp",
+      "/folio-masters/ife-spray.webp"
     ]
   },
   {
     "slug": "robuste",
-    "hero": "/work/cases/robuste/hero.webp",
+    "hero": "/folio-masters/robuste-logo.webp",
     "gallery": [
-      "/work/cases/robuste/01.webp"
+      "/folio-masters/robuste-famille.webp"
     ]
   },
   {
@@ -153,14 +150,9 @@
   },
   {
     "slug": "bams-btp",
-    "hero": "/work/cases/bams-btp/hero.webp",
+    "hero": "/folio-masters/bams-signature.webp",
     "gallery": [
-      "/work/cases/bams-btp/01.webp",
-      "/work/cases/bams-btp/02.webp",
-      "/work/cases/bams-btp/03.webp",
-      "/work/cases/bams-btp/04.webp",
-      "/work/cases/bams-btp/05.webp",
-      "/work/cases/bams-btp/06.webp"
+      "/folio-masters/bams-montagne.webp"
     ]
   },
   {
@@ -190,28 +182,16 @@
   },
   {
     "slug": "spawt",
-    "hero": "/work/cases/spawt/hero.webp",
+    "hero": "/work/cases/spawt/accueil.webp",
     "gallery": [
-      "/work/cases/spawt/01.webp",
-      "/work/cases/spawt/02.webp",
-      "/work/cases/spawt/03.webp",
-      "/work/cases/spawt/04.webp",
-      "/work/cases/spawt/05.webp",
-      "/work/cases/spawt/06.webp",
-      "/work/cases/spawt/07.webp",
-      "/work/cases/spawt/08.webp"
+      "/work/cases/spawt/kaiten.webp"
     ]
   },
   {
     "slug": "delys",
-    "hero": "/work/cases/delys/hero.webp",
+    "hero": "/folio-masters/delys-lait.webp",
     "gallery": [
-      "/work/cases/delys/01.webp",
-      "/work/cases/delys/02.webp",
-      "/work/cases/delys/03.webp",
-      "/work/cases/delys/04.webp",
-      "/work/cases/delys/05.webp",
-      "/work/cases/delys/06.webp"
+      "/folio-masters/delys-chocolat.webp"
     ]
   },
   {
@@ -464,9 +444,7 @@
     "slug": "florida",
     "hero": "/work/cases/florida/hero.webp",
     "gallery": [
-      "/work/cases/florida/01.webp",
-      "/work/cases/florida/02.webp",
-      "/work/cases/florida/03.webp"
+      "/folio-masters/florida-nouveau.webp"
     ]
   },
   {

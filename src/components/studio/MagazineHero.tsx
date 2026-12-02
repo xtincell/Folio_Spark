@@ -13,7 +13,7 @@ const scenes = [
  {id:'direction',fr:'La direction',en:'The direction',title:['Faire tenir','l’ensemble.'],english:['Make it all','come together.'],body:'Une idée, une équipe, des images. Trouver le fil et l’emmener jusqu’au bout.',bodyEn:'An idea, a team, images. Find the thread and follow it through.',href:'/work',cta:'Voir les projets',ctaEn:'See the projects'},
  {id:'fabrique',fr:'La fabrique',en:'The making',title:['Fabriquer','ce qui manque.'],english:['Make','what’s missing.'],body:'Parfois, la pièce qui manque est un outil. Alors je le construis.',bodyEn:'Sometimes the missing piece is a tool. So I build it.',href:'#fabrique',cta:'Explorer la fabrique',ctaEn:'Explore the making'},
 ] as const;
-const thumbs=['/work/galerie-pixieset/03-lydol-portrait.jpg','/work/cases/friesland-campina/03.webp','/work/cases/la-barre/hero.webp'];
+const thumbs=['/work/galerie-pixieset/03-lydol-portrait.jpg','/folio-planches/friesland-campina.webp','/folio-planches/la-barre.webp'];
 export function MagazineHero(){
  const {lang}=useLang(), fr=lang==='fr';
  const [index,setIndex]=useState(0), [paused,setPaused]=useState(false),[offscreen,setOffscreen]=useState(false);

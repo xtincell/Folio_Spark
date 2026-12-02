@@ -1,11 +1,7 @@
-/** Presentation concepts generated from the original artwork.
- * Originals remain in every case-study gallery. Never describe these as
- * photographs of a real installation or production shoot.
- */
-export const PROJECT_PRESENTATIONS: Record<string, string> = {
-  'friesland-campina': '/studio/peak-billboard.webp',
-  'robuste-packaging': '/studio/robuste-packaging.webp',
-  nsia: '/studio/nsia-billboard.webp',
-  goodlocs: '/studio/goodlocs-still-life.webp',
-  'cap-esterias': '/studio/cap-esterias-editorial.webp',
-};
+import { CASE_STUDIES } from '../components/folio/data/cases';
+
+/** ImageGen presentations on white. Original artwork remains available in each case. */
+export const PROJECT_PRESENTATIONS: Record<string, string> = Object.fromEntries(
+  CASE_STUDIES.filter((project) => !project.hidden && project.slug !== 'faire-part')
+    .map(({ slug }) => [slug, `/folio-planches/${slug}.webp`]),
+);

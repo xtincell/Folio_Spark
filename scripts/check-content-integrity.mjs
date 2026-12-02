@@ -1,17 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import vm from 'node:vm';
-import ts from 'typescript';
+import { require as loadTypeScript } from 'tsx/cjs/api';
 
 // Check the actual published content catalogue, not a duplicate list of cases.
 const root = process.cwd();
 function data(file, name) {
-  const module = { exports: {} };
-  const source = ts.transpileModule(fs.readFileSync(path.join(root, file), 'utf8'), {
-    compilerOptions: { module: ts.ModuleKind.CommonJS },
-  }).outputText;
-  vm.runInNewContext(source, { module, exports: module.exports });
-  return module.exports[name];
+  return loadTypeScript(path.join(root, file), import.meta.url)[name];
 }
 const cases = data('src/components/folio/data/cases.ts', 'CASE_STUDIES');
 const presentations = data('src/lib/project-presentations.ts', 'PROJECT_PRESENTATIONS');

@@ -188,7 +188,8 @@ export function StudioHome() {
               </a>
               <a href="#direction">
                 <Image
-                  src="/work/cases/friesland-campina/03.webp"
+                  src="/folio-planches/friesland-campina.webp"
+                  style={{ objectFit: "contain", background: "#fff" }}
                   alt={L(
                     "Création Bonnet Rouge avec MATANGA",
                     "Bonnet Rouge artwork with MATANGA",
@@ -203,10 +204,11 @@ export function StudioHome() {
               </a>
               <a href="#fabrique">
                 <Image
-                  src="/work/cases/la-barre/hero.webp"
+                  src="/folio-planches/la-barre.webp"
+                  style={{ objectFit: "contain", background: "#fff" }}
                   alt={L(
-                    "La Barre, la galerie des campagnes : capture de l’outil",
-                    "La Barre, the campaign gallery: screenshot of the tool",
+                    "La Barre, galerie et revue sur écrans mobiles",
+                    "La Barre, gallery and review on mobile screens",
                   )}
                   width={1600}
                   height={1000}
@@ -393,24 +395,12 @@ export function StudioHome() {
               </div>
               <div className={s.campaignImages}>
                 <Image
-                  src="/work/cases/friesland-campina/hero.webp"
-                  alt={L(
-                    "Visuel Peak Ramadan, du sahur à l’iftar",
-                    "Peak Ramadan key visual, from sahur to iftar",
-                  )}
-                  width={2560}
-                  height={1920}
-                  sizes="(max-width: 680px) 92vw, 43vw"
-                />
-                <Image
-                  src="/work/cases/friesland-campina/03.webp"
-                  alt={L(
-                    "Visuel Bonnet Rouge, Chez nous tout le monde aime le lait",
-                    "Bonnet Rouge key visual, Chez nous tout le monde aime le lait",
-                  )}
-                  width={1600}
-                  height={1200}
-                  sizes="(max-width: 680px) 92vw, 30vw"
+                  src="/folio-planches/friesland-campina.webp"
+                  style={{ gridColumn: "1 / -1", objectFit: "contain", background: "#fff" }}
+                  alt={L("Affiches du Ramadan et publication mobile pour Peak et Bonnet Rouge", "Ramadan posters and mobile campaign artwork for Peak and Bonnet Rouge")}
+                  width={1440}
+                  height={1080}
+                  sizes="(max-width: 680px) 92vw, 65vw"
                 />
               </div>
               <div className={s.boardCaption}>
@@ -524,10 +514,11 @@ export function StudioHome() {
               <article className={s.makingProject}>
                 <Link href="/work/spawt" className={s.makingImage}>
                   <Image
-                    src="/work/cases/spawt/hero.webp"
+                    src="/folio-planches/spawt.webp"
+                    style={{ objectFit: "contain", background: "#fff" }}
                     alt={L(
-                      "SPAWT, exploration visuelle La Traque",
-                      "SPAWT, La Traque visual exploration",
+                      "SPAWT, accueil mobile et fiche du restaurant Kaiten",
+                      "SPAWT, mobile homepage and Kaiten restaurant profile",
                     )}
                     width={2048}
                     height={2048}
@@ -564,10 +555,11 @@ export function StudioHome() {
                   className={`${s.makingImage} ${s.diagram}`}
                 >
                   <Image
-                    src="/work/cases/la-barre/hero.webp"
+                    src="/folio-planches/la-barre.webp"
+                  style={{ objectFit: "contain", background: "#fff" }}
                     alt={L(
-                      "La Barre : la galerie des campagnes, capture de l’outil",
-                      "La Barre: the campaign gallery, screenshot of the tool",
+                      "La Barre, galerie et revue sur écrans mobiles",
+                      "La Barre, gallery and review on mobile screens",
                     )}
                     width={1600}
                     height={1000}

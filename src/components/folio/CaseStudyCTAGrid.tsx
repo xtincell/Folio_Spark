@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { PROJECT_PRESENTATIONS } from '@/lib/project-presentations';
 import styles from '@/styles/caseStudy.module.css';
 import { CASE_STUDIES, HAT_CODE, HAT_LABEL, type CaseHat } from '@/components/folio/data/cases';
 import { useLang, pick } from '@/lib/i18n';
@@ -113,7 +114,8 @@ export function CaseStudyCTAGrid() {
           <Link key={c.slug} href={`/work/${c.slug}`} className={styles.ctaCard}>
             <div className={styles.ctaThumb}>
               <Image
-                src={c.hero}
+                src={PROJECT_PRESENTATIONS[c.slug] || c.hero}
+                style={PROJECT_PRESENTATIONS[c.slug] ? { objectFit: "contain", background: "#fff" } : undefined}
                 alt={pick(c.name, lang)}
                 fill
                 sizes="(max-width: 760px) 100vw, (max-width: 1200px) 50vw, 33vw"

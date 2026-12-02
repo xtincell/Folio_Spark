@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { CASE_STUDIES, getCase, type CaseStudy } from '@/components/folio/data/cases';
 import { CaseStudyClient, type CaseLite } from './CaseStudyClient';
+import { PROJECT_PRESENTATIONS } from '@/lib/project-presentations';
 import { wikiForCase } from '@/lib/wiki';
 
 /** Projection légère d'une case pour la nav prev/next et les cas liés. */
@@ -10,7 +11,7 @@ const lite = (c: CaseStudy): CaseLite => ({
   name: c.name,
   client: c.client,
   year: c.year,
-  hero: c.hero,
+  hero: PROJECT_PRESENTATIONS[c.slug] || c.hero,
   hat: c.hat,
 });
 
@@ -38,7 +39,7 @@ export async function generateMetadata({
       title: `${c.name.fr} — ${c.client.fr}`,
       description: c.context.fr,
       url: `/work/${c.slug}`,
-      images: [{ url: c.hero }],
+      images: [{ url: PROJECT_PRESENTATIONS[c.slug] || c.hero }],
     },
   };
 }

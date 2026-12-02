@@ -42,11 +42,11 @@ export const SELECTED_PROJECTS: ProjectReading[] = [
   },
   {
     slug: 'spawt',
-    reason: { fr: 'Relier une marque, ses contenus et un produit en construction.', en: 'Connecting a brand, its content and a product in progress.' },
-    title: { fr: 'Le chat comme fil conducteur.', en: 'The cat as a connecting thread.' },
-    challenge: { fr: 'Les contenus alternent plats, réactions et situations du quotidien. Il leur faut des repères communs au-delà du logo.', en: 'The content alternates between food, reactions and everyday situations. It needs shared cues beyond the logo.' },
-    choice: { fr: 'Dans cette exploration, le chat revient entre les images de plats et les messages. Le crème, l’or, le rouge et le vert passent d’une publication à l’autre. La répétition se fait par le personnage et les couleurs, avec des compositions différentes.', en: 'In this exploration, the cat returns between food images and messages. Cream, gold, red and green carry across posts. The character and colours repeat while the compositions change.' },
-    evidence: [{ src: '/work/cases/spawt/03.webp', caption: { fr: 'Exploration de contenus de marque. Cette planche documente une étape, pas l’interface actuelle de l’application.', en: 'Brand-content exploration. This board records a stage of the project, not the current app interface.' } }],
+    reason: { fr: 'Relier la découverte culinaire à une adresse concrète à Abidjan.', en: 'Connect food discovery to a real place in Abidjan.' },
+    title: { fr: 'Du quartier à la table.', en: 'From the neighbourhood to the table.' },
+    challenge: { fr: 'Aider à choisir une table en quelques gestes sur téléphone.', en: 'Help people choose a table in a few taps on their phone.' },
+    choice: { fr: 'La fiche rassemble le quartier, le budget et les avis de la Bande. L’accueil relie les trouvailles et le téléchargement de l’application.', en: 'The profile brings together the neighbourhood, budget and reviews from the Bande. The homepage connects restaurant discovery with the app download.' },
+    evidence: [{ src: '/work/cases/spawt/kaiten.webp', caption: { fr: 'La fiche publique de Kaiten, telle qu’elle se lit sur téléphone.', en: 'Kaiten’s public profile as it appears on a phone.' } }],
   },
   {
     slug: 'la-barre',

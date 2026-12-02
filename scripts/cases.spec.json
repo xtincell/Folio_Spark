@@ -295,8 +295,8 @@
     "source": "Goodlocs",
     "slug": "goodlocs",
     "kind": "case",
-    "name_fr": "Goodlocs — Soin des locs « ife »",
-    "name_en": "Goodlocs — 'ife' Loc Care",
+    "name_fr": "Goodlocs — La gamme ife",
+    "name_en": "Goodlocs — The ife range",
     "client_fr": "Goodlocs",
     "client_en": "Goodlocs",
     "year": "2025",
@@ -307,41 +307,29 @@
       "social",
       "branding"
     ],
-    "context_fr": "Branding et visuels produit pour la marque de soins capillaires (locs) Goodlocs et sa ligne « ife », du packshot de gamme aux promos social noir & or.",
-    "context_en": "Branding and product visuals for hair-care (loc) brand Goodlocs and its 'ife' line, from full-range packshot to black-and-gold social promos.",
-    "heroFile": "Full Cllection Floating.png",
-    "files": [
-      "Full Cllection Floating.png",
-      "good locs ife v4.png",
-      "web flyer goodlocs.png",
-      "Gemini_Generated_Image_3zi6ad3zi6ad3zi6.png",
-      "Gemini_Generated_Image_97ts497ts497ts49.png"
-    ],
-    "mockupIdea": "Packshot studio « produits flottants » de la gamme complète, fond gris doux, ombre de palme subtile."
+    "context_fr": "Les flacons ife réunissent huile, shampoing et spray pour les locs. Les packshots de gamme montrent l’étiquette, le format et le système de distribution de chaque soin.",
+    "context_en": "The ife line brings together locs oil, shampoo and spray. The product photographs show the labels, sizes and dispensers for each treatment.",
+    "capture": true
   },
   {
     "folder": "Robuste",
     "source": "Robuste",
     "slug": "robuste",
     "kind": "case",
-    "name_fr": "Robuste — Aliments pour bétail",
-    "name_en": "Robuste — Livestock Feed",
+    "name_fr": "Robuste — Identité de gamme",
+    "name_en": "Robuste — Range identity",
     "client_fr": "Robuste (Cadyst Farming)",
     "client_en": "Robuste (Cadyst Farming)",
-    "year": "2025",
+    "year": "2025–2026",
     "hat": "art",
     "medium": [
       "KV-OOH",
       "packaging",
       "photography"
     ],
-    "context_fr": "Board de concept de campagne pour la marque d'aliments pour bétail Robuste « La Croissance Assurée » : billboard, photographie de ferme et sacs (porc, volaille, lapin).",
-    "context_en": "Campaign concept board for livestock-feed brand Robuste ('La Croissance Assurée'): billboard, farm photography and feed sacks (pork, poultry, rabbit).",
-    "heroFile": "Gemini_Generated_Image_1an6sb1an6sb1an6.png",
-    "files": [
-      "Gemini_Generated_Image_1an6sb1an6sb1an6.png"
-    ],
-    "mockupIdea": "Billboard en milieu rural, ou packshot héros des sacs d'aliments dans une grange."
+    "context_fr": "Le nom Robuste et son signe jaune identifient les aliments Cadyst Farming. Les couleurs et les animaux distinguent le porc, la volaille et le lapin.",
+    "context_en": "The Robuste name and yellow mark identify Cadyst Farming feed. Colours and animal symbols distinguish the pig, poultry and rabbit ranges.",
+    "capture": true
   },
   {
     "folder": "Cosmo Boba",
@@ -426,8 +414,8 @@
     "source": "BAMS&BTP",
     "slug": "bams-btp",
     "kind": "case",
-    "name_fr": "BAMS & BTP — Identité corporate",
-    "name_en": "BAMS & BTP — Corporate Identity",
+    "name_fr": "BAMS & BTP — Signature et emblème",
+    "name_en": "BAMS & BTP — Signature and emblem",
     "client_fr": "BAMS & BTP",
     "client_en": "BAMS & BTP",
     "year": "2025",
@@ -436,18 +424,9 @@
       "branding",
       "packaging"
     ],
-    "context_fr": "Identité de marque et déclinaisons (cartes de visite, pin's émaillé) pour BAMS & BTP, entreprise centrafricaine (Bangui) de menuiserie, métal, construction et intrants agricoles, logo en chaîne de montagnes multicolore.",
-    "context_en": "Brand identity and applications (business cards, enamel pin) for BAMS & BTP, a Central African (Bangui) firm in carpentry, metalwork, construction and agri-inputs, with a multicolor mountain-range logo.",
-    "heroFile": "freepik__enamel-pins__26295.png",
-    "files": [
-      "freepik__enamel-pins__26295.png",
-      "freepik__prompt-text1-text2-the-following-data-are-text-ref__26282.png",
-      "freepik__prompt-carte-de-visiteentte-a274a9dc7d2a44d1bd8487__26288.png",
-      "freepik__prompt-text1-text2-the-following-data-are-text-ref__26291.png",
-      "freepik__prompt-text1-text2-the-following-data-are-text-ref__26300.png",
-      "freepik__prompt-text3-text2-text1-the-following-data-are-te__26285.png"
-    ],
-    "mockupIdea": "Flat-lay papeterie (cartes sur bois) + logo en pin's émaillé sur jean pour une identité tactile."
+    "context_fr": "La signature et le symbole montagne identifient BAMS & BTP. Ils sont présentés sur des supports imprimés de papeterie.",
+    "context_en": "The signature and mountain emblem identify BAMS & BTP. They are presented on printed stationery.",
+    "capture": true
   },
   {
     "folder": "Amigo",
@@ -517,71 +496,67 @@
   },
   {
     "folder": "Spawt",
-    "source": "Spawt",
+    "source": "vitrine-publique",
     "slug": "spawt",
     "kind": "case",
-    "name_fr": "Spawt — La carte du bon goût",
-    "name_en": "Spawt — The Tastemap",
-    "client_fr": "Spawt",
-    "client_en": "Spawt",
+    "name_fr": "SPAWT — Où manger à Abidjan ?",
+    "name_en": "SPAWT — Where to eat in Abidjan?",
+    "client_fr": "SPAWT",
+    "client_en": "SPAWT",
     "year": "2026",
     "hat": "art",
     "medium": [
-      "branding",
-      "social",
-      "photography"
+      "Branding",
+      "Produit mobile",
+      "Direction créative"
     ],
-    "context_fr": "Branding et campagne social pour Spawt, app de découverte food (« où manger ») à mascotte chat calico tricolore : logo, key visuals « scoutisme culinaire » et grilles de contenu mêlant food photo et UI.",
-    "context_en": "Branding and social campaign for Spawt, a food-discovery app ('where to eat') with a tricolor calico-cat mascot: logo, 'culinary scouting' key visuals and content grids mixing food photo and UI.",
-    "role_fr": "Direction créative et conception de l’univers visuel, en parallèle de la conception et du développement de l’application mobile. Cette sélection porte sur l’identité et les contenus de marque.",
-    "role_en": "Creative direction and visual-world design, alongside the design and development of the mobile app. This selection focuses on brand identity and content.",
-    "result_fr": "Logo, recherches de mascotte et visuels de communication autour de la découverte culinaire. Ces pièces documentent une étape du travail de marque ; l’application et son interface constituent un chantier distinct.",
-    "result_en": "A logo, mascot explorations and communication visuals around food discovery. These pieces document a stage of the brand work; the application and its interface are a separate workstream.",
-    "heroFile": "Gemini_Generated_Image_2utw142utw142utw.png",
-    "files": [
-      "Gemini_Generated_Image_2utw142utw142utw.png",
-      "Fichier 19@2x-spawt-png.png",
-      "board-social-1.png",
-      "board-social-2.png",
-      "Gemini_Generated_Image_vszyyavszyyavszy (1).png",
-      "Fichier 21@2x-spawt-png.png",
-      "Fichier 22@2x-spawt-png.png",
-      "~/MATANGA TRACKING/DOSSIER PROJETS — XTINCELL/02 MASTERS DE CAMPAGNE/Spawt — Jeux & activations — 2026.png"
-    ],
-    "mockupIdea": "Mockup mobile de l'UI Spawt entouré du KV burger « LA TRAQUE », présenté comme un produit de découverte food."
+    "context_fr": "SPAWT aide à choisir où manger à Abidjan. La vitrine présente les trouvailles de la Bande et distribue l’application Android.",
+    "context_en": "SPAWT helps people decide where to eat in Abidjan. Its public site showcases the Bande’s finds and distributes the Android app.",
+    "role_fr": "Direction créative, conception de l’identité et du parcours produit, de la découverte d’une table à la consultation de sa fiche.",
+    "role_en": "Creative direction, identity and product design, from discovering a restaurant to reading its profile.",
+    "result_fr": "La fiche Kaiten réunit le quartier, le budget et les avis. Les captures montrent la vitrine publique et la fiche telles qu’elles se lisent sur téléphone.",
+    "result_en": "The Kaiten profile brings together location, budget and reviews. The screenshots show the public site and restaurant profile on a phone.",
+    "capture": true,
+    "proofs": [
+      {
+        "label": {
+          "fr": "Découvrir SPAWT",
+          "en": "Explore SPAWT"
+        },
+        "host": "SPAWT",
+        "url": "https://spawt.online/"
+      },
+      {
+        "label": {
+          "fr": "Consulter la fiche Kaiten",
+          "en": "Read the Kaiten profile"
+        },
+        "host": "SPAWT",
+        "url": "https://spawt.online/trouvailles/kaiten"
+      }
+    ]
   },
   {
     "folder": "Delys ",
     "source": "Delys ",
     "slug": "delys",
     "kind": "case",
-    "name_fr": "Delys & Barka — fête des parents et Noël 2025",
-    "name_en": "Delys & Barka — Parents’ Days and Christmas 2025",
+    "name_fr": "Delys — Emballages Star",
+    "name_en": "Delys — Star biscuit packaging",
     "client_fr": "Delys & Barka (groupe Cadyst)",
     "client_en": "Delys & Barka (Cadyst Group)",
-    "year": "2025",
+    "year": "2025–2026",
     "hat": "art",
     "medium": [
       "social",
       "KV-OOH",
       "packaging"
     ],
-    "context_fr": "Deux temps forts 2025 pour les biscuits Delys et Barka : la fête des mères et des pères, avec une figurine familiale autour d’un biscuit, et Noël, avec un sapin de biscuits planté du drapeau camerounais et une chaussette garnie des deux marques.",
-    "context_en": "Two 2025 seasonal moments for Delys and Barka biscuits: Mother’s and Father’s Day, with a family figurine around a biscuit, and Christmas, with a biscuit tree topped by the Cameroonian flag and a stocking filled with both brands.",
-    "heroFile": "~/MATANGA TRACKING/DOSSIER PROJETS — XTINCELL/02 MASTERS DE CAMPAGNE/Delys & Barka — Fête des mères & des pères — 2025.png",
-    "files": [
-      "~/MATANGA TRACKING/DOSSIER PROJETS — XTINCELL/02 MASTERS DE CAMPAGNE/Delys & Barka — Fête des mères & des pères — 2025.png",
-      "~/MATANGA TRACKING/DOSSIER PROJETS — XTINCELL/02 MASTERS DE CAMPAGNE/Delys & Barka — Noël & fin d'année — 2025.png",
-      "~/Downloads/MATANGA — EXPORT DU TRAVAIL/Cadyst Group/Delys/Campagnes ponctuelles/2025 — Noël & fin d'année/Delys — Noël 2025 — Visuel — Chaussette de Noël garnie de biscuits Delys et Barka.png",
-      "~/Downloads/MATANGA — EXPORT DU TRAVAIL/Cadyst Group/Delys/Campagnes ponctuelles/2025 — Fête des mères, des pères, journée mondiale/Delys — Fête des mères 2025 — Image IA — Enfant offrant un biscuit à sa mère.png",
-      "~/Downloads/MATANGA — EXPORT DU TRAVAIL/Cadyst Group/Delys/Campagnes ponctuelles/2025 — Noël & fin d'année/Delys — Noël 2025 — Image IA — Famille au pied du sapin.png",
-      "~/Downloads/MATANGA — EXPORT DU TRAVAIL/Cadyst Group/Delys/_Packaging & étiquettes/Barka — Packshot — Biscuit chocolat, emballage — rendu 01.png"
-    ],
-    "mockupIdea": "Post social de la figurine familiale, packshot Barka en appui.",
-    "role_fr": "Direction artistique au sein de MATANGA Agency : images maîtresses des campagnes, déclinaisons sociales et rendus packshot.",
-    "role_en": "Art direction at MATANGA Agency: master images for both campaigns, social adaptations and packshot renders.",
-    "result_fr": "Les images maîtresses sont enregistrées dans La Barre avec leurs déclinaisons : quatorze pour la fête des parents, dix pour Noël.",
-    "result_en": "The master images are recorded in La Barre with their adaptations: fourteen for Parents’ Days, ten for Christmas."
+    "context_fr": "Delys décline les biscuits Star au lait et au chocolat. Les deux étuis sont présentés à partir des fichiers d’exécution.",
+    "context_en": "Delys produces Star biscuits in milk and chocolate flavours. Both cartons are shown from the prepress artwork.",
+    "role_fr": "Direction artistique des campagnes Delys et Barka au sein de MATANGA Agency. Le travail de gamme est illustré ici par les fichiers d’exécution des étuis Star.",
+    "role_en": "Art direction for Delys and Barka campaigns at MATANGA Agency. The Star carton prepress files illustrate the range design shown here.",
+    "capture": true
   },
   {
     "folder": "Enseigne",
@@ -1169,26 +1144,20 @@
     "source": "Florida",
     "slug": "florida",
     "kind": "case",
-    "name_fr": "Florida — Vin pétillant",
-    "name_en": "Florida — Sparkling Wine",
+    "name_fr": "Florida — Deux affiches de célébration",
+    "name_en": "Florida — Two celebration posters",
     "client_fr": "Florida (SOFAVINC)",
     "client_en": "Florida (SOFAVINC)",
-    "year": "2025",
+    "year": "2026",
     "hat": "art",
     "medium": [
       "KV-OOH",
       "social",
       "branding"
     ],
-    "context_fr": "Campagne / key visual pour le vin pétillant Florida (SoFaVinC) : une main brandissant la bouteille hors d'une fosse de ballons or/noir/jaune avec confettis, signatures « La fête accueille un nouvel invité » et « New Look ».",
-    "context_en": "Campaign / key visual for Florida sparkling wine (SoFaVinC): a hand raising the bottle out of a pit of gold/black/yellow balloons with confetti, lines 'La fête accueille un nouvel invité' and 'New Look'.",
-    "heroFile": "Florida.png",
-    "files": [
-      "Florida.png",
-      "florida prop 1.png",
-      "florida prop 2.png"
-    ],
-    "mockupIdea": "Packshot bouteille festif surgissant des confettis/ballons, ou billboard 4×3 festif de lancement."
+    "context_fr": "Le vin pétillant Florida de SOFAVINC présente son nouveau look dans deux affiches de fête.",
+    "context_en": "Two celebratory posters present the new look of SOFAVINC’s Florida sparkling wine.",
+    "capture": true
   },
   {
     "folder": "Faire Part",

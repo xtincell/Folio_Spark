@@ -146,7 +146,7 @@ export default function DesignFolioPage() {
             </p>
             <div className={styles.work}>
               {cases.map(p => <Link className={styles.designProject} href={`/work/${p.slug}`} key={p.slug}>
-                <div className={styles.designProjectImage}><Image src={PROJECT_PRESENTATIONS[p.slug] || p.hero} alt={p.name.en} fill sizes="(max-width:430px) 100vw, 50vw" /></div>
+                <div className={styles.designProjectImage}><Image src={PROJECT_PRESENTATIONS[p.slug] || p.hero} style={PROJECT_PRESENTATIONS[p.slug] ? { objectFit: "contain", background: "#fff" } : undefined} alt={p.name.en} fill sizes="(max-width:430px) 100vw, 50vw" /></div>
                 {PROJECT_PRESENTATIONS[p.slug] && <small className={pageStudio.presentationCaption}>Generated presentation · original artwork inside</small>}
                 <h3>{p.name.en}</h3><p>{p.tags.join(' · ')} / {p.year}</p>
                 {agencyForCase(p.slug) && <small>With {agencyForCase(p.slug)}</small>}

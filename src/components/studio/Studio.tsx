@@ -289,9 +289,10 @@ export function ProjectCard({
       href={`/work/${p.slug}`}
       className={`${s.projectCard} ${featured ? s.projectFeatured : ''}`}
     >
-      <div className={s.projectImage}>
+      <div className={s.projectImage} style={presentation ? { background: "#fff" } : undefined}>
         <Image
           src={presentation || p.hero}
+          style={presentation ? { objectFit: "contain" } : undefined}
           alt={presentation ? `${name} — ${lang === 'fr' ? 'mise en situation' : 'presentation concept'}` : name}
           fill
           sizes={

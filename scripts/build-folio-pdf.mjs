@@ -9,12 +9,13 @@ import { CASE_STUDIES, HAT_LABEL } from '../src/components/folio/data/cases.ts';
 import { agencyForCase } from '../src/components/folio/agencyCredit.ts';
 import { CONTACT } from '../src/components/folio/data/contact.ts';
 import { SITE_URL } from '../src/lib/page-meta.ts';
+import { PROJECT_PRESENTATIONS } from '../src/lib/project-presentations.ts';
 import { makeBoard } from './folio/board.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const spreads = JSON.parse(await readFile(new URL('./folio/edition.fr.json', import.meta.url), 'utf8'));
 const projects = new Map(
-  CASE_STUDIES.filter((p) => !p.hidden && p.slug !== 'faire-part').map((p) => [p.slug, p]),
+  CASE_STUDIES.filter((p) => Object.hasOwn(PROJECT_PRESENTATIONS, p.slug)).map((p) => [p.slug, p]),
 );
 const included = new Set();
 for (const spread of spreads) {
@@ -57,7 +58,7 @@ const finished = new Promise((resolve, reject) => {
 const ink = '#20201c',
   muted = '#534f46',
   ember = '#a63c20',
-  paper = '#fbfaf6';
+  paper = '#ffffff';
 const margin = 28;
 
 function text(value, x, y, width, size, options = {}) {

@@ -72,7 +72,7 @@ export function CaseStudyClient({
           <span>{c.year}</span>
         </div>
       </header>
-      <figure className={s.caseHero}>
+      <figure className={s.caseHero} style={mockup ? { background: "#fff" } : undefined}>
         <Image
           src={mockup || c.hero}
           width={1800}
@@ -91,8 +91,8 @@ export function CaseStudyClient({
             {c.slug === 'la-barre' && (
               <>
                 {L(
-                  'Capture de La Barre — la galerie des campagnes',
-                  'La Barre screenshot — the campaign gallery'
+                  'La Barre sur écrans mobiles — galerie, revue et projets',
+                  'La Barre on mobile screens — gallery, review and projects'
                 )}
                 {agency && ' · '}
               </>
