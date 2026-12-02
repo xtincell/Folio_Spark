@@ -28,6 +28,8 @@ npm run lint              # next lint
 
 > Le port est forcé à **1009** (depuis `package.json`) au lieu du 3000 par défaut.
 
+Le PDF de la page Projets est recomposé à chaque démarrage en développement et à chaque build depuis le catalogue public, les crédits agence et la sélection éditoriale. Pour le générer seul, lancer `npm run folio:pdf`. Le fichier servi est `public/folio.pdf`.
+
 ---
 
 ## Routes

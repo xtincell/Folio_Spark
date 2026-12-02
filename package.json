@@ -2,7 +2,7 @@
   "name": "folio-spark",
   "version": "0.1.0",
   "private": true,
-  "description": "Xtincell Folio \u2014 Alexandre Djengue \u00b7 Brand Architect & Storytelling Consultant",
+  "description": "Xtincell Folio — Alexandre Djengue · Brand Architect & Storytelling Consultant",
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "build": "next build",
@@ -16,7 +16,10 @@
     "check:studio": "node scripts/check-studio.mjs",
     "check:interactions": "node scripts/check-studio-interactions.mjs",
     "wiki": "node scripts/wiki-build.mjs",
-    "wiki:check": "node scripts/wiki-build.mjs --check"
+    "wiki:check": "node scripts/wiki-build.mjs --check",
+    "folio:pdf": "tsx scripts/build-folio-pdf.mjs",
+    "prebuild": "npm run folio:pdf",
+    "predev": "npm run folio:pdf"
   },
   "dependencies": {
     "motion": "^14.0.0",
@@ -30,7 +33,10 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "@types/three": "^0.185.0",
+    "pdfkit": "^0.21.0",
     "puppeteer": "^24.42.0",
+    "sharp": "^0.34.5",
+    "tsx": "^4.23.15",
     "typescript": "^5.8.0"
   }
 }

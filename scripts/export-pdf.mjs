@@ -9,8 +9,8 @@
  *
  * Override the targets via PDF_TARGETS env (JSON array of { path, file }).
  */
-import { spawn } from 'node:child_process';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { execFileSync, spawn } from 'node:child_process';
+import { copyFile, mkdir, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import net from 'node:net';
@@ -24,7 +24,7 @@ const OUT_DIR = path.join(ROOT, 'source');
 const DEFAULT_TARGETS = [
   { path: '/cv', file: 'xtincell-cv.pdf', title: 'CV' },
   { path: '/tech', file: 'xtincell-tech.pdf', title: 'Tech Folio' },
-  { path: '/', file: 'xtincell-folio.pdf', title: 'Folio' },
+  { path: '/folio.pdf', file: 'xtincell-folio.pdf', title: 'Folio' },
 ];
 
 const TARGETS = process.env.PDF_TARGETS ? JSON.parse(process.env.PDF_TARGETS) : DEFAULT_TARGETS;
@@ -142,7 +142,12 @@ async function main() {
     for (const t of TARGETS) {
       const url = `http://127.0.0.1:${port}${t.path}`;
       const out = path.join(OUT_DIR, t.file);
-      await renderPdf(browser, url, out, t.title);
+      if (t.path === '/folio.pdf') {
+        execFileSync('npm', ['run', 'folio:pdf'], { cwd: ROOT, stdio: 'inherit' });
+        await copyFile(path.join(ROOT, 'public/folio.pdf'), out);
+      } else {
+        await renderPdf(browser, url, out, t.title);
+      }
     }
 
     const manifest = {
