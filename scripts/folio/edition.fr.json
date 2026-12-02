@@ -747,44 +747,27 @@
         "slug": "frutas",
         "headline": "Le jus au quotidien",
         "format": "4:3",
-        "context": "Pour les jus en brique Frutas de SOFAVINC, la campagne passe du bureau à la terrasse en fin de journée.",
-        "challenge": "Montrer la place de la boisson dans des moments collectifs sans perdre de vue la brique.",
-        "solution": "Le vert relie les scènes. Le geste de boire ou de tendre la brique replace le produit entre les personnages.",
-        "caption": "Trois scènes de campagne dans une simulation de diaporama social.",
+        "context": "Pour ses jus en brique, Frutas (SOFAVINC) décline les moments de partage en campagne d’affichage extérieur.",
+        "challenge": "Faire reconnaître la brique depuis la rue, dans le temps d’un regard sur un panneau grand format.",
+        "solution": "Sur la terrasse, une main lève le cocktail de fruits. Dans le salon, un doigt désigne l’ananas. Sur la troisième affiche, une silhouette de jus doré se penche au-dessus de la brique.",
+        "caption": "Trois affiches Frutas au format 4:3, en simulation sur des panneaux géants en extérieur.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« À la terrasse », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Un jus à partager », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le goût de l’orange », Frutas). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Triptyque sur page blanche. Une grande vue à gauche et deux vues à droite. Dans chaque scène de rue, placer une affiche Frutas 4:3 à fond perdu sur un panneau imprimé géant. Montrer la structure porteuse, un piéton ou un véhicule pour donner l’échelle. Reprendre les trois créations originales dans l’ordre de la terrasse, du salon et de l’ananas.",
           "sources": [
             {
               "file": "public/work/cases/frutas/hero.webp",
-              "sha256": "97b0ee6532800ec6bca81a942e1fbb3882a3b95141f8917efaf84cc5e443e48e",
-              "social": {
-                "format": "player",
-                "account": "Frutas",
-                "accent": "#387a43",
-                "label": "À la terrasse"
-              }
+              "sha256": "97b0ee6532800ec6bca81a942e1fbb3882a3b95141f8917efaf84cc5e443e48e"
             },
             {
               "file": "public/work/cases/frutas/03.webp",
-              "sha256": "4fcc80db7a3ea9c5b950a5eb123154fc37821ae5445ea6c44f99b64cd5ea043d",
-              "social": {
-                "format": "player",
-                "account": "Frutas",
-                "accent": "#387a43",
-                "label": "Un jus à partager"
-              }
+              "sha256": "4fcc80db7a3ea9c5b950a5eb123154fc37821ae5445ea6c44f99b64cd5ea043d"
             },
             {
               "file": "public/work/cases/frutas/05.webp",
-              "sha256": "dfd435a3dd80a9963dfc8d5f768f0e121132a46f9a175f1c8996ddf850c718ad",
-              "social": {
-                "format": "player",
-                "account": "Frutas",
-                "accent": "#387a43",
-                "label": "Le goût de l’orange"
-              }
+              "sha256": "dfd435a3dd80a9963dfc8d5f768f0e121132a46f9a175f1c8996ddf850c718ad"
             }
-          ]
+          ],
+          "setting": "outdoor"
         }
       },
       {

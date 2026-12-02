@@ -892,9 +892,9 @@ export const CASE_STUDIES: CaseStudy[] = [
     client: { fr: "Frutas (SOFAVINC)", en: "Frutas (SOFAVINC)" },
     year: "2026",
     hat: "art",
-    tags: ["photography","social","KV-OOH"],
+    tags: ["KV-OOH","print","photography"],
     hero: "/work/cases/frutas/hero.webp",
-    context: { fr: "Campagne lifestyle pour le jus de fruits en brique Frutas (cocktail de fruits, orange) : jeunes Africains joyeux en rooftop au coucher du soleil et en bureau, palette vert vif et fruits.", en: "Lifestyle campaign for Frutas boxed fruit juice (fruit cocktail, orange): joyful young Africans on a golden-hour rooftop and at the office, vibrant green-and-fruit palette." },
+    context: { fr: "Pour la campagne d’affichage de Frutas (SOFAVINC), les briques de jus se retrouvent dans des scènes de partage. Sur les panneaux grand format 4:3, une main qui tend la brique ou le jaune de l’ananas attire le regard depuis la rue.", en: "The outdoor campaign for Frutas (SOFAVINC) shows juice cartons in everyday moments of sharing. On the large 4:3 billboards, an outstretched hand or the yellow of the pineapple draws the eye from the street." },
     gallery: [
     { src: "/work/cases/frutas/02.webp", span: 'full' as const },
     { src: "/work/cases/frutas/03.webp" },
@@ -905,7 +905,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     heroMockup: {
       type: "Mise en situation ImageGen",
       dimensions: "1440×1080",
-      prompt: "Composer sur un fond de studio blanc. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« À la terrasse », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Un jus à partager », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le goût de l’orange », Frutas). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.",
+      prompt: "Triptyque sur page blanche. Une grande vue à gauche et deux vues à droite. Dans chaque scène de rue, placer une affiche Frutas 4:3 à fond perdu sur un panneau imprimé géant. Montrer la structure porteuse, un piéton ou un véhicule pour donner l’échelle. Reprendre les trois créations originales dans l’ordre de la terrasse, du salon et de l’ananas.",
       references: ["public/work/cases/frutas/hero.webp","public/work/cases/frutas/03.webp","public/work/cases/frutas/05.webp"],
     },
   },

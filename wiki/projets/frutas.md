@@ -7,7 +7,7 @@ debut: 2026
 fin: 2026
 client: "frutas"
 chaine: ["matanga-agency"]
-disciplines: ["photography","social","KV-OOH"]
+disciplines: ["KV-OOH","print","photography"]
 folio: "/work/frutas"
 medias: ["public/work/cases/frutas"]
 sources: ["folio:cases.spec.json"]
@@ -25,7 +25,7 @@ etat: "ebauche"
 | Période | 2026 |
 | Casquette | Direction créative & artistique |
 | Catégorie | Campagne |
-| Disciplines | photography · social · KV-OOH |
+| Disciplines | KV-OOH · print · photography |
 | Folio | [Étude de cas ↗](https://xtincell.powerupgraders.com/work/frutas) |
 | État de la fiche | Ébauche |
 <!-- /wiki:infobox -->
@@ -34,7 +34,7 @@ etat: "ebauche"
 
 ## Contexte
 
-Campagne lifestyle pour le jus de fruits en brique Frutas (cocktail de fruits, orange) : jeunes Africains joyeux en rooftop au coucher du soleil et en bureau, palette vert vif et fruits.
+Pour la campagne d’affichage de Frutas (SOFAVINC), les briques de jus se retrouvent dans des scènes de partage. Sur les panneaux grand format 4:3, une main qui tend la brique ou le jaune de l’ananas attire le regard depuis la rue.
 
 ## Galerie
 

@@ -37,7 +37,7 @@ async function main() {
     }
     const design = edition.get(s.slug);
     const dimensions = design?.format === '3:4' ? '1080×1440' : '1440×1080';
-    const prompt = design && [
+    const prompt = design?.artwork.setting === 'outdoor' ? design.artwork.brief : design && [
       design.artwork.brief,
       'Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF).',
       'Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.',

@@ -520,7 +520,7 @@ A large print of the cinematic savannah portrait, a printed fictive glossy magaz
 
 ## Frutas — Jus de fruits
 
-Trois scènes de campagne dans une simulation de diaporama social. Format 4:3 (1440×1080).
+Trois affiches Frutas au format 4:3, en simulation sur des panneaux géants en extérieur. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/frutas.webp`.
 
@@ -532,7 +532,7 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« À la terrasse », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Un jus à partager », Frutas). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le goût de l’orange », Frutas). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Triptyque sur page blanche. Une grande vue à gauche et deux vues à droite. Dans chaque scène de rue, placer une affiche Frutas 4:3 à fond perdu sur un panneau imprimé géant. Montrer la structure porteuse, un piéton ou un véhicule pour donner l’échelle. Reprendre les trois créations originales dans l’ordre de la terrasse, du salon et de l’ananas.
 
 ## Robuste — Packaging aliments
 

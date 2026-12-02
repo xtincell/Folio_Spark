@@ -1042,12 +1042,12 @@
     "year": "2026",
     "hat": "art",
     "medium": [
-      "photography",
-      "social",
-      "KV-OOH"
+      "KV-OOH",
+      "print",
+      "photography"
     ],
-    "context_fr": "Campagne lifestyle pour le jus de fruits en brique Frutas (cocktail de fruits, orange) : jeunes Africains joyeux en rooftop au coucher du soleil et en bureau, palette vert vif et fruits.",
-    "context_en": "Lifestyle campaign for Frutas boxed fruit juice (fruit cocktail, orange): joyful young Africans on a golden-hour rooftop and at the office, vibrant green-and-fruit palette.",
+    "context_fr": "Pour la campagne d’affichage de Frutas (SOFAVINC), les briques de jus se retrouvent dans des scènes de partage. Sur les panneaux grand format 4:3, une main qui tend la brique ou le jaune de l’ananas attire le regard depuis la rue.",
+    "context_en": "The outdoor campaign for Frutas (SOFAVINC) shows juice cartons in everyday moments of sharing. On the large 4:3 billboards, an outstretched hand or the yellow of the pineapple draws the eye from the street.",
     "heroFile": "magnific_a-cinematic-wide-shot-43-_2977216612.png",
     "files": [
       "magnific_a-cinematic-wide-shot-43-_2977216612.png",
@@ -1057,7 +1057,7 @@
       "magnific_a-cinematic-wide-shot-43-_2977265913.png",
       "magnific_a-cinematic-wide-shot-43-_2977292866.png"
     ],
-    "mockupIdea": "Packshot de la brique de jus tenue en main dans la scène rooftop au coucher du soleil, ou billboard 4×3 lifestyle."
+    "mockupIdea": "Trois affiches originales en 4:3 sur panneaux géants en extérieur, avec la rue au pied des structures pour donner l’échelle."
   },
   {
     "folder": "packaging",
