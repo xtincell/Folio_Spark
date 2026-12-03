@@ -14555,7 +14555,7 @@
       "slug": "spawt",
       "path": "wiki/projets/spawt.md",
       "titre": "Spawt — La carte du bon goût",
-      "resume": "Spawt — La carte du bon goût est une campagne réalisée pour Spawt (2026).",
+      "resume": "Spawt — La carte du bon goût réunit la campagne de marque et le travail sur l’application de découverte de restaurants pour Spawt (2026).",
       "categorie": "campagne",
       "casquette": "direction-artistique",
       "debut": 2026,
@@ -14573,6 +14573,10 @@
         "spawt-ci-mobile-v1-mvp",
         "spawt-meute-quiz"
       ],
+      "image": {
+        "src": "/folio-planches/spawt.webp",
+        "alt": "Spawt — La carte du bon goût"
+      },
       "medias": [
         "public/work/cases/spawt"
       ],
@@ -14581,11 +14585,11 @@
       ],
       "etat": "standard",
       "enfants": [],
-      "image": {
-        "src": "/work/cases/spawt/hero.webp",
-        "alt": "Spawt — La carte du bon goût"
-      },
       "galerie": [
+        {
+          "src": "/work/cases/spawt/hero.webp",
+          "alt": "Spawt — La carte du bon goût"
+        },
         {
           "src": "/work/cases/spawt/01.webp",
           "alt": "Spawt — La carte du bon goût"
@@ -14616,6 +14620,18 @@
         },
         {
           "src": "/work/cases/spawt/08.webp",
+          "alt": "Spawt — La carte du bon goût"
+        },
+        {
+          "src": "/work/cases/spawt/accueil.webp",
+          "alt": "Spawt — La carte du bon goût"
+        },
+        {
+          "src": "/work/cases/spawt/android-avis.webp",
+          "alt": "Spawt — La carte du bon goût"
+        },
+        {
+          "src": "/work/cases/spawt/android-entree.webp",
           "alt": "Spawt — La carte du bon goût"
         }
       ]
@@ -19849,7 +19865,7 @@
       "etat": "ebauche",
       "enfants": [],
       "image": {
-        "src": "/work/cases/spawt/hero.webp",
+        "src": "/folio-planches/spawt.webp",
         "alt": "Spawt — La carte du bon goût",
         "href": "/wiki/projets/spawt"
       },

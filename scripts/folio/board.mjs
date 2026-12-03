@@ -6,6 +6,7 @@ import { randomUUID } from 'node:crypto';
 import { join } from 'node:path';
 import sharp from 'sharp';
 import { renderImprints } from './imprint.mjs';
+import { mounts, renderPanels } from './panels.mjs';
 import { socialScreen } from './social-screen.mjs';
 
 const supports = JSON.parse(await readFile(new URL('./supports.json', import.meta.url), 'utf8'));
@@ -16,6 +17,12 @@ export async function makeBoard(root, project, entry) {
   if (!dimensions || !sources?.length) throw new Error('Planche incomplète pour ' + project.slug);
   const originals = [];
   for (const source of sources) {
+    if (!source.usage || !source.presentation || (source.social && source.usage !== 'social')) {
+      throw new Error('Usage ou support incohérent : ' + source.file);
+    }
+    if (source.panel?.mount && !mounts[source.panel.mount]?.usages.includes(source.usage)) {
+      throw new Error('Support incompatible avec ' + source.usage + ' : ' + source.panel.mount);
+    }
     const bytes = await readFile(join(root, source.file));
     originals.push(bytes);
     if (createHash('sha256').update(bytes).digest('hex') !== source.sha256) {
@@ -26,8 +33,10 @@ export async function makeBoard(root, project, entry) {
   }
   const target = join(root, 'public/folio-planches', project.slug + '.webp');
   const support = supports[project.slug];
-  if (support) {
-    const plate = join(root, 'scripts/folio/assets/supports', project.slug + '.webp');
+  const hasPanels = sources.some((source) => source.panel);
+  if (hasPanels && !sources.every((source) => source.panel))
+    throw new Error('Planche incomplète : ' + project.slug);
+  if (hasPanels || support) {
     const frames = await Promise.all(
       sources.map(async ({ social }, index) => {
         if (!social) return originals[index];
@@ -40,11 +49,19 @@ export async function makeBoard(root, project, entry) {
           originals[index],
           social,
           next === undefined ? undefined : originals[next],
-          support.surfaces[index].face,
+          hasPanels ? mounts[sources[index].panel.mount].face : support.surfaces[index].face,
         );
       }),
     );
-    const board = await renderImprints(plate, support.surfaces, frames, dimensions, support.crop);
+    const board = hasPanels
+      ? await renderPanels(root, sources, frames, dimensions)
+      : await renderImprints(
+          join(root, 'scripts/folio/assets/supports', project.slug + '.webp'),
+          support.surfaces,
+          frames,
+          dimensions,
+          support.crop,
+        );
     const temporary = target + '.' + randomUUID() + '.tmp';
     try {
       await writeFile(temporary, board);

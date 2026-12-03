@@ -4,7 +4,7 @@ Les supports photographiques et les références validées servent au site et au
 
 ## La Barre — concevoir le poste de travail du DC
 
-Captures de La Barre. Le bureau de revue est présenté dans un lecteur social simulé. Format 4:3 (1440×1080).
+Galerie, bureau de revue et liste des projets de La Barre sur écrans d’ordinateur. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/la-barre.webp`.
 
@@ -16,11 +16,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Première capture de La Barre sur un téléphone en mode paysage. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le bureau de revue », La Barre). Troisième capture de La Barre sur un téléphone en mode paysage. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Montrer les captures de travail 16:10 avec leur navigation interne. Une vue principale sur moniteur et deux vues complémentaires sur ordinateur portable. Galerie sur moniteur de bureau. Bureau de revue sur ordinateur. Liste des projets sur ordinateur. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Peak, Bonnet Rouge & Belle Hollandaise — campagnes saisonnières
 
-Affiches du Ramadan et simulation de story Bonnet Rouge. Format 4:3 (1440×1080).
+Peak sur panneau 4:3, promotion Ramadan en point de vente et publication de rentrée Bonnet Rouge. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/friesland-campina.webp`.
 
@@ -32,11 +32,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Affiche Ramadan imprimée. Seconde affiche Ramadan imprimée. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nourrissons leurs rêves ! », Bonnet Rouge). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Donner la grande vue au panneau Peak. Rapprocher l’affiche de promotion à l’entrée d’un commerce et le post carré dans un fil mobile. Panneau Peak 4:3 en rue. Affiche Ramadan Bonnet Rouge à l’entrée du magasin. Publication carrée de rentrée dans un fil mobile. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Ecobank — 40 ans, temps forts et prise de parole
 
-Carte prépayée, prix CEMAC et message aux familles en simulation de fil et de story. Format 4:3 (1440×1080).
+Carte prépayée, prix CEMAC et soutien aux familles, trois publications dans un fil mobile. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/ecobank.webp`.
 
@@ -48,11 +48,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« La carte prépayée Ecobank, simplement. », Ecobank). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Prix CEMAC de la plus forte croissance. », Ecobank). Fil social sur téléphone, avec la publication en pleine largeur (« Soutenez vos enfants même de loin. », Ecobank). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature. Publication carte prépayée. Publication institutionnelle CEMAC. Publication de soutien aux familles. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## NSIA Tontines & Voyages — campagnes 2026
 
-Affiches Tontines et simulation de lecture sociale du visuel NSIA Voyages. Format 4:3 (1440×1080).
+Tontines en panneaux 4:3 français et anglais. NSIA Voyages en affichage panoramique 6:3. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/nsia.webp`.
 
@@ -64,26 +64,27 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Panneau imprimé Tontines en français. Panneau imprimé Tontines en anglais. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« NSIA Voyages », NSIA Assurances). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Montrer les deux métiers et leurs langues sur panneaux 4:3. Réserver le panneau panoramique au master Voyages anglais. Panneau Tontines 4:3 français. Panneau Tontines 4:3 anglais. Panneau Voyages panoramique 6:3 anglais. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## La Vache qui rit — For Good et rentrées scolaires
 
-Affiche For Good et simulation de story pour la rentrée. Format 3:4 (1080×1440).
+Banderole de rentrée 6:3, affiche For Good 40 × 60 cm en boutique et post carré sur mobile. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/la-vache-qui-rit.webp`.
 
 Références finales
 
+- `public/work/cases/la-vache-qui-rit/03.webp`
 - `public/work/cases/la-vache-qui-rit/05.webp`
 - `public/work/cases/la-vache-qui-rit/04.webp`
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Affiche For Good imprimée au format 40 × 60 cm. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« La rentrée a plus de goût ! », La Vache qui rit). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Montrer la banderole dans sa longueur, l’affiche au point de vente et le post dans son format carré. Banderole de rentrée 6:3. Affiche For Good 40 × 60 cm en boutique. Post de rentrée carré. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## La Pasta — Pasta First et nouveau look
 
-Pasta First. Affiches de Noël et de rentrée, avec les étiquettes de la gamme Mighty. Format 4:3 (1440×1080).
+Pasta First en affichage 5:3 à Noël et 4:3 à la rentrée. Les trois bouteilles Mighty montrent le travail d’étiquette. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/lapasta.webp`.
 
@@ -95,11 +96,11 @@ Références finales
 
 Brief ImageGen
 
-Two physical printed advertising panels, Christmas and back-to-school, and a landscape printed point-of-sale card carrying the Mighty product range photograph. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Respecter les deux formats de panneaux. Réserver une vue de produit en pied aux bouteilles Mighty. Panneau de Noël 5:3. Panneau de rentrée 4:3. Photographie des trois bouteilles Mighty et de leurs étiquettes. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Cadyst Grain — farines, jeux et temps forts
 
-Comptage, CAN et Assomption en simulation de fil et de story. Format 4:3 (1440×1080).
+Trois publications carrées sur mobile, du jeu de comptage au pronostic de la CAN et à l’Assomption. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/cadyst-grain.webp`.
 
@@ -111,7 +112,7 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Combien de farines vois-tu ? », Cadyst Grain). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Quel lion ouvrira le score ? », Cadyst Grain). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Cadyst Grain). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature. Jeu de comptage en fil. Pronostic CAN en fil. Publication Assomption en fil. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Cap Esterias Rosé — Élégance de l'instant
 
@@ -127,7 +128,7 @@ Références finales
 
 Brief ImageGen
 
-A vertical printed magazine advertisement featuring the first campaign artwork, a second printed campaign card and the distinct actual product range with labels from the third reference. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+A vertical printed magazine advertisement featuring the first campaign artwork, a second printed campaign card and the distinct actual product range with labels from the third reference. Annonce simulée en presse. Carte de campagne imprimée. Photographie des trois bouteilles de la gamme. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Goodlocs — La gamme ife
 
@@ -143,7 +144,7 @@ Références finales
 
 Brief ImageGen
 
-A professional studio catalogue photograph of ONLY the three authentic ife Goodlocs products in the references, each with its real printed label. Closely match all three containers, attachments, brand logos and label colours. Enlarge the original product labels for identification. No devices or offers from older campaigns. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+A professional studio catalogue photograph of ONLY the three authentic ife Goodlocs products in the references, each with its real printed label. Closely match all three containers, attachments, brand logos and label colours. Enlarge the original product labels for identification. No devices or offers from older campaigns. Flacon applicateur d’huile. Flacon de shampoing. Flacon pulvérisateur. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Robuste — Identité de gamme
 
@@ -158,27 +159,27 @@ Références finales
 
 Brief ImageGen
 
-Show a printed brand identity signature card carrying the authentic Robuste logo and a restrained premium merchandising lineup of the final printed agricultural feed sacks from the second reference. Match their silhouettes, printed colour coding and animal emblems. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Show a printed brand identity signature card carrying the authentic Robuste logo and a restrained premium merchandising lineup of the final printed agricultural feed sacks from the second reference. Match their silhouettes, printed colour coding and animal emblems. Signature typographique. Gamme de sacs et espèces. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Cosmos Boba — Bubble tea
 
-Gobelet, emballage imprimé et simulation de story Cosmos Boba. Format 3:4 (1080×1440).
+Le gobelet Cosmos Boba en main, puis en détail avec son signe de marque. Format 3:4 (1080×1440).
 
 Planche publiée dans `public/folio-planches/cosmo-boba.webp`.
 
 Références finales
 
-- `public/work/cases/cosmo-boba/hero.webp`
-- `public/work/cases/cosmo-boba/04.webp`
+- `public/folio-masters/cosmos-gobelet.webp`
 - `public/work/cases/cosmo-boba/03.webp`
+- `public/work/cases/cosmo-boba/04.webp`
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Gobelet Cosmos Boba avec sa paille. Emballage imprimé de la marque. Téléphone présentant la photographie de campagne dans une simulation de story. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Ouvrir sur la photographie de campagne entière. En dessous, rapprocher le gobelet détouré et le dessin de marque. Gobelet Cosmos Boba détouré sur blanc, avec sa paille et son étiquette. Portrait de campagne avec le gobelet en main. Détail du signe avec sa paille et ses perles. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Brasseries du Cameroun — XXL & Top
 
-Story XXL Energy et publication Top en lecture horizontale simulée. Format 4:3 (1440×1080).
+XXL Energy dans un fil Facebook et Top dans un fil Twitter, simulations des deux publications statiques. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/brasseries-du-cameroun.webp`.
 
@@ -189,11 +190,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Comment souhaites-tu boire ton XXL Energy ? », XXL Energy). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« La fraîcheur en saison des pluies », Top). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Deux téléphones verticaux. Replacer le carré XXL et le visuel panoramique Top dans le réseau prévu à leur création. Respecter chaque image en entier. Publication carrée Facebook XXL. Publication panoramique Twitter Top. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## BanaHealth — Facilitation médicale
 
-Vœux du Nouvel An et de Noël en simulation de fil et de story. Format 4:3 (1440×1080).
+Les deux publications de vœux, à Noël et au Nouvel An, dans un fil mobile. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/banahealth.webp`.
 
@@ -204,7 +205,7 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Your 2026 story starts now. », BanaHealth). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Being there for those you love. », BanaHealth). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature. Vœux de Nouvel An en fil. Vœux de Noël en fil. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## BAMS & BTP — Signature et emblème
 
@@ -219,11 +220,11 @@ Références finales
 
 Brief ImageGen
 
-Two real printed stationery samples with the chosen BAMS & BTP logo lockups; do not invent personal details. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Two real printed stationery samples with the chosen BAMS & BTP logo lockups; do not invent personal details. Signature sur papeterie. Emblème montagne sur papeterie. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Amigo — farine Spécial Beignets et mascottes
 
-Rentrée, beignets et Assomption en simulation de fil et de story. Format 4:3 (1440×1080).
+Rentrée, beignets et Assomption, trois publications carrées dans un fil mobile. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/amigo.webp`.
 
@@ -235,11 +236,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Interro surprise. Joue et gagne ! », Amigo). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Les bonnes farines font les bons beignets. », Amigo). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Amigo). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature. Jeu de rentrée en fil. Publication farine à beignets. Publication de fête. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Tradex — lubrifiants, 25 ans et activations
 
-Affiche 2T, simulation de story anniversaire et kakémono Promote. Format 4:3 (1440×1080).
+Le lubrifiant 2T sur panneau 4:3, le rendez-vous de Bertoua en publication mobile et Promote en kakémono. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/tradex.webp`.
 
@@ -251,22 +252,23 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Panneau grand format imprimé pour la campagne 2T. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nos gagnants à Bertoua. », Tradex). Kakémono Promote. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Le motard occupe le panneau principal. Associer le post anniversaire à un fil mobile et Promote à un enrouleur en situation. Panneau motard 4:3 pour le lubrifiant 2T. Publication anniversaire sur téléphone. Kakémono Promote sur pied. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## SPAWT — Où manger à Abidjan ?
 
-Accueil mobile de SPAWT et simulation de partage de la fiche Kaiten en story. Format 4:3 (1440×1080).
+SPAWT sur Android. Écran d’entrée, fiche de Le Cha et détail d’un avis dans la version 1.1.8. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/spawt.webp`.
 
 Références finales
 
-- `public/work/cases/spawt/accueil.webp`
-- `public/work/cases/spawt/kaiten.webp`
+- `public/work/cases/spawt/android-entree.webp`
+- `public/work/cases/spawt/android-le-cha.webp`
+- `public/work/cases/spawt/android-avis.webp`
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Accueil actuel de SPAWT sur téléphone, avec la typographie, les couleurs et les images de la capture. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« spawt.online », SPAWT). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter le parcours dans l’application Android. La fiche de Le Cha occupe le centre, entre l’écran d’entrée et le détail de l’avis. Écran d’entrée de SPAWT avec Moka. Fiche de Le Cha, photographies et repères pratiques. Détail d’un avis sur la cuisine, le cadre et le service. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Delys — Emballages Star
 
@@ -281,22 +283,22 @@ Références finales
 
 Brief ImageGen
 
-Two folded, tangible rectangular Delys STAR biscuit cartons made from the exact provided prepress files, one milk, one chocolate. Identify genuine FRONT PANELS and apply separately, include a side panel on each carton. Remove printer marks and technical legends from the manufactured presentation. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Two folded, tangible rectangular Delys STAR biscuit cartons made from the exact provided prepress files, one milk, one chocolate. Identify genuine FRONT PANELS and apply separately, include a side panel on each carton. Remove printer marks and technical legends from the manufactured presentation. Étui Star au lait plié. Étui Star au chocolat plié. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Cadyst Farming — Enseigne
 
-Le coq et le nom Cadyst Farming en enseigne découpée et en plaque imprimée. Format 3:4 (1080×1440).
+Simulation de l’enseigne Cadyst Farming en toiture et détail de la plaque murale. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/enseigne.webp`.
 
 Références finales
 
-- `public/work/cases/enseigne/hero.webp`
+- `public/folio-masters/cadyst-enseigne-toit.webp`
 - `public/work/cases/enseigne/02.webp`
 
 Brief ImageGen
 
-Two very premium physical signage samples featuring ONLY the real blue rooster mark and words CADYST farming: a dimensional die-cut emblem with extruded white depth and a second white printed brand plaque. Clean blank white below and around the short wordmark. Do not reproduce or invent any phone, address, service line, small writing or other information. Avoid environmental previews, walls or scene. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Donner la grande vue à l’enseigne éclairée sur le bâtiment. Montrer ensuite la plaque murale à courte distance. Enseigne de toit à l’échelle du bâtiment. Plaque murale en détail. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## AGIP — « Kwatta Vibes » (pochette)
 
@@ -311,11 +313,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Pochette carrée imprimée de Kwatta Vibes avec le disque vinyle en partie visible. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Kwatta Vibes est disponible. », AGIP). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Composer sur un fond de studio blanc. Pochette carrée imprimée de Kwatta Vibes avec le disque vinyle en partie visible. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Kwatta Vibes est disponible. », AGIP). Conserver les textes, les logos et les couleurs des créations finales. Pochette de la mixtape en simulation imprimée. Annonce verticale de sortie. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Musina 9 — Festival
 
-Affiche Musina 9, billetterie en fil et matinée en story simulés. Format 4:3 (1440×1080).
+Affiche Musina à l’entrée du festival et annonces de billetterie et de programme en fil mobile. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/musina-festival.webp`.
 
@@ -327,7 +329,7 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Affiche imprimée de la 9e édition. Fil social sur téléphone, avec la publication en pleine largeur (« La billetterie est ouverte. », Festival Musina). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Matinée écologique et sportive », Festival Musina). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Installer le visuel principal dans un cadre d’affichage au lieu de spectacle. Afficher les deux annonces carrées en entier sur téléphone. Affiche principale à l’entrée. Annonce de billetterie sur téléphone. Annonce de la matinée sur téléphone. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## FriendsFood 225 — Friends Afterwork
 
@@ -343,7 +345,7 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Friends Afterwork à Cocody. », FriendsFood 225). Fil social sur téléphone, avec la publication en pleine largeur (« Réouverture du resto-grill. », FriendsFood 225). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Resto-grill FriendsFood », FriendsFood 225). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Friends Afterwork à Cocody. », FriendsFood 225). Fil social sur téléphone, avec la publication en pleine largeur (« Réouverture du resto-grill. », FriendsFood 225). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Resto-grill FriendsFood », FriendsFood 225). Conserver les textes, les logos et les couleurs des créations finales. Flyer numérique Afterwork. Publication de réouverture. Annonce verticale de réouverture. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## UPgraders — Identité d'agence
 
@@ -358,11 +360,11 @@ Références finales
 
 Brief ImageGen
 
-A printed corporate identity folder and a smaller stack of printed cards using the authentic UPgraders full signature and rocket icon. Crisp white papers with exact logo, no fictitious addresses or contact details. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+A printed corporate identity folder and a smaller stack of printed cards using the authentic UPgraders full signature and rocket icon. Crisp white papers with exact logo, no fictitious addresses or contact details. Signature complète sur papeterie. Emblème fusée imprimé. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Xtincell — Marque personnelle
 
-Simulation de story renvoyant au portfolio et carte de signature Spark. Format 3:4 (1080×1440).
+Accueil du portfolio sur téléphone et signature Spark sur carte imprimée. Format 3:4 (1080×1440).
 
 Planche publiée dans `public/folio-planches/xtincell-brand.webp`.
 
@@ -373,11 +375,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« xtincell.powerupgraders.com », Xtincell). Carte de signature Spark imprimée. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter le portfolio dans son interface mobile et la signature sur une carte imprimée. Accueil du portfolio en navigation mobile. Signature sur carte imprimée. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## MOTION19 — Boutique audiovisuelle
 
-Sony, Nikon et Canon dans un fil et une story de démonstration. Format 4:3 (1440×1080).
+Sony, Nikon et Canon, trois offres du catalogue présentées dans le fil mobile. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/motion19-store.webp`.
 
@@ -389,7 +391,7 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Sony A7 IV · boîtier nu », MOTION19). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nikon Z6 III », MOTION19). Fil social sur téléphone, avec la publication en pleine largeur (« Canon RF 50 mm f/1.8 STM », MOTION19). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature. Offre Sony en fil mobile. Offre Nikon en fil mobile. Offre Canon en fil mobile. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Friends Studio — Studio photo premium
 
@@ -405,11 +407,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Arrête de souffrir pour créer. », Friends Studio). Fil social sur téléphone, avec la publication en pleine largeur (« La facture du stress. », Friends Studio). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nous sommes ouverts ! », Friends Studio). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Arrête de souffrir pour créer. », Friends Studio). Fil social sur téléphone, avec la publication en pleine largeur (« La facture du stress. », Friends Studio). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nous sommes ouverts ! », Friends Studio). Conserver les textes, les logos et les couleurs des créations finales. Publication verticale pour la location. Publication carrée sur les tarifs. Annonce verticale d’ouverture. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Matanga Agency — Casting & marque
 
-Trois visuels de casting en simulation de fil et de story. Format 4:3 (1440×1080).
+Trois appels à casting présentés dans leur format carré sur téléphone. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/matanga-agency.webp`.
 
@@ -421,11 +423,11 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« J’aime être avec les autres. », Matanga Agency). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Silence… La présidente va parler ! », Matanga Agency). Fil social sur téléphone, avec la publication en pleine largeur (« Je suis bâtisseuse. », Matanga Agency). Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature. Casting en publication carrée. Appel à casting en publication carrée. Portrait de casting en publication carrée. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## KOF — Kamer Otaku Festival
 
-Simulation de story Miss & Master et pass imprimés du festival. Format 3:4 (1080×1440).
+Le visuel Miss & Master à l’entrée et les quatre pass imprimés du Kamer Otaku Festival. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/kof-festival.webp`.
 
@@ -436,23 +438,23 @@ Références finales
 
 Brief ImageGen
 
-Composer sur un fond de studio blanc. Téléphone montrant le visuel Miss & Master dans une simulation de story. Pass imprimés du festival avec les illustrations et la typographie du master. Conserver les textes, les logos et les couleurs des créations finales. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter le visuel de campagne comme une affiche en situation et le jeu de pass à sa vraie échelle de lecture. Affiche Miss & Master à l’entrée. Pass imprimés par catégorie d’accès. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Bonnet Rouge — « Puissance Lactée » (TCG)
 
-Trois cartes de Puissance Lactée présentées en jeu imprimé. Format 4:3 (1440×1080).
+Puissance Lactée en situation de jeu, avec la boîte, la pioche et deux cartes en détail. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/tcg-bonnet-rouge.webp`.
 
 Références finales
 
+- `public/work/cases/tcg-bonnet-rouge/hero.webp`
 - `public/work/cases/tcg-bonnet-rouge/04.webp`
-- `public/work/cases/tcg-bonnet-rouge/05.webp`
 - `public/work/cases/tcg-bonnet-rouge/06.webp`
 
 Brief ImageGen
 
-A tightly art-directed close-up of a deck of physically printed playing cards and three individual cards in a fan, using the three real supplied card designs, correct suit and values. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Privilégier la photographie du jeu imprimé. Les deux cartes de détail rendent lisibles les illustrations et les valeurs. Boîte et jeu de cartes déployé. Carte à jouer en détail. Deuxième illustration de carte. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Charadesign — Personnages afro-fantastiques
 
@@ -468,11 +470,11 @@ Références finales
 
 Brief ImageGen
 
-Three printed model sheets on beautiful uncoated illustration paper, edge-on subtle paper thickness, one central front-facing and two at slight angles, all characters fully visible. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Three printed model sheets on beautiful uncoated illustration paper, edge-on subtle paper thickness, one central front-facing and two at slight angles, all characters fully visible. Planche d’étude de personnage. Planche modèle. Planche de silhouette. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## The Popcorn Man — Série éditoriale
 
-Deux couvertures de fiction et un photogramme, en édition imprimée. Format 3:4 (1080×1440).
+Deux couvertures de fiction et un photogramme, en édition imprimée. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/popcorn-man.webp`.
 
@@ -484,11 +486,11 @@ Références finales
 
 Brief ImageGen
 
-Two actual printed glossy fictional film magazine issues with the attached artworks as their true covers, plus a loose printed film still. Respect the original photographs of the popcorn-costume character. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Donner le premier regard à la couverture fictive en volume. Les photographies de la série restent visibles dans leurs cadrages d’origine. Première couverture de fiction. Seconde couverture de fiction. Photogramme de la série. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Stylisme — Mode africaine
 
-Silhouette en pied, couverture éditoriale fictive et portrait en tirage. Format 3:4 (1080×1440).
+Silhouette en pied, couverture éditoriale fictive et portrait en tirage. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/stylisme.webp`.
 
@@ -500,7 +502,7 @@ Références finales
 
 Brief ImageGen
 
-Authentic printed fashion photo editorial: gallery print, actual source cover as a closed printed magazine, and another physical portrait print, carefully placed together. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Donner le premier regard à la couverture fictive en volume. Les photographies de la série restent visibles dans leurs cadrages d’origine. Silhouette en pied. Couverture de mode fictive. Portrait de la série. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Hero Shot — Portraits éditoriaux cinématiques
 
@@ -516,7 +518,7 @@ Références finales
 
 Brief ImageGen
 
-A large print of the cinematic savannah portrait, a printed fictive glossy magazine cover and an additional horizontal fine art print. Reproduce their exact source photographs and cover layout. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Donner le premier regard à la couverture fictive en volume. Les photographies de la série restent visibles dans leurs cadrages d’origine. Portrait principal en tirage. Couverture fictive de la série. Photographie panoramique. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Frutas — Jus de fruits
 
@@ -532,7 +534,7 @@ Références finales
 
 Brief ImageGen
 
-Triptyque sur page blanche. Une grande vue à gauche et deux vues à droite. Dans chaque scène de rue, placer une affiche Frutas 4:3 à fond perdu sur un panneau imprimé géant. Montrer la structure porteuse, un piéton ou un véhicule pour donner l’échelle. Reprendre les trois créations originales dans l’ordre de la terrasse, du salon et de l’ananas.
+Triptyque sur page blanche. Une grande vue à gauche et deux vues à droite. Dans chaque scène de rue, placer une affiche Frutas 4:3 à fond perdu sur un panneau imprimé géant. Montrer la structure porteuse, un piéton ou un véhicule pour donner l’échelle. Reprendre les trois créations originales dans l’ordre de la terrasse, du salon et de l’ananas. Panneau 4:3 terrasse. Panneau 4:3 salon. Panneau 4:3 ananas. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Robuste — Packaging aliments
 
@@ -548,7 +550,7 @@ Références finales
 
 Brief ImageGen
 
-A grounded packshot of the physically printed woven 50 kg farming sacks exactly as supplied. Show identifiable rabbit and poultry bags in foreground and the complementary range behind. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+A grounded packshot of the physically printed woven 50 kg farming sacks exactly as supplied. Show identifiable rabbit and poultry bags in foreground and the complementary range behind. Sac pour lapin. Sac pour volaille. Sacs de gamme. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Hogwarts — Récit court illustré
 
@@ -562,7 +564,7 @@ Références finales
 
 Brief ImageGen
 
-Large art print of the COMPLETE supplied original painting, and two smaller physical detail prints, one zoom of the mirror and one zoom of the laptop area within the SAME original. Handle it as a finished illustration portfolio. No new illustration. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Large art print of the COMPLETE supplied original painting, and two smaller physical detail prints, one zoom of the mirror and one zoom of the laptop area within the SAME original. Handle it as a finished illustration portfolio. No new illustration. Illustration narrative et détails du même original. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Villa Corso — Élevage Cane Corso
 
@@ -578,11 +580,11 @@ Références finales
 
 Brief ImageGen
 
-Isolated real-world branded merchandise: the team emblem medallion, the folded embroidered polo with the same crest and the genuine printed stationery from the last reference. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Isolated real-world branded merchandise: the team emblem medallion, the folded embroidered polo with the same crest and the genuine printed stationery from the last reference. Médaillon en laiton. Polo brodé. Papeterie avec le blason. Conserver le cadrage, les textes, les couleurs et les signatures des masters.
 
 ## Florida — Deux affiches de célébration
 
-Florida. Affiches de fête et de lancement du nouveau look. Format 3:4 (1080×1440).
+Deux affiches Florida en simulation sur panneaux extérieurs 4:3. Format 4:3 (1440×1080).
 
 Planche publiée dans `public/folio-planches/florida.webp`.
 
@@ -593,4 +595,4 @@ Références finales
 
 Brief ImageGen
 
-Two horizontal rigid printed POS panels on white, one full final campaign artwork per support. Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF). Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.
+Présenter en diptyque deux affiches 4:3 à leur échelle de rue. Panneau de fête 4:3. Panneau nouveau look 4:3. Conserver le cadrage, les textes, les couleurs et les signatures des masters.

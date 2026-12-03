@@ -9,31 +9,70 @@
         "context": "FrieslandCampina décline Peak, Bonnet Rouge et ses autres marques laitières selon les marchés et le calendrier.",
         "challenge": "Comment passer du Ramadan à la rentrée sans perdre les repères propres à chaque marque ?",
         "solution": "Pour le Ramadan, Peak et Bonnet Rouge gardent chacun leurs couleurs et leur signature. À la rentrée, le visuel Bonnet Rouge met en avant l’offre dans un format adapté au téléphone.",
-        "caption": "Affiches du Ramadan et simulation de story Bonnet Rouge.",
+        "caption": "Peak sur panneau 4:3, promotion Ramadan en point de vente et publication de rentrée Bonnet Rouge.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Affiche Ramadan imprimée. Seconde affiche Ramadan imprimée. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nourrissons leurs rêves ! », Bonnet Rouge). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Donner la grande vue au panneau Peak. Rapprocher l’affiche de promotion à l’entrée d’un commerce et le post carré dans un fil mobile.",
           "sources": [
             {
               "file": "public/work/cases/friesland-campina/hero.webp",
-              "sha256": "7eccb5a45bbf4d4b1e47598a6142c3e8d687fab7b835fc1d960062bf429aa2de"
+              "sha256": "7eccb5a45bbf4d4b1e47598a6142c3e8d687fab7b835fc1d960062bf429aa2de",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  795,
+                  1056
+                ],
+                "mount": "avenue"
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau Peak 4:3 en rue"
             },
             {
               "file": "public/work/cases/friesland-campina/12.webp",
-              "sha256": "551925326c13f076a115e7b958e61d96f8407d173f9c91d2f93a9ba0ebaab8a6"
+              "sha256": "551925326c13f076a115e7b958e61d96f8407d173f9c91d2f93a9ba0ebaab8a6",
+              "panel": {
+                "at": [
+                  818,
+                  90,
+                  317,
+                  900
+                ],
+                "mount": "shop",
+                "crop": [
+                  171,
+                  90,
+                  706,
+                  1100
+                ]
+              },
+              "usage": "pos",
+              "presentation": "Affiche Ramadan Bonnet Rouge à l’entrée du magasin"
             },
             {
               "file": "public/work/cases/friesland-campina/04.webp",
               "sha256": "06a15979d6d4769ee0ea611d6df77683e37df29f2e070c6aa76916169822101a",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "Bonnet Rouge",
                 "accent": "#a5222a",
-                "label": "Nourrissons leurs rêves !",
-                "backdrop": "scripts/folio/assets/social/friesland-campina.webp"
-              }
+                "label": "Nourrissons leurs rêves !"
+              },
+              "panel": {
+                "at": [
+                  1141,
+                  143,
+                  287,
+                  794
+                ],
+                "mount": "phone"
+              },
+              "usage": "social",
+              "presentation": "Publication carrée de rentrée dans un fil mobile"
             }
           ]
-        }
+        },
+        "captionEn": "Peak on a 4:3 billboard, the Ramadan promotion at the point of sale and the Bonnet Rouge back-to-school post on mobile."
       },
       {
         "slug": "lapasta",
@@ -42,24 +81,69 @@
         "context": "Au Cameroun, Pasta First accompagne les fêtes de Noël et la rentrée. La Pasta étend aussi son identité aux sauces Mighty.",
         "challenge": "Relier le paquet de pâtes aux repas de famille, puis rendre la sous-marque lisible dans un autre rayon.",
         "solution": "Le paquet encadre la scène du repas. À la rentrée, la note scolaire devient une accroche. Les étiquettes Mighty donnent ensuite un nom et une couleur à chaque sauce.",
-        "caption": "Pasta First. Affiches de Noël et de rentrée, avec les étiquettes de la gamme Mighty.",
+        "caption": "Pasta First en affichage 5:3 à Noël et 4:3 à la rentrée. Les trois bouteilles Mighty montrent le travail d’étiquette.",
         "artwork": {
-          "brief": "Two physical printed advertising panels, Christmas and back-to-school, and a landscape printed point-of-sale card carrying the Mighty product range photograph.",
+          "brief": "Respecter les deux formats de panneaux. Réserver une vue de produit en pied aux bouteilles Mighty.",
           "sources": [
             {
               "file": "public/work/cases/lapasta/hero.webp",
-              "sha256": "183e5847955bd0bebfcc27f6d92189c607b880e7b8de57e41b24a2a000a8b7c9"
+              "sha256": "183e5847955bd0bebfcc27f6d92189c607b880e7b8de57e41b24a2a000a8b7c9",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  1416,
+                  630
+                ],
+                "mount": "wide",
+                "crop": [
+                  15,
+                  12,
+                  1245,
+                  847
+                ]
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau de Noël 5:3"
             },
             {
               "file": "public/work/cases/lapasta/02.webp",
-              "sha256": "c08a624041b4dda6a726eab93ec2895e08e124d1aecdbbe3fe0e4c2690923b6a"
+              "sha256": "c08a624041b4dda6a726eab93ec2895e08e124d1aecdbbe3fe0e4c2690923b6a",
+              "panel": {
+                "at": [
+                  12,
+                  652,
+                  700,
+                  416
+                ],
+                "mount": "route",
+                "crop": [
+                  20,
+                  108,
+                  908,
+                  807
+                ]
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau de rentrée 4:3"
             },
             {
               "file": "public/work/cases/lapasta/08.webp",
-              "sha256": "67b7382241e6f5ec44109824c0c0f51a2b01329cca2c49cbb35d9820a3df3386"
+              "sha256": "67b7382241e6f5ec44109824c0c0f51a2b01329cca2c49cbb35d9820a3df3386",
+              "panel": {
+                "at": [
+                  724,
+                  652,
+                  704,
+                  416
+                ]
+              },
+              "usage": "packaging",
+              "presentation": "Photographie des trois bouteilles Mighty et de leurs étiquettes"
             }
           ]
-        }
+        },
+        "captionEn": "Pasta First at Christmas on a 5:3 billboard and back to school on a 4:3 billboard. The three Mighty bottles show the label designs."
       }
     ]
   },
@@ -73,9 +157,9 @@
         "context": "Ecobank communique sur ses offres et sur son quarantième anniversaire, notamment en Centrafrique.",
         "challenge": "Donner à une carte prépayée, à un prix institutionnel et à un message aux parents une signature commune.",
         "solution": "Le bleu et le logo anniversaire stabilisent le cadre. Le portrait, le bloc titre et le produit prennent tour à tour la première place.",
-        "caption": "Carte prépayée, prix CEMAC et message aux familles en simulation de fil et de story.",
+        "caption": "Carte prépayée, prix CEMAC et soutien aux familles, trois publications dans un fil mobile.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« La carte prépayée Ecobank, simplement. », Ecobank). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Prix CEMAC de la plus forte croissance. », Ecobank). Fil social sur téléphone, avec la publication en pleine largeur (« Soutenez vos enfants même de loin. », Ecobank). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature.",
           "sources": [
             {
               "file": "public/work/cases/ecobank/hero.webp",
@@ -85,18 +169,21 @@
                 "account": "Ecobank",
                 "accent": "#007dab",
                 "label": "La carte prépayée Ecobank, simplement."
-              }
+              },
+              "usage": "social",
+              "presentation": "Publication carte prépayée"
             },
             {
               "file": "public/work/cases/ecobank/03.webp",
               "sha256": "2cb82a8a576e8835a0c4fd96cdfe8aab07c02b512ff686ca00e2522a3259ad70",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "Ecobank",
                 "accent": "#007dab",
-                "label": "Prix CEMAC de la plus forte croissance.",
-                "backdrop": "scripts/folio/assets/social/ecobank.webp"
-              }
+                "label": "Prix CEMAC de la plus forte croissance."
+              },
+              "usage": "social",
+              "presentation": "Publication institutionnelle CEMAC"
             },
             {
               "file": "public/work/cases/ecobank/06.webp",
@@ -106,10 +193,13 @@
                 "account": "Ecobank",
                 "accent": "#007dab",
                 "label": "Soutenez vos enfants même de loin."
-              }
+              },
+              "usage": "social",
+              "presentation": "Publication de soutien aux familles"
             }
           ]
-        }
+        },
+        "captionEn": "Prepaid cards, the CEMAC award and support for families in three mobile feed posts."
       },
       {
         "slug": "nsia",
@@ -118,30 +208,70 @@
         "context": "Avec NSIA Tontines, l’assureur prend en charge certaines obligations de la tontine en cas de décès ou d’invalidité.",
         "challenge": "Expliquer une protection financière dans le temps de lecture d’une affiche de rue.",
         "solution": "Chaque affiche part d’un métier reconnaissable et donne un contact WhatsApp. Les versions française et anglaise partagent un bandeau marine. Voyages reprend le couple image et promesse.",
-        "caption": "Affiches Tontines et simulation de lecture sociale du visuel NSIA Voyages.",
+        "caption": "Tontines en panneaux 4:3 français et anglais. NSIA Voyages en affichage panoramique 6:3.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Panneau imprimé Tontines en français. Panneau imprimé Tontines en anglais. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« NSIA Voyages », NSIA Assurances). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Montrer les deux métiers et leurs langues sur panneaux 4:3. Réserver le panneau panoramique au master Voyages anglais.",
           "sources": [
             {
               "file": "public/work/cases/nsia/hero.webp",
-              "sha256": "b4b1f4cbee4bf6536050dd384669471dcab3b8e1069c68c0716677151d7868b2"
+              "sha256": "b4b1f4cbee4bf6536050dd384669471dcab3b8e1069c68c0716677151d7868b2",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  806,
+                  1056
+                ],
+                "mount": "route"
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau Tontines 4:3 français"
             },
             {
               "file": "public/work/cases/nsia/04.webp",
-              "sha256": "0b8045a80cdb59162c25ea28ce686bea2e2e715547c80c2d721954a792906788"
+              "sha256": "0b8045a80cdb59162c25ea28ce686bea2e2e715547c80c2d721954a792906788",
+              "panel": {
+                "at": [
+                  828,
+                  12,
+                  600,
+                  523
+                ],
+                "mount": "avenue",
+                "crop": [
+                  15,
+                  49,
+                  910,
+                  830
+                ]
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau Tontines 4:3 anglais"
             },
             {
               "file": "public/work/cases/nsia/07.webp",
               "sha256": "1b2f502300946eee350231f519a6c3b37117aa3b2b057c33b9c8b24cd8c48860",
-              "social": {
-                "format": "player",
-                "account": "NSIA Assurances",
-                "accent": "#234b85",
-                "label": "NSIA Voyages"
-              }
+              "panel": {
+                "at": [
+                  828,
+                  545,
+                  600,
+                  523
+                ],
+                "mount": "ultrawide",
+                "crop": [
+                  0,
+                  68,
+                  1280,
+                  865
+                ]
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau Voyages panoramique 6:3 anglais"
             }
           ]
-        }
+        },
+        "captionEn": "The French and English Tontines campaigns on 4:3 billboards and NSIA Voyages on a panoramic 6:3 billboard."
       }
     ]
   },
@@ -151,31 +281,86 @@
       {
         "slug": "la-vache-qui-rit",
         "headline": "Le partage en portions",
-        "format": "3:4",
+        "format": "4:3",
         "context": "Bel décline For Good en Afrique de l’Ouest et du Centre. Une boîte achetée correspond à une portion donnée aux enfants des villages SOS.",
         "challenge": "Faire comprendre le geste solidaire et conserver la familiarité de la marque entre deux rentrées.",
         "solution": "L’affiche For Good associe le repas familial à la promesse de don. Sur le post de rentrée, le cartable, la boîte et les portions traduisent l’offre en un goûter concret.",
-        "caption": "Affiche For Good et simulation de story pour la rentrée.",
+        "caption": "Banderole de rentrée 6:3, affiche For Good 40 × 60 cm en boutique et post carré sur mobile.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Affiche For Good imprimée au format 40 × 60 cm. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« La rentrée a plus de goût ! », La Vache qui rit). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Montrer la banderole dans sa longueur, l’affiche au point de vente et le post dans son format carré.",
           "sources": [
             {
+              "file": "public/work/cases/la-vache-qui-rit/03.webp",
+              "sha256": "82e469580e40c4e754f00594c5fb5501f9b74790061bc2815cbf7e5d125fedeb",
+              "panel": {
+                "at": [
+                  765,
+                  12,
+                  663,
+                  517
+                ],
+                "mount": "ultrawide",
+                "crop": [
+                  0,
+                  64,
+                  1280,
+                  880
+                ]
+              },
+              "usage": "outdoor",
+              "presentation": "Banderole de rentrée 6:3"
+            },
+            {
               "file": "public/work/cases/la-vache-qui-rit/05.webp",
-              "sha256": "a145afb8e048a1716820bed66040bee6a3f3dfd49169ef0d5fdda21eab8af034"
+              "sha256": "a145afb8e048a1716820bed66040bee6a3f3dfd49169ef0d5fdda21eab8af034",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  741,
+                  1056
+                ],
+                "mount": "shop",
+                "crop": [
+                  110,
+                  34,
+                  814,
+                  1200
+                ]
+              },
+              "usage": "pos",
+              "presentation": "Affiche For Good 40 × 60 cm en boutique"
             },
             {
               "file": "public/work/cases/la-vache-qui-rit/04.webp",
               "sha256": "d3a212c366d98ab1e8a43c9e7784ca8aac650586738f291de94d196ea06ce18e",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "La Vache qui rit",
                 "accent": "#c92a2c",
-                "label": "La rentrée a plus de goût !",
-                "backdrop": "scripts/folio/assets/social/la-vache-qui-rit.webp"
-              }
+                "label": "La rentrée a plus de goût !"
+              },
+              "panel": {
+                "at": [
+                  765,
+                  541,
+                  663,
+                  527
+                ],
+                "mount": "phone",
+                "crop": [
+                  0,
+                  0,
+                  625,
+                  1060
+                ]
+              },
+              "usage": "social",
+              "presentation": "Post de rentrée carré"
             }
           ]
-        }
+        },
+        "captionEn": "A 6:3 back-to-school banner, a 40 × 60 cm For Good poster in a shop and the square mobile post."
       },
       {
         "slug": "delys",
@@ -190,14 +375,19 @@
           "sources": [
             {
               "file": "public/folio-masters/delys-lait.webp",
-              "sha256": "a904ae6c6303f531889907ad73e653700ef9a9b326ceb94c1ac6d11bf3dd4630"
+              "sha256": "a904ae6c6303f531889907ad73e653700ef9a9b326ceb94c1ac6d11bf3dd4630",
+              "usage": "packaging",
+              "presentation": "Étui Star au lait plié"
             },
             {
               "file": "public/folio-masters/delys-chocolat.webp",
-              "sha256": "17ae8f9fbb8c015723f57f3d7f1be041d35202a5322c6683aee1f1b93ffce7ad"
+              "sha256": "17ae8f9fbb8c015723f57f3d7f1be041d35202a5322c6683aee1f1b93ffce7ad",
+              "usage": "packaging",
+              "presentation": "Étui Star au chocolat plié"
             }
           ]
-        }
+        },
+        "captionEn": "Milk and chocolate Star cartons made from the packaging production files."
       }
     ]
   },
@@ -211,9 +401,9 @@
         "context": "Cadyst Grain, meunier du groupe Cadyst, anime ses publications autour des farines, de la CAN et du calendrier local.",
         "challenge": "Inviter le public à participer même lorsque le sujet du jour change complètement.",
         "solution": "Le premier post fait compter les sacs. Le suivant invite à pronostiquer un but. Une vague rouge et les deux logos en pied assurent la continuité.",
-        "caption": "Comptage, CAN et Assomption en simulation de fil et de story.",
+        "caption": "Trois publications carrées sur mobile, du jeu de comptage au pronostic de la CAN et à l’Assomption.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Combien de farines vois-tu ? », Cadyst Grain). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Quel lion ouvrira le score ? », Cadyst Grain). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Cadyst Grain). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature.",
           "sources": [
             {
               "file": "public/work/cases/cadyst-grain/hero.webp",
@@ -223,18 +413,21 @@
                 "account": "Cadyst Grain",
                 "accent": "#b02125",
                 "label": "Combien de farines vois-tu ?"
-              }
+              },
+              "usage": "social",
+              "presentation": "Jeu de comptage en fil"
             },
             {
               "file": "public/work/cases/cadyst-grain/02.webp",
               "sha256": "a259fd40ea2075512e253c7d7073395ee8aed193214bda966f6b9002826eb38b",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "Cadyst Grain",
                 "accent": "#b02125",
-                "label": "Quel lion ouvrira le score ?",
-                "backdrop": "scripts/folio/assets/social/cadyst-grain.webp"
-              }
+                "label": "Quel lion ouvrira le score ?"
+              },
+              "usage": "social",
+              "presentation": "Pronostic CAN en fil"
             },
             {
               "file": "public/work/cases/cadyst-grain/03.webp",
@@ -244,10 +437,13 @@
                 "account": "Cadyst Grain",
                 "accent": "#b02125",
                 "label": "Bonne fête de l’Assomption."
-              }
+              },
+              "usage": "social",
+              "presentation": "Publication Assomption en fil"
             }
           ]
-        }
+        },
+        "captionEn": "Three square posts for mobile, covering a counting game, an Africa Cup of Nations prediction and Assumption Day."
       },
       {
         "slug": "amigo",
@@ -256,9 +452,9 @@
         "context": "Amigo est la farine Spécial Beignets de Cadyst Grain. À la rentrée, la marque lance une « interro surprise ».",
         "challenge": "Faire reconnaître la farine à travers trois publications qui parlent de jeu, de cuisine et de fête.",
         "solution": "Le tableau de classe lance le jeu. Les beignets illustrent la promesse produit. La signature Amigo en pied relie les trois publications.",
-        "caption": "Rentrée, beignets et Assomption en simulation de fil et de story.",
+        "caption": "Rentrée, beignets et Assomption, trois publications carrées dans un fil mobile.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Interro surprise. Joue et gagne ! », Amigo). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Les bonnes farines font les bons beignets. », Amigo). Fil social sur téléphone, avec la publication en pleine largeur (« Bonne fête de l’Assomption. », Amigo). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature.",
           "sources": [
             {
               "file": "public/work/cases/amigo/hero.webp",
@@ -268,18 +464,21 @@
                 "account": "Amigo",
                 "accent": "#b31a2a",
                 "label": "Interro surprise. Joue et gagne !"
-              }
+              },
+              "usage": "social",
+              "presentation": "Jeu de rentrée en fil"
             },
             {
               "file": "public/work/cases/amigo/02.webp",
               "sha256": "a9fd3d146a903d6fde572dcf75c5b7a7830b020377a9b475c5fc335fd641f0dd",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "Amigo",
                 "accent": "#b31a2a",
-                "label": "Les bonnes farines font les bons beignets.",
-                "backdrop": "scripts/folio/assets/social/amigo.webp"
-              }
+                "label": "Les bonnes farines font les bons beignets."
+              },
+              "usage": "social",
+              "presentation": "Publication farine à beignets"
             },
             {
               "file": "public/work/cases/amigo/03.webp",
@@ -289,10 +488,13 @@
                 "account": "Amigo",
                 "accent": "#b31a2a",
                 "label": "Bonne fête de l’Assomption."
-              }
+              },
+              "usage": "social",
+              "presentation": "Publication de fête"
             }
           ]
-        }
+        },
+        "captionEn": "Back to school, beignets and Assumption Day in three square mobile feed posts."
       }
     ]
   },
@@ -312,40 +514,70 @@
           "sources": [
             {
               "file": "public/work/cases/cap-esterias/hero.webp",
-              "sha256": "bd4eb38578e6f0f45bcb56fb1f024bc42f564deb15364cf748c6f229f42ac536"
+              "sha256": "bd4eb38578e6f0f45bcb56fb1f024bc42f564deb15364cf748c6f229f42ac536",
+              "usage": "print",
+              "presentation": "Annonce simulée en presse"
             },
             {
               "file": "public/work/cases/cap-esterias/02.webp",
-              "sha256": "1458ae9d11331025cd56216732942a622f805b802a66cc2b043189b083339e8d"
+              "sha256": "1458ae9d11331025cd56216732942a622f805b802a66cc2b043189b083339e8d",
+              "usage": "print",
+              "presentation": "Carte de campagne imprimée"
             },
             {
               "file": "public/work/cases/cap-esterias/04.webp",
-              "sha256": "859a3ba3c6e15d6d8485168ba6ef207e57c7f5902eba45f63bae350908f4a7bf"
+              "sha256": "859a3ba3c6e15d6d8485168ba6ef207e57c7f5902eba45f63bae350908f4a7bf",
+              "usage": "packaging",
+              "presentation": "Photographie des trois bouteilles de la gamme"
             }
           ]
-        }
+        },
+        "captionEn": "A print presentation of the rosé campaign alongside the Cap Esterias bottle range."
       },
       {
         "slug": "florida",
         "headline": "Une bouteille parmi les ballons",
-        "format": "3:4",
+        "format": "4:3",
         "context": "Florida, vin pétillant de SOFAVINC, prend la parole autour des célébrations et de son nouveau look.",
         "challenge": "Faire reconnaître la bouteille dans une composition festive, du grand panneau au petit imprimé.",
         "solution": "Les ballons noirs et or encadrent la bouteille levée. Sur l’affiche du nouveau look, la même palette attire le regard vers le conditionnement.",
-        "caption": "Florida. Affiches de fête et de lancement du nouveau look.",
+        "caption": "Deux affiches Florida en simulation sur panneaux extérieurs 4:3.",
         "artwork": {
-          "brief": "Two horizontal rigid printed POS panels on white, one full final campaign artwork per support.",
+          "brief": "Présenter en diptyque deux affiches 4:3 à leur échelle de rue.",
           "sources": [
             {
               "file": "public/work/cases/florida/hero.webp",
-              "sha256": "2a8333db02dfdf09811b1b3f9ab5fa8ba8a3ac37cfd22f12e3a8bddecceff3be"
+              "sha256": "2a8333db02dfdf09811b1b3f9ab5fa8ba8a3ac37cfd22f12e3a8bddecceff3be",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  703,
+                  1056
+                ],
+                "mount": "route"
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau de fête 4:3"
             },
             {
               "file": "public/folio-masters/florida-nouveau.webp",
-              "sha256": "ce48e6ff6275c9fc4cf19ca173bee3c0015ea16d0018ddbc02debd953193f602"
+              "sha256": "ce48e6ff6275c9fc4cf19ca173bee3c0015ea16d0018ddbc02debd953193f602",
+              "panel": {
+                "at": [
+                  725,
+                  12,
+                  703,
+                  1056
+                ],
+                "mount": "avenue"
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau nouveau look 4:3"
             }
           ]
-        }
+        },
+        "captionEn": "Two Florida posters shown on simulated outdoor 4:3 billboards."
       }
     ]
   },
@@ -359,31 +591,70 @@
         "context": "Tradex présente son lubrifiant 2T JASO FC, puis célèbre les 25 ans du distributeur et ses opérations en station.",
         "challenge": "Faire le lien entre la référence technique de l’huile et la journée de travail d’un conducteur.",
         "solution": "Le motard porte le master « Ton moteur, mon combat ». Le rouge, le produit et la signature restent lisibles sur les supports anniversaire et en station.",
-        "caption": "Affiche 2T, simulation de story anniversaire et kakémono Promote.",
+        "caption": "Le lubrifiant 2T sur panneau 4:3, le rendez-vous de Bertoua en publication mobile et Promote en kakémono.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Panneau grand format imprimé pour la campagne 2T. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nos gagnants à Bertoua. », Tradex). Kakémono Promote. Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Le motard occupe le panneau principal. Associer le post anniversaire à un fil mobile et Promote à un enrouleur en situation.",
           "sources": [
             {
               "file": "public/work/cases/tradex/hero.webp",
-              "sha256": "1dbb62b4c31289d3d625083966d83a32ddeacce9c48de030e214878beec0e880"
+              "sha256": "1dbb62b4c31289d3d625083966d83a32ddeacce9c48de030e214878beec0e880",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  808,
+                  1056
+                ],
+                "mount": "route"
+              },
+              "usage": "outdoor",
+              "presentation": "Panneau motard 4:3 pour le lubrifiant 2T"
             },
             {
               "file": "public/work/cases/tradex/03.webp",
               "sha256": "0010beb78fc03a9d6c480686acaa623ceaa0e5f10dc04ba2c987690c563ca5bc",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "Tradex",
                 "accent": "#b71e32",
-                "label": "Nos gagnants à Bertoua.",
-                "backdrop": "scripts/folio/assets/social/tradex.webp"
-              }
+                "label": "Nos gagnants à Bertoua."
+              },
+              "panel": {
+                "at": [
+                  831,
+                  165,
+                  276,
+                  751
+                ],
+                "mount": "phone"
+              },
+              "usage": "social",
+              "presentation": "Publication anniversaire sur téléphone"
             },
             {
               "file": "public/work/cases/tradex/06.webp",
-              "sha256": "1aa2d1f276cb4cc1aec61c33bdbbf9b92ef60ea5385c671dd37c8a040d248e91"
+              "sha256": "1aa2d1f276cb4cc1aec61c33bdbbf9b92ef60ea5385c671dd37c8a040d248e91",
+              "panel": {
+                "at": [
+                  1114,
+                  100,
+                  314,
+                  880
+                ],
+                "mount": "roll",
+                "crop": [
+                  236,
+                  0,
+                  610,
+                  1098
+                ]
+              },
+              "usage": "pos",
+              "presentation": "Kakémono Promote sur pied"
             }
           ]
-        }
+        },
+        "captionEn": "The 2T lubricant on a 4:3 billboard, the Bertoua event as a mobile post and the Promote roll-up banner."
       },
       {
         "slug": "motion19-store",
@@ -392,9 +663,9 @@
         "context": "MOTION19 vend du matériel audiovisuel au Cameroun. La série associe les boîtiers Sony et Nikon à des offres d’objectifs.",
         "challenge": "Permettre de comparer des références techniques dès la lecture du post.",
         "solution": "Le produit, sa référence et son prix occupent chacun une zone distincte. Sur mobile, le lecteur peut comparer les offres sans quitter la publication.",
-        "caption": "Sony, Nikon et Canon dans un fil et une story de démonstration.",
+        "caption": "Sony, Nikon et Canon, trois offres du catalogue présentées dans le fil mobile.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Sony A7 IV · boîtier nu », MOTION19). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Nikon Z6 III », MOTION19). Fil social sur téléphone, avec la publication en pleine largeur (« Canon RF 50 mm f/1.8 STM », MOTION19). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature.",
           "sources": [
             {
               "file": "public/work/cases/motion19-store/hero.webp",
@@ -404,18 +675,21 @@
                 "account": "MOTION19",
                 "accent": "#29489b",
                 "label": "Sony A7 IV · boîtier nu"
-              }
+              },
+              "usage": "social",
+              "presentation": "Offre Sony en fil mobile"
             },
             {
               "file": "public/work/cases/motion19-store/08.webp",
               "sha256": "5c3902c1bd575975bd9d779cd5de5dfe041156d572ea7a2ae3f7881fab2dff3b",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "MOTION19",
                 "accent": "#29489b",
-                "label": "Nikon Z6 III",
-                "backdrop": "scripts/folio/assets/social/motion19-store.webp"
-              }
+                "label": "Nikon Z6 III"
+              },
+              "usage": "social",
+              "presentation": "Offre Nikon en fil mobile"
             },
             {
               "file": "public/work/cases/motion19-store/06.webp",
@@ -425,10 +699,13 @@
                 "account": "MOTION19",
                 "accent": "#29489b",
                 "label": "Canon RF 50 mm f/1.8 STM"
-              }
+              },
+              "usage": "social",
+              "presentation": "Offre Canon en fil mobile"
             }
           ]
-        }
+        },
+        "captionEn": "Sony, Nikon and Canon product offers in the mobile feed."
       }
     ]
   },
@@ -448,14 +725,19 @@
           "sources": [
             {
               "file": "public/folio-masters/robuste-logo.webp",
-              "sha256": "d91513414745dc5dae72628425c4902776a8d00f6434fcacf7f9f96a512b1222"
+              "sha256": "d91513414745dc5dae72628425c4902776a8d00f6434fcacf7f9f96a512b1222",
+              "usage": "identity",
+              "presentation": "Signature typographique"
             },
             {
               "file": "public/folio-masters/robuste-famille.webp",
-              "sha256": "d85db5ca5723c06e5a54b384ccca2abdbd0c3162e2d1b5e03f610c4e5c859ec1"
+              "sha256": "d85db5ca5723c06e5a54b384ccca2abdbd0c3162e2d1b5e03f610c4e5c859ec1",
+              "usage": "packaging",
+              "presentation": "Gamme de sacs et espèces"
             }
           ]
-        }
+        },
+        "captionEn": "The printed Robuste signature and feed packaging for three types of livestock."
       },
       {
         "slug": "robuste-packaging",
@@ -470,18 +752,25 @@
           "sources": [
             {
               "file": "public/work/cases/robuste-packaging/03.webp",
-              "sha256": "a05f89e924191fe2dd17ea61b6e75c8e6706813f77003e64d359518337cf68c2"
+              "sha256": "a05f89e924191fe2dd17ea61b6e75c8e6706813f77003e64d359518337cf68c2",
+              "usage": "packaging",
+              "presentation": "Sac pour lapin"
             },
             {
               "file": "public/work/cases/robuste-packaging/04.webp",
-              "sha256": "da7a19bcca7cc36f47b5cde0745d168431aca320fcd200407454707bb52d8250"
+              "sha256": "da7a19bcca7cc36f47b5cde0745d168431aca320fcd200407454707bb52d8250",
+              "usage": "packaging",
+              "presentation": "Sac pour volaille"
             },
             {
               "file": "public/folio-masters/robuste-famille.webp",
-              "sha256": "d85db5ca5723c06e5a54b384ccca2abdbd0c3162e2d1b5e03f610c4e5c859ec1"
+              "sha256": "d85db5ca5723c06e5a54b384ccca2abdbd0c3162e2d1b5e03f610c4e5c859ec1",
+              "usage": "packaging",
+              "presentation": "Sacs de gamme"
             }
           ]
-        }
+        },
+        "captionEn": "Printed Robuste feed bags for rabbits, poultry and pigs."
       }
     ]
   },
@@ -501,18 +790,25 @@
           "sources": [
             {
               "file": "public/folio-masters/ife-huile.webp",
-              "sha256": "b0f4ddd4b1e3ff4c6a553d4e92b9288d7c61dc0af98630c0a88f8b1eb522f6a6"
+              "sha256": "b0f4ddd4b1e3ff4c6a553d4e92b9288d7c61dc0af98630c0a88f8b1eb522f6a6",
+              "usage": "packaging",
+              "presentation": "Flacon applicateur d’huile"
             },
             {
               "file": "public/folio-masters/ife-shampoing.webp",
-              "sha256": "0240b796da28000ea08e2b496349f099bcdb9042ffca8b8d1e3c2869d84d201a"
+              "sha256": "0240b796da28000ea08e2b496349f099bcdb9042ffca8b8d1e3c2869d84d201a",
+              "usage": "packaging",
+              "presentation": "Flacon de shampoing"
             },
             {
               "file": "public/folio-masters/ife-spray.webp",
-              "sha256": "dd44a4756a28da9b97ce8e18bf9f7c428e399ece1ad5b54244ae2197170c44c4"
+              "sha256": "dd44a4756a28da9b97ce8e18bf9f7c428e399ece1ad5b54244ae2197170c44c4",
+              "usage": "packaging",
+              "presentation": "Flacon pulvérisateur"
             }
           ]
-        }
+        },
+        "captionEn": "The ife labels for Rich Locs oil, shampoo and spray."
       },
       {
         "slug": "banahealth",
@@ -521,9 +817,9 @@
         "context": "BanaHealth facilite les parcours de soins entre pays africains et l’Afrique du Sud. Ses publications accompagnent Noël et le Nouvel An.",
         "challenge": "Rester identifiable pendant les fêtes tout en adoptant une parole plus personnelle.",
         "solution": "Le feu d’artifice accompagne les vœux du Nouvel An. À Noël, le portrait de famille et le message de présence donnent à la marque un ton plus personnel.",
-        "caption": "Vœux du Nouvel An et de Noël en simulation de fil et de story.",
+        "caption": "Les deux publications de vœux, à Noël et au Nouvel An, dans un fil mobile.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« Your 2026 story starts now. », BanaHealth). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Being there for those you love. », BanaHealth). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature.",
           "sources": [
             {
               "file": "public/work/cases/banahealth/hero.webp",
@@ -533,21 +829,25 @@
                 "account": "BanaHealth",
                 "accent": "#19796f",
                 "label": "Your 2026 story starts now."
-              }
+              },
+              "usage": "social",
+              "presentation": "Vœux de Nouvel An en fil"
             },
             {
               "file": "public/work/cases/banahealth/02.webp",
               "sha256": "b1eb1292617d3be222ebac865ddee0bc2dc6c3e486fea7b22de7e2b6da07ab42",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "BanaHealth",
                 "accent": "#19796f",
-                "label": "Being there for those you love.",
-                "backdrop": "scripts/folio/assets/social/banahealth.webp"
-              }
+                "label": "Being there for those you love."
+              },
+              "usage": "social",
+              "presentation": "Vœux de Noël en fil"
             }
           ]
-        }
+        },
+        "captionEn": "The Christmas and New Year greetings in a mobile feed."
       }
     ]
   },
@@ -557,24 +857,58 @@
       {
         "slug": "kof-festival",
         "headline": "Un festival, plusieurs accès",
-        "format": "3:4",
+        "format": "4:3",
         "context": "À Yaoundé, le Kamer Otaku Festival célèbre ses cinq ans. Après la photographie de la première édition, la direction artistique se poursuit avec UPgraders.",
         "challenge": "Donner une identité au festival tout en aidant les visiteurs à distinguer les accès.",
         "solution": "Le visuel Miss & Master présente les participants. Les pass imprimés reprennent l’univers du festival et différencient les accès par leur graphisme.",
-        "caption": "Simulation de story Miss & Master et pass imprimés du festival.",
+        "caption": "Le visuel Miss & Master à l’entrée et les quatre pass imprimés du Kamer Otaku Festival.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Téléphone montrant le visuel Miss & Master dans une simulation de story. Pass imprimés du festival avec les illustrations et la typographie du master. Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter le visuel de campagne comme une affiche en situation et le jeu de pass à sa vraie échelle de lecture.",
           "sources": [
             {
               "file": "public/work/cases/kof-festival/hero.webp",
-              "sha256": "80ca28584a8840ea4daa5c7ac74ffef60940f692f91b3b6f577c1b86534fef88"
+              "sha256": "80ca28584a8840ea4daa5c7ac74ffef60940f692f91b3b6f577c1b86534fef88",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  703,
+                  1056
+                ],
+                "mount": "festival",
+                "crop": [
+                  65,
+                  40,
+                  1110,
+                  1170
+                ]
+              },
+              "usage": "event",
+              "presentation": "Affiche Miss & Master à l’entrée"
             },
             {
               "file": "public/work/cases/kof-festival/05.webp",
-              "sha256": "ff7d04cb43157f7c2b5846e8d07161fe5ec53711e30cbb713fded641c8f8c87a"
+              "sha256": "ff7d04cb43157f7c2b5846e8d07161fe5ec53711e30cbb713fded641c8f8c87a",
+              "panel": {
+                "at": [
+                  725,
+                  12,
+                  703,
+                  1056
+                ],
+                "crop": [
+                  110,
+                  150,
+                  1370,
+                  1290
+                ]
+              },
+              "usage": "event",
+              "presentation": "Pass imprimés par catégorie d’accès"
             }
           ]
-        }
+        },
+        "captionEn": "The Miss & Master campaign image at the entrance and four printed Kamer Otaku Festival passes."
       },
       {
         "slug": "musina-festival",
@@ -583,13 +917,30 @@
         "context": "La neuvième édition du festival Musina prend pour thème « L’ancestralité dans la modernité ».",
         "challenge": "Traduire le thème en une image que l’on puisse décliner de l’affiche aux annonces pratiques.",
         "solution": "La spirale de poissons porte l’affiche. La billetterie présente les tarifs dans un tableau. La matinée écologique et sportive s’annonce avec une photographie de terrain.",
-        "caption": "Affiche Musina 9, billetterie en fil et matinée en story simulés.",
+        "caption": "Affiche Musina à l’entrée du festival et annonces de billetterie et de programme en fil mobile.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Affiche imprimée de la 9e édition. Fil social sur téléphone, avec la publication en pleine largeur (« La billetterie est ouverte. », Festival Musina). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Matinée écologique et sportive », Festival Musina). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Installer le visuel principal dans un cadre d’affichage au lieu de spectacle. Afficher les deux annonces carrées en entier sur téléphone.",
           "sources": [
             {
               "file": "public/work/cases/musina-festival/05.webp",
-              "sha256": "0af6017454efaa15a045af0307df35c3ca6df28981bbbb785416034fbbfc6f8d"
+              "sha256": "0af6017454efaa15a045af0307df35c3ca6df28981bbbb785416034fbbfc6f8d",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  792,
+                  1056
+                ],
+                "mount": "festival",
+                "crop": [
+                  65,
+                  40,
+                  1110,
+                  1170
+                ]
+              },
+              "usage": "event",
+              "presentation": "Affiche principale à l’entrée"
             },
             {
               "file": "public/folio-masters/musina-pass.webp",
@@ -599,21 +950,43 @@
                 "account": "Festival Musina",
                 "accent": "#154e60",
                 "label": "La billetterie est ouverte."
-              }
+              },
+              "panel": {
+                "at": [
+                  817,
+                  145,
+                  298,
+                  810
+                ],
+                "mount": "phone"
+              },
+              "usage": "social",
+              "presentation": "Annonce de billetterie sur téléphone"
             },
             {
               "file": "public/folio-masters/musina-eco.webp",
               "sha256": "e539c40d30525b8e2996d5d076ee96aefe49203c5626efd585babb2c95706677",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "Festival Musina",
                 "accent": "#154e60",
-                "label": "Matinée écologique et sportive",
-                "backdrop": "scripts/folio/assets/social/musina-festival.webp"
-              }
+                "label": "Matinée écologique et sportive"
+              },
+              "panel": {
+                "at": [
+                  1121,
+                  145,
+                  307,
+                  810
+                ],
+                "mount": "phone"
+              },
+              "usage": "social",
+              "presentation": "Annonce de la matinée sur téléphone"
             }
           ]
-        }
+        },
+        "captionEn": "The Musina poster at the entrance, with ticketing and programme announcements on mobile."
       }
     ]
   },
@@ -624,38 +997,72 @@
         "slug": "spawt",
         "headline": "Ce soir, on mange où ?",
         "format": "4:3",
-        "context": "SPAWT aide à choisir où manger à Abidjan. Sa vitrine mobile donne accès aux trouvailles de la Bande et à l’application Android.",
-        "challenge": "Passer d’une envie de sortie à une adresse dont on comprend le quartier, le budget et les avis.",
-        "solution": "L’accueil invite à découvrir les tables. La fiche Kaiten réunit l’adresse, les repères de budget et l’avis de la Bande. Le téléchargement Android reste accessible depuis la vitrine.",
-        "caption": "Accueil mobile de SPAWT et simulation de partage de la fiche Kaiten en story.",
+        "context": "SPAWT aide à choisir où manger à Abidjan. Dans l’application, chaque table a sa fiche et les membres de la Bande peuvent y partager leur expérience.",
+        "challenge": "Avant de se déplacer, comment savoir si une table correspond à son budget, à ses goûts et à l’ambiance recherchée ?",
+        "solution": "La fiche de Le Cha situe le restaurant et donne un budget par personne. En ouvrant un avis, on retrouve la photo du repas et des appréciations distinctes pour la cuisine, le cadre et le service.",
+        "caption": "SPAWT sur Android. Écran d’entrée, fiche de Le Cha et détail d’un avis dans la version 1.1.8.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Accueil actuel de SPAWT sur téléphone, avec la typographie, les couleurs et les images de la capture. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« spawt.online », SPAWT). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter le parcours dans l’application Android. La fiche de Le Cha occupe le centre, entre l’écran d’entrée et le détail de l’avis.",
           "sources": [
             {
-              "file": "public/work/cases/spawt/accueil.webp",
-              "sha256": "6014b0bcfecba3cf47b1a22dbfb7127b95b089212e8ffae0d7f938e3e3a0b016"
+              "file": "public/work/cases/spawt/android-entree.webp",
+              "sha256": "09965a3b7e6b354e41d7ea4e4bbc6ac73222e546971a5092a54fed552d97272e",
+              "usage": "interface",
+              "presentation": "Écran d’entrée de SPAWT avec Moka",
+              "panel": {
+                "mount": "phone",
+                "at": [
+                  8,
+                  84,
+                  436,
+                  912
+                ]
+              }
             },
             {
-              "file": "public/work/cases/spawt/kaiten.webp",
-              "sha256": "fcb70e5ce5bfd144ff9b85f3334ce16cdd46f3d69ec2af50fd5520729fc5ac86",
-              "social": {
-                "format": "link",
-                "account": "SPAWT",
-                "accent": "#264d36",
-                "label": "spawt.online"
+              "file": "public/work/cases/spawt/android-le-cha.webp",
+              "sha256": "06f8667b32a75cc29c2555d7d4defc754fb2c01835d82db1a0e25d578d2880b9",
+              "usage": "interface",
+              "presentation": "Fiche de Le Cha, photographies et repères pratiques",
+              "panel": {
+                "mount": "phone",
+                "at": [
+                  449,
+                  8,
+                  542,
+                  1064
+                ]
+              }
+            },
+            {
+              "file": "public/work/cases/spawt/android-avis.webp",
+              "sha256": "83860323491822b0da6ba98249d6305c2531e225e5924b1d9c03684f8095758a",
+              "usage": "interface",
+              "presentation": "Détail d’un avis sur la cuisine, le cadre et le service",
+              "panel": {
+                "mount": "phone",
+                "at": [
+                  996,
+                  84,
+                  436,
+                  912
+                ]
               }
             }
           ],
           "verified": {
-            "date": "2026-12-02",
+            "date": "2026-12-03",
             "release": "Android 1.1.8 · build 60",
             "publicPages": [
               "https://spawt.online/",
               "https://spawt.online/trouvailles/kaiten"
             ],
-            "releaseUrl": "https://spawt.online/downloads/spawt-1.1.8-build60.apk"
+            "releaseUrl": "https://spawt.online/downloads/spawt-1.1.8-build60.apk",
+            "capture": "Captures sur émulateur Android en accès visiteur, APK de distribution.",
+            "apkSha256": "37fc3c9a88f043bb219d79352417e26b10cc69c4ec70cdf40bd262d3bf9955e0"
           }
-        }
+        },
+        "captionEn": "SPAWT on Android. Welcome screen, Le Cha restaurant profile and an individual review in version 1.1.8."
       },
       {
         "slug": "la-barre",
@@ -664,30 +1071,58 @@
         "context": "La Barre, outil du programme Shinkiro porté par UPgraders, réunit briefs, pistes et versions dans le poste de travail du directeur créatif.",
         "challenge": "Les premiers retours pointaient l’effort nécessaire pour atteindre une décision de revue.",
         "solution": "Le bureau réunit une pièce, sa version et ses retours. La galerie et la liste des projets offrent deux accès au même fonds de travail.",
-        "caption": "Captures de La Barre. Le bureau de revue est présenté dans un lecteur social simulé.",
+        "caption": "Galerie, bureau de revue et liste des projets de La Barre sur écrans d’ordinateur.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Première capture de La Barre sur un téléphone en mode paysage. Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« Le bureau de revue », La Barre). Troisième capture de La Barre sur un téléphone en mode paysage. Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Montrer les captures de travail 16:10 avec leur navigation interne. Une vue principale sur moniteur et deux vues complémentaires sur ordinateur portable.",
           "sources": [
             {
               "file": "public/work/cases/la-barre/hero.webp",
-              "sha256": "3940d95eff18c28e8a02e7e84e98094cbc2613863e2706f9dc2e09424480e65a"
+              "sha256": "3940d95eff18c28e8a02e7e84e98094cbc2613863e2706f9dc2e09424480e65a",
+              "panel": {
+                "at": [
+                  12,
+                  15,
+                  1416,
+                  635
+                ],
+                "mount": "desktop"
+              },
+              "usage": "interface",
+              "presentation": "Galerie sur moniteur de bureau"
             },
             {
               "file": "public/work/cases/la-barre/02.webp",
               "sha256": "d3cc2c0d1f9b7308e4523a820e3d013ba35a5bb89c6927e886c6ffa2fb73a17f",
-              "social": {
-                "format": "player",
-                "account": "La Barre",
-                "accent": "#28455d",
-                "label": "Le bureau de revue"
-              }
+              "panel": {
+                "at": [
+                  12,
+                  652,
+                  700,
+                  416
+                ],
+                "mount": "laptop"
+              },
+              "usage": "interface",
+              "presentation": "Bureau de revue sur ordinateur"
             },
             {
               "file": "public/work/cases/la-barre/03.webp",
-              "sha256": "08a3a950f3321f5a6e9a178f5963a06591984578c734c3d78162772e0efada06"
+              "sha256": "08a3a950f3321f5a6e9a178f5963a06591984578c734c3d78162772e0efada06",
+              "panel": {
+                "at": [
+                  724,
+                  652,
+                  704,
+                  416
+                ],
+                "mount": "laptop"
+              },
+              "usage": "interface",
+              "presentation": "Liste des projets sur ordinateur"
             }
           ]
-        }
+        },
+        "captionEn": "The gallery, review desk and project list in the desktop interface of La Barre."
       }
     ]
   },
@@ -697,24 +1132,45 @@
       {
         "slug": "enseigne",
         "headline": "Du coq au toit",
-        "format": "3:4",
+        "format": "4:3",
         "context": "À Douala, Cadyst Farming décline le coq bleu de son identité sur la signalétique de son activité agricole.",
         "challenge": "Conserver une silhouette reconnaissable à distance et sur des matériaux différents.",
         "solution": "Le coq bleu signe la plaque et se détache en volume sur l’enseigne. Le nom Cadyst Farming conserve sa place au-dessous ou à côté du symbole.",
-        "caption": "Le coq et le nom Cadyst Farming en enseigne découpée et en plaque imprimée.",
+        "caption": "Simulation de l’enseigne Cadyst Farming en toiture et détail de la plaque murale.",
         "artwork": {
-          "brief": "Two very premium physical signage samples featuring ONLY the real blue rooster mark and words CADYST farming: a dimensional die-cut emblem with extruded white depth and a second white printed brand plaque. Clean blank white below and around the short wordmark. Do not reproduce or invent any phone, address, service line, small writing or other information. Avoid environmental previews, walls or scene.",
+          "brief": "Donner la grande vue à l’enseigne éclairée sur le bâtiment. Montrer ensuite la plaque murale à courte distance.",
           "sources": [
             {
-              "file": "public/work/cases/enseigne/hero.webp",
-              "sha256": "b28015eabf9f8e841e825cb27391948e6570dbee95b8c455f727ae81f022e967"
+              "file": "public/folio-masters/cadyst-enseigne-toit.webp",
+              "sha256": "59d4dc8a9aad8565c66f0441074135845ff978bffccbe8f1290c6f75bbf0b649",
+              "usage": "signage",
+              "presentation": "Enseigne de toit à l’échelle du bâtiment",
+              "panel": {
+                "at": [
+                  12,
+                  5,
+                  1416,
+                  821
+                ]
+              }
             },
             {
               "file": "public/work/cases/enseigne/02.webp",
-              "sha256": "9f69cbbb4abeb2f942e66ed5481624144ff662b2430e22c090ded6f1a35440a0"
+              "sha256": "9f69cbbb4abeb2f942e66ed5481624144ff662b2430e22c090ded6f1a35440a0",
+              "usage": "signage",
+              "presentation": "Plaque murale en détail",
+              "panel": {
+                "at": [
+                  320,
+                  834,
+                  800,
+                  238
+                ]
+              }
             }
           ]
-        }
+        },
+        "captionEn": "A simulation of the Cadyst Farming rooftop sign and a closer view of the wall plaque."
       },
       {
         "slug": "bams-btp",
@@ -729,14 +1185,19 @@
           "sources": [
             {
               "file": "public/folio-masters/bams-signature.webp",
-              "sha256": "1ea2bbc8546bf860dbcf0826a60fc027488c7899f2796085bb6aef565159d734"
+              "sha256": "1ea2bbc8546bf860dbcf0826a60fc027488c7899f2796085bb6aef565159d734",
+              "usage": "identity",
+              "presentation": "Signature sur papeterie"
             },
             {
               "file": "public/folio-masters/bams-montagne.webp",
-              "sha256": "64cf5bdc2670a5689041ee431762f8960710d0555773631b69765ce7e33d69b3"
+              "sha256": "64cf5bdc2670a5689041ee431762f8960710d0555773631b69765ce7e33d69b3",
+              "usage": "identity",
+              "presentation": "Emblème montagne sur papeterie"
             }
           ]
-        }
+        },
+        "captionEn": "The BAMS & BTP signature and emblem applied to printed stationery."
       }
     ]
   },
@@ -756,19 +1217,26 @@
           "sources": [
             {
               "file": "public/work/cases/frutas/hero.webp",
-              "sha256": "97b0ee6532800ec6bca81a942e1fbb3882a3b95141f8917efaf84cc5e443e48e"
+              "sha256": "97b0ee6532800ec6bca81a942e1fbb3882a3b95141f8917efaf84cc5e443e48e",
+              "usage": "outdoor",
+              "presentation": "Panneau 4:3 terrasse"
             },
             {
               "file": "public/work/cases/frutas/03.webp",
-              "sha256": "4fcc80db7a3ea9c5b950a5eb123154fc37821ae5445ea6c44f99b64cd5ea043d"
+              "sha256": "4fcc80db7a3ea9c5b950a5eb123154fc37821ae5445ea6c44f99b64cd5ea043d",
+              "usage": "outdoor",
+              "presentation": "Panneau 4:3 salon"
             },
             {
               "file": "public/work/cases/frutas/05.webp",
-              "sha256": "dfd435a3dd80a9963dfc8d5f768f0e121132a46f9a175f1c8996ddf850c718ad"
+              "sha256": "dfd435a3dd80a9963dfc8d5f768f0e121132a46f9a175f1c8996ddf850c718ad",
+              "usage": "outdoor",
+              "presentation": "Panneau 4:3 ananas"
             }
           ],
           "setting": "outdoor"
-        }
+        },
+        "captionEn": "Three Frutas campaign visuals shown on giant outdoor 4:3 billboards."
       },
       {
         "slug": "cosmo-boba",
@@ -777,24 +1245,55 @@
         "context": "Cosmos Boba construit un univers cosmique autour du bubble tea et de son gobelet rond.",
         "challenge": "Faire fonctionner la même idée dans le logo, sur le contenant et dans la campagne.",
         "solution": "La paille et la forme du gobelet entrent dans le dessin du signe. La signature manuscrite revient sur le pack et dans les visuels d’ambiance.",
-        "caption": "Gobelet, emballage imprimé et simulation de story Cosmos Boba.",
+        "caption": "Le gobelet Cosmos Boba en main, puis en détail avec son signe de marque.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Gobelet Cosmos Boba avec sa paille. Emballage imprimé de la marque. Téléphone présentant la photographie de campagne dans une simulation de story. Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Ouvrir sur la photographie de campagne entière. En dessous, rapprocher le gobelet détouré et le dessin de marque.",
           "sources": [
             {
-              "file": "public/work/cases/cosmo-boba/hero.webp",
-              "sha256": "3b35c6558631355b4f0178debe86811c0430b945450dde5b9fa5a42c04294c4d"
-            },
-            {
-              "file": "public/work/cases/cosmo-boba/04.webp",
-              "sha256": "91e31534a88938a6cb022a10b90176e0b0dc0b5f1b58a86001325833f4c39915"
+              "file": "public/folio-masters/cosmos-gobelet.webp",
+              "sha256": "5069166cf6fcdda1aec15f165d9a96c1b5fce25a9a570bda8fb0375c90192019",
+              "panel": {
+                "at": [
+                  20,
+                  643,
+                  477,
+                  766
+                ]
+              },
+              "usage": "packaging",
+              "presentation": "Gobelet Cosmos Boba détouré sur blanc, avec sa paille et son étiquette"
             },
             {
               "file": "public/work/cases/cosmo-boba/03.webp",
-              "sha256": "ec065dbb351a126babd8c243105e6a46b855398b05c622cb0e709518f8b14c75"
+              "sha256": "ec065dbb351a126babd8c243105e6a46b855398b05c622cb0e709518f8b14c75",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  1056,
+                  618
+                ]
+              },
+              "usage": "photo",
+              "presentation": "Portrait de campagne avec le gobelet en main"
+            },
+            {
+              "file": "public/work/cases/cosmo-boba/04.webp",
+              "sha256": "91e31534a88938a6cb022a10b90176e0b0dc0b5f1b58a86001325833f4c39915",
+              "usage": "identity",
+              "presentation": "Détail du signe avec sa paille et ses perles",
+              "panel": {
+                "at": [
+                  499,
+                  660,
+                  550,
+                  716
+                ]
+              }
             }
           ]
-        }
+        },
+        "captionEn": "The Cosmos Boba cup in hand, followed by a closer view of the cup and brand mark."
       }
     ]
   },
@@ -820,7 +1319,9 @@
                 "account": "FriendsFood 225",
                 "accent": "#74542e",
                 "label": "Friends Afterwork à Cocody."
-              }
+              },
+              "usage": "social",
+              "presentation": "Flyer numérique Afterwork"
             },
             {
               "file": "public/work/historique/15-friendsfood-restau/15-friendsfood-restau-01.jpg",
@@ -830,7 +1331,9 @@
                 "account": "FriendsFood 225",
                 "accent": "#74542e",
                 "label": "Réouverture du resto-grill."
-              }
+              },
+              "usage": "social",
+              "presentation": "Publication de réouverture"
             },
             {
               "file": "public/work/historique/15-friendsfood-restau/15-friendsfood-restau-02.jpg",
@@ -840,10 +1343,13 @@
                 "account": "FriendsFood 225",
                 "accent": "#74542e",
                 "label": "Resto-grill FriendsFood"
-              }
+              },
+              "usage": "social",
+              "presentation": "Annonce verticale de réouverture"
             }
           ]
-        }
+        },
+        "captionEn": "The afterwork and restaurant reopening campaigns shown in a feed and a story."
       },
       {
         "slug": "brasseries-du-cameroun",
@@ -852,33 +1358,69 @@
         "context": "Les Brasseries du Cameroun prennent la parole sur les réseaux avec XXL Energy et le soda Top.",
         "challenge": "Faire participer les lecteurs tout en donnant à chaque marque son propre ton.",
         "solution": "XXL invite le lecteur à choisir son niveau de froid. Top joue avec les types de fraîcheur en saison des pluies, dans un format horizontal adapté à la lecture sur téléphone.",
-        "caption": "Story XXL Energy et publication Top en lecture horizontale simulée.",
+        "caption": "XXL Energy dans un fil Facebook et Top dans un fil Twitter, simulations des deux publications statiques.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Comment souhaites-tu boire ton XXL Energy ? », XXL Energy). Lecteur social sur téléphone horizontal, avec les commandes en dehors du visuel (« La fraîcheur en saison des pluies », Top). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Deux téléphones verticaux. Replacer le carré XXL et le visuel panoramique Top dans le réseau prévu à leur création. Respecter chaque image en entier.",
           "sources": [
             {
               "file": "public/work/cases/brasseries-du-cameroun/hero.webp",
               "sha256": "31b14e8805af5111e7a4749e94db78ff6d6c9b978b2b0dd7541195c46ffad0a1",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "XXL Energy",
                 "accent": "#705d13",
                 "label": "Comment souhaites-tu boire ton XXL Energy ?",
-                "backdrop": "scripts/folio/assets/social/brasseries-du-cameroun.webp"
-              }
+                "platform": "Facebook"
+              },
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  703,
+                  1056
+                ],
+                "mount": "phone",
+                "crop": [
+                  0,
+                  0,
+                  625,
+                  1030
+                ]
+              },
+              "usage": "social",
+              "presentation": "Publication carrée Facebook XXL"
             },
             {
               "file": "public/work/cases/brasseries-du-cameroun/03.webp",
               "sha256": "ec789f86b136974cdb64672c3218075790d0edc45c36d24b0dd810a17206feeb",
               "social": {
-                "format": "player",
+                "format": "feed",
                 "account": "Top",
                 "accent": "#705d13",
-                "label": "La fraîcheur en saison des pluies"
-              }
+                "label": "La fraîcheur en saison des pluies",
+                "platform": "Twitter"
+              },
+              "panel": {
+                "at": [
+                  725,
+                  12,
+                  703,
+                  1056
+                ],
+                "mount": "phone",
+                "crop": [
+                  0,
+                  0,
+                  625,
+                  740
+                ]
+              },
+              "usage": "social",
+              "presentation": "Publication panoramique Twitter Top"
             }
           ]
-        }
+        },
+        "captionEn": "XXL Energy in a Facebook feed and Top in a Twitter feed, both shown as static posts."
       }
     ]
   },
@@ -898,14 +1440,19 @@
           "sources": [
             {
               "file": "public/work/cases/upgraders-case/hero.webp",
-              "sha256": "92dc0aa3012e755fa01ae86a0aec1ccb280df537dee80d2479a0af2691942473"
+              "sha256": "92dc0aa3012e755fa01ae86a0aec1ccb280df537dee80d2479a0af2691942473",
+              "usage": "identity",
+              "presentation": "Signature complète sur papeterie"
             },
             {
               "file": "public/work/cases/upgraders-case/06.webp",
-              "sha256": "72443cea1506376ba0f82b578fab572be5a0169e684129071075a3ed31be4e89"
+              "sha256": "72443cea1506376ba0f82b578fab572be5a0169e684129071075a3ed31be4e89",
+              "usage": "identity",
+              "presentation": "Emblème fusée imprimé"
             }
           ]
-        }
+        },
+        "captionEn": "Two printed applications of the UPgraders signature."
       },
       {
         "slug": "villa-corso",
@@ -920,18 +1467,25 @@
           "sources": [
             {
               "file": "public/work/cases/villa-corso/hero.webp",
-              "sha256": "a9c765bd04141c0972564c12bd558b4242a443eef9b66b8775977da7dd9aa0df"
+              "sha256": "a9c765bd04141c0972564c12bd558b4242a443eef9b66b8775977da7dd9aa0df",
+              "usage": "merch",
+              "presentation": "Médaillon en laiton"
             },
             {
               "file": "public/work/cases/villa-corso/03.webp",
-              "sha256": "904905954b48f2c546169523680c2a8d18a7bdc0369d06ddd6c75b771fea9b82"
+              "sha256": "904905954b48f2c546169523680c2a8d18a7bdc0369d06ddd6c75b771fea9b82",
+              "usage": "merch",
+              "presentation": "Polo brodé"
             },
             {
               "file": "public/work/cases/villa-corso/04.webp",
-              "sha256": "f23051bcc99d22cf7fe4aa3ba3881f7826d0a84c16e7ef7613c07807e29898df"
+              "sha256": "f23051bcc99d22cf7fe4aa3ba3881f7826d0a84c16e7ef7613c07807e29898df",
+              "usage": "identity",
+              "presentation": "Papeterie avec le blason"
             }
           ]
-        }
+        },
+        "captionEn": "The Villa Corso medallion, embroidered polo and stationery."
       }
     ]
   },
@@ -945,26 +1499,25 @@
         "context": "Xtincell est la signature d’Alexandre Djengue, directeur créatif et photographe. Son portfolio présente sa pratique et ses projets.",
         "challenge": "Relier l’emblème Spark à une expérience de lecture adaptée au téléphone.",
         "solution": "La signature donne son nom au site. L’accueil situe le métier et la ville, puis ouvre le parcours vers les projets. Sur papier, la flamme et le lettrage portent seuls l’identité.",
-        "caption": "Simulation de story renvoyant au portfolio et carte de signature Spark.",
+        "caption": "Accueil du portfolio sur téléphone et signature Spark sur carte imprimée.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Story de partage sur téléphone, avec une capture du produit et un lien vers son domaine (« xtincell.powerupgraders.com », Xtincell). Carte de signature Spark imprimée. Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter le portfolio dans son interface mobile et la signature sur une carte imprimée.",
           "sources": [
             {
               "file": "public/folio-masters/xtincell.webp",
               "sha256": "8e9e9d68cf38dba91318b0c0e26e44fb7a172f2c5c7da02e9822a0ab436613b7",
-              "social": {
-                "format": "link",
-                "account": "Xtincell",
-                "accent": "#a64328",
-                "label": "xtincell.powerupgraders.com"
-              }
+              "usage": "interface",
+              "presentation": "Accueil du portfolio en navigation mobile"
             },
             {
               "file": "public/work/cases/xtincell-brand/hero.webp",
-              "sha256": "3c7797443baf5b808134561fa11e79968468ae91d3d413dc5f13c1ea93691e74"
+              "sha256": "3c7797443baf5b808134561fa11e79968468ae91d3d413dc5f13c1ea93691e74",
+              "usage": "identity",
+              "presentation": "Signature sur carte imprimée"
             }
           ]
-        }
+        },
+        "captionEn": "The mobile portfolio homepage and the printed Spark signature card."
       },
       {
         "slug": "matanga-agency",
@@ -973,9 +1526,9 @@
         "context": "Matanga Agency décline sa communication entre appels à casting et contenus de marque.",
         "challenge": "Permettre aux candidats de se reconnaître dans l’appel tout en identifiant l’agence qui le porte.",
         "solution": "Les portraits et les accroches à la première personne dominent les visuels de casting. Le rouge orangé et le logo signent aussi les contenus de marque.",
-        "caption": "Trois visuels de casting en simulation de fil et de story.",
+        "caption": "Trois appels à casting présentés dans leur format carré sur téléphone.",
         "artwork": {
-          "brief": "Composer sur un fond de studio blanc. Fil social sur téléphone, avec la publication en pleine largeur (« J’aime être avec les autres. », Matanga Agency). Story sur téléphone vertical, avec le visuel original et une commande de réponse (« Silence… La présidente va parler ! », Matanga Agency). Fil social sur téléphone, avec la publication en pleine largeur (« Je suis bâtisseuse. », Matanga Agency). Conserver les textes, les logos et les couleurs des créations finales.",
+          "brief": "Présenter les publications originales dans un fil sur téléphone. Reprendre chaque création en pleine largeur avec son texte, sa photographie et sa signature.",
           "sources": [
             {
               "file": "public/work/cases/matanga-agency/hero.webp",
@@ -985,18 +1538,21 @@
                 "account": "Matanga Agency",
                 "accent": "#b7401d",
                 "label": "J’aime être avec les autres."
-              }
+              },
+              "usage": "social",
+              "presentation": "Casting en publication carrée"
             },
             {
               "file": "public/work/cases/matanga-agency/02.webp",
               "sha256": "34e99e9266eb2a5856231fb3e46b687ba8f4d9017dfaf1ec65a6fa2700d584a0",
               "social": {
-                "format": "story",
+                "format": "feed",
                 "account": "Matanga Agency",
                 "accent": "#b7401d",
-                "label": "Silence… La présidente va parler !",
-                "backdrop": "scripts/folio/assets/social/matanga-agency.webp"
-              }
+                "label": "Silence… La présidente va parler !"
+              },
+              "usage": "social",
+              "presentation": "Appel à casting en publication carrée"
             },
             {
               "file": "public/work/cases/matanga-agency/03.webp",
@@ -1006,10 +1562,13 @@
                 "account": "Matanga Agency",
                 "accent": "#b7401d",
                 "label": "Je suis bâtisseuse."
-              }
+              },
+              "usage": "social",
+              "presentation": "Portrait de casting en publication carrée"
             }
           ]
-        }
+        },
+        "captionEn": "Three casting announcements in their original square format on mobile."
       }
     ]
   },
@@ -1035,7 +1594,9 @@
                 "account": "Friends Studio",
                 "accent": "#925721",
                 "label": "Arrête de souffrir pour créer."
-              }
+              },
+              "usage": "social",
+              "presentation": "Publication verticale pour la location"
             },
             {
               "file": "public/work/cases/friends-studio/02.webp",
@@ -1045,7 +1606,9 @@
                 "account": "Friends Studio",
                 "accent": "#925721",
                 "label": "La facture du stress."
-              }
+              },
+              "usage": "social",
+              "presentation": "Publication carrée sur les tarifs"
             },
             {
               "file": "public/work/cases/friends-studio/04.webp",
@@ -1055,10 +1618,13 @@
                 "account": "Friends Studio",
                 "accent": "#925721",
                 "label": "Nous sommes ouverts !"
-              }
+              },
+              "usage": "social",
+              "presentation": "Annonce verticale d’ouverture"
             }
           ]
-        }
+        },
+        "captionEn": "Studio rental and opening announcements in a simulated feed and story."
       },
       {
         "slug": "cover-musical",
@@ -1073,7 +1639,9 @@
           "sources": [
             {
               "file": "public/work/cases/cover-musical/hero.webp",
-              "sha256": "a04c5bb52d8f0ac0a74bdc6100600fb295aa7c3a926bfb1df8dc9fea8de3c0cf"
+              "sha256": "a04c5bb52d8f0ac0a74bdc6100600fb295aa7c3a926bfb1df8dc9fea8de3c0cf",
+              "usage": "print",
+              "presentation": "Pochette de la mixtape en simulation imprimée"
             },
             {
               "file": "public/folio-masters/kwatta-sortie.webp",
@@ -1083,10 +1651,13 @@
                 "account": "AGIP",
                 "accent": "#8a572c",
                 "label": "Kwatta Vibes est disponible."
-              }
+              },
+              "usage": "social",
+              "presentation": "Annonce verticale de sortie"
             }
           ]
-        }
+        },
+        "captionEn": "The printed sleeve and the simulated release story for Kwatta Vibes."
       }
     ]
   },
@@ -1100,24 +1671,55 @@
         "context": "« Puissance Lactée » décline Bonnet Rouge en jeu de cartes illustrées pour la marque de lait.",
         "challenge": "Conserver les repères du jeu tout en donnant à chaque carte une identité de marque.",
         "solution": "Une bordure pagne rouge accueille les indices de jeu. Les scènes de vie camerounaises et la boîte de lait varient d’une carte à l’autre.",
-        "caption": "Trois cartes de Puissance Lactée présentées en jeu imprimé.",
+        "caption": "Puissance Lactée en situation de jeu, avec la boîte, la pioche et deux cartes en détail.",
         "artwork": {
-          "brief": "A tightly art-directed close-up of a deck of physically printed playing cards and three individual cards in a fan, using the three real supplied card designs, correct suit and values.",
+          "brief": "Privilégier la photographie du jeu imprimé. Les deux cartes de détail rendent lisibles les illustrations et les valeurs.",
           "sources": [
             {
-              "file": "public/work/cases/tcg-bonnet-rouge/04.webp",
-              "sha256": "dc6294ad014bb6fbb66925d8042b65a9d6f885da488522924fc80ebaceacde80"
+              "file": "public/work/cases/tcg-bonnet-rouge/hero.webp",
+              "sha256": "669b1ea29b6881e51cbf2d28364541b39ed8b32f30ca4dc9e61dde95cc88bb87",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  966,
+                  1056
+                ]
+              },
+              "usage": "game",
+              "presentation": "Boîte et jeu de cartes déployé"
             },
             {
-              "file": "public/work/cases/tcg-bonnet-rouge/05.webp",
-              "sha256": "78a9763f8bb03b70cbf8291a3b8ee39e65173bb776f6b03f3399584f1e6f9b67"
+              "file": "public/work/cases/tcg-bonnet-rouge/04.webp",
+              "sha256": "dc6294ad014bb6fbb66925d8042b65a9d6f885da488522924fc80ebaceacde80",
+              "panel": {
+                "at": [
+                  988,
+                  12,
+                  440,
+                  523
+                ]
+              },
+              "usage": "game",
+              "presentation": "Carte à jouer en détail"
             },
             {
               "file": "public/work/cases/tcg-bonnet-rouge/06.webp",
-              "sha256": "0f8681a7b7e38e68347cb353a8350cd8a403303cf00bb95e53aa1da51f12abf7"
+              "sha256": "0f8681a7b7e38e68347cb353a8350cd8a403303cf00bb95e53aa1da51f12abf7",
+              "panel": {
+                "at": [
+                  988,
+                  545,
+                  440,
+                  523
+                ]
+              },
+              "usage": "game",
+              "presentation": "Deuxième illustration de carte"
             }
           ]
-        }
+        },
+        "captionEn": "Puissance Lactée laid out for play, with its box, the draw pile and two illustrated cards in detail."
       },
       {
         "slug": "charadesign",
@@ -1132,18 +1734,25 @@
           "sources": [
             {
               "file": "public/work/cases/charadesign/hero.webp",
-              "sha256": "a1df0ab5581bc5eb1e588ba3bb778c96d212aad2cb6b1531e5d99d589537e264"
+              "sha256": "a1df0ab5581bc5eb1e588ba3bb778c96d212aad2cb6b1531e5d99d589537e264",
+              "usage": "illustration",
+              "presentation": "Planche d’étude de personnage"
             },
             {
               "file": "public/work/cases/charadesign/04.webp",
-              "sha256": "9fe2d614fd0cf9b352194f4bd8c56e5c106f88de059e1dcd62285152c64d487f"
+              "sha256": "9fe2d614fd0cf9b352194f4bd8c56e5c106f88de059e1dcd62285152c64d487f",
+              "usage": "illustration",
+              "presentation": "Planche modèle"
             },
             {
               "file": "public/work/cases/charadesign/06.webp",
-              "sha256": "69566ceddcee211e874e95c252583d0b84d330e630e20b1530a6d34c31847664"
+              "sha256": "69566ceddcee211e874e95c252583d0b84d330e630e20b1530a6d34c31847664",
+              "usage": "illustration",
+              "presentation": "Planche de silhouette"
             }
           ]
-        }
+        },
+        "captionEn": "Three printed character design studies."
       }
     ]
   },
@@ -1153,28 +1762,62 @@
       {
         "slug": "stylisme",
         "headline": "Du vêtement à la couverture",
-        "format": "3:4",
+        "format": "4:3",
         "context": "Cette série personnelle explore le stylisme africain, de la silhouette masculine en kimono à la couture noire féminine.",
         "challenge": "Montrer le mouvement d’un vêtement dans la rue et sa présence dans une composition éditoriale.",
         "solution": "La série alterne vues en pied et portraits posés. Les couvertures fictives explorent la relation entre le vêtement, le regard et la typographie.",
         "caption": "Silhouette en pied, couverture éditoriale fictive et portrait en tirage.",
         "artwork": {
-          "brief": "Authentic printed fashion photo editorial: gallery print, actual source cover as a closed printed magazine, and another physical portrait print, carefully placed together.",
+          "brief": "Donner le premier regard à la couverture fictive en volume. Les photographies de la série restent visibles dans leurs cadrages d’origine.",
           "sources": [
             {
               "file": "public/work/cases/stylisme/hero.webp",
-              "sha256": "4b31ac2a287825c0110fcc5ecd018824d236b9405413e4e8a7a8f193019b58a1"
+              "sha256": "4b31ac2a287825c0110fcc5ecd018824d236b9405413e4e8a7a8f193019b58a1",
+              "panel": {
+                "at": [
+                  828,
+                  12,
+                  600,
+                  523
+                ],
+                "mount": "print"
+              },
+              "usage": "print",
+              "presentation": "Silhouette en pied"
             },
             {
               "file": "public/work/cases/stylisme/03.webp",
-              "sha256": "77c49e416a754848b5ace91c53a7247c94c6604d4871157a5cdcdcf58dabc30a"
+              "sha256": "77c49e416a754848b5ace91c53a7247c94c6604d4871157a5cdcdcf58dabc30a",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  806,
+                  1056
+                ],
+                "mount": "magazine"
+              },
+              "usage": "editorial",
+              "presentation": "Couverture de mode fictive"
             },
             {
               "file": "public/work/cases/stylisme/08.webp",
-              "sha256": "33782e0188733159f35b57bc82755e7686f97362c932f408ef1ed4a70fc77f6a"
+              "sha256": "33782e0188733159f35b57bc82755e7686f97362c932f408ef1ed4a70fc77f6a",
+              "panel": {
+                "at": [
+                  828,
+                  545,
+                  600,
+                  523
+                ],
+                "mount": "print"
+              },
+              "usage": "print",
+              "presentation": "Portrait de la série"
             }
           ]
-        }
+        },
+        "captionEn": "A full-length silhouette, a fictional fashion cover and a portrait print."
       },
       {
         "slug": "hero-shot",
@@ -1185,22 +1828,56 @@
         "solution": "Le sujet domine le cadre, du coucher de soleil au penthouse. Les tons terre et or relient les portraits aux couvertures de magazine fictives.",
         "caption": "Deux tirages de la série Hero Shot et sa couverture fictive imprimée.",
         "artwork": {
-          "brief": "A large print of the cinematic savannah portrait, a printed fictive glossy magazine cover and an additional horizontal fine art print. Reproduce their exact source photographs and cover layout.",
+          "brief": "Donner le premier regard à la couverture fictive en volume. Les photographies de la série restent visibles dans leurs cadrages d’origine.",
           "sources": [
             {
               "file": "public/work/cases/hero-shot/hero.webp",
-              "sha256": "8f3f905a1a1115fd2ce1ed8dad03ed993eba7c4808395fc2778fceb0c0310634"
+              "sha256": "8f3f905a1a1115fd2ce1ed8dad03ed993eba7c4808395fc2778fceb0c0310634",
+              "panel": {
+                "at": [
+                  828,
+                  12,
+                  600,
+                  523
+                ],
+                "mount": "print"
+              },
+              "usage": "print",
+              "presentation": "Portrait principal en tirage"
             },
             {
               "file": "public/work/cases/hero-shot/03.webp",
-              "sha256": "54fc1594ae74c0dd30a91a2805f40f4f3ff676b8507221e3716d1d97976a82ca"
+              "sha256": "54fc1594ae74c0dd30a91a2805f40f4f3ff676b8507221e3716d1d97976a82ca",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  806,
+                  1056
+                ],
+                "mount": "magazine"
+              },
+              "usage": "editorial",
+              "presentation": "Couverture fictive de la série"
             },
             {
               "file": "public/work/cases/hero-shot/08.webp",
-              "sha256": "ee09b559723039100bae2540a0ff5b95be66163662a2e4d8af39ce9d0f37ff52"
+              "sha256": "ee09b559723039100bae2540a0ff5b95be66163662a2e4d8af39ce9d0f37ff52",
+              "panel": {
+                "at": [
+                  828,
+                  545,
+                  600,
+                  523
+                ],
+                "mount": "print"
+              },
+              "usage": "print",
+              "presentation": "Photographie panoramique"
             }
           ]
-        }
+        },
+        "captionEn": "Two photographic prints from Hero Shot and its fictional magazine cover."
       }
     ]
   },
@@ -1210,28 +1887,62 @@
       {
         "slug": "popcorn-man",
         "headline": "Inventer un film de papier",
-        "format": "3:4",
+        "format": "4:3",
         "context": "The Popcorn Man est une fiction éditoriale autour d’un personnage en costume de popcorn et de la presse de cinéma.",
         "challenge": "Donner de l’épaisseur à un film imaginaire à travers ses traces médiatiques.",
         "solution": "Le costume sert de repère d’une scène à l’autre. De fausses couvertures de GQ et d’Empire prolongent le récit dans des situations de promotion.",
         "caption": "Deux couvertures de fiction et un photogramme, en édition imprimée.",
         "artwork": {
-          "brief": "Two actual printed glossy fictional film magazine issues with the attached artworks as their true covers, plus a loose printed film still. Respect the original photographs of the popcorn-costume character.",
+          "brief": "Donner le premier regard à la couverture fictive en volume. Les photographies de la série restent visibles dans leurs cadrages d’origine.",
           "sources": [
             {
               "file": "public/work/cases/popcorn-man/hero.webp",
-              "sha256": "d4637eee476dc5ab63e29f0439aebceddd39e17a28e083d86677cc101d8f5854"
+              "sha256": "d4637eee476dc5ab63e29f0439aebceddd39e17a28e083d86677cc101d8f5854",
+              "panel": {
+                "at": [
+                  12,
+                  12,
+                  806,
+                  1056
+                ],
+                "mount": "magazine"
+              },
+              "usage": "editorial",
+              "presentation": "Première couverture de fiction"
             },
             {
               "file": "public/work/cases/popcorn-man/02.webp",
-              "sha256": "e5b3dbc08fd19e5c18453f1d71692cad4c70401d647c4279d376c5338c5d5caa"
+              "sha256": "e5b3dbc08fd19e5c18453f1d71692cad4c70401d647c4279d376c5338c5d5caa",
+              "panel": {
+                "at": [
+                  828,
+                  12,
+                  600,
+                  523
+                ],
+                "mount": "magazine"
+              },
+              "usage": "editorial",
+              "presentation": "Seconde couverture de fiction"
             },
             {
               "file": "public/work/cases/popcorn-man/10.webp",
-              "sha256": "4d4818e4d9f55cd1e522c851cc19c44ae4aa4a39ad3af48ba363db241692d5d6"
+              "sha256": "4d4818e4d9f55cd1e522c851cc19c44ae4aa4a39ad3af48ba363db241692d5d6",
+              "panel": {
+                "at": [
+                  828,
+                  545,
+                  600,
+                  523
+                ],
+                "mount": "print"
+              },
+              "usage": "print",
+              "presentation": "Photogramme de la série"
             }
           ]
-        }
+        },
+        "captionEn": "Two fictional magazine covers and a printed film still."
       },
       {
         "slug": "hogwarts-short-story",
@@ -1246,10 +1957,13 @@
           "sources": [
             {
               "file": "public/work/cases/hogwarts-short-story/hero.webp",
-              "sha256": "2d82ceb0f1123df26daf93c7ee8e34c25995351ca1a810a7aa68a4db854639ac"
+              "sha256": "2d82ceb0f1123df26daf93c7ee8e34c25995351ca1a810a7aa68a4db854639ac",
+              "usage": "illustration",
+              "presentation": "Illustration narrative et détails du même original"
             }
           ]
-        }
+        },
+        "captionEn": "The printed illustration and details of the mirror and screen."
       }
     ]
   }

@@ -117,26 +117,33 @@ function feed(media, ratio, next, social, w, h) {
     `<rect x="${w / 2 - 47}" y="${h - 9}" width="94" height="3" rx="1.5" fill="#ddd"/>`
   );
 }
+// A single static post seen in its platform's expanded media view.
+function platformPost(media, ratio, social, w, h) {
+  const facebook = social.platform === 'Facebook';
+  const height = w / ratio;
+  const top = 158;
+  const action = facebook ? 'Commenter…' : 'Répondre…';
+  const replyY = top + height + 72;
+  return [
+    `<rect width="${w}" height="${h}" fill="${facebook ? '#17191d' : '#0f1923'}"/>`,
+    icon('back', 17, 29, 24),
+    label(social.platform, w / 2, 50, 20, { bold: true, anchor: 'middle' }),
+    profile(social, Math.max(68, top - 83), w),
+    label(social.label, 17, top - 14, 16, { maxWidth: w - 34 }),
+    bitmap(media, 0, top, w, height),
+    icon('comment', 18, top + height + 16, 23),
+    icon('heart', 66, top + height + 16, 23),
+    icon('send', 115, top + height + 16, 23),
+    `<rect x="16" y="${replyY}" width="${w - 32}" height="38" rx="19" fill="#33383f"/>`,
+    label(action, 38, replyY + 25, 15),
+  ].join('');
+}
 function story(media, ratio, back, s, w, h) {
-  const link = s.format === 'link',
-    native = ratio < 0.68 && !link;
-  const pictureWidth = Math.min(
-    w - (native ? 0 : link ? 58 : 24),
-    (h - (link ? 245 : native ? 0 : 162)) * ratio,
-  );
+  const native = ratio < 0.68;
+  const pictureWidth = Math.min(native ? w : w - 24, (native ? h : h - 162) * ratio);
   const pictureHeight = pictureWidth / ratio;
-  const x = (w - pictureWidth) / 2,
-    y = link ? 78 + (h - 245 - pictureHeight) / 2 : (h - pictureHeight) / 2;
-  const controls = link
-    ? `<rect x="39" y="${h - 141}" width="${w - 78}" height="44" rx="22" fill="#fcfcfd"/>` +
-      icon('link', 55, h - 131, 23, '#30353a') +
-      label(s.label, w / 2 + 8, h - 113, 17, {
-        bold: true,
-        anchor: 'middle',
-        color: '#1d2229',
-        maxWidth: w - 138,
-      })
-    : '';
+  const x = (w - pictureWidth) / 2;
+  const y = (h - pictureHeight) / 2;
   let progress = '';
   for (let k = 0; k < 3; k++) {
     const l = (w - 38) / 3;
@@ -154,32 +161,12 @@ function story(media, ratio, back, s, w, h) {
     avatar(s, 32, 57, 16) +
     label(s.account, 58, 63, 17, { bold: true, maxWidth: w - 130 }) +
     icon('close', w - 35, 45, 20) +
-    controls +
     `<rect x="15" y="${h - 63}" width="${w - 112}" height="40" rx="20" fill="#121214" fill-opacity=".38" stroke="#fff" stroke-opacity=".8" stroke-width="1.5"/>` +
     label('Répondre…', 34, h - 37, 15) +
     icon('heart', w - 81, h - 55, 25) +
     icon('send', w - 42, h - 55, 24)
   );
 }
-function player(media, ratio, back, s, w, h) {
-  const top = 27,
-    bottom = 28,
-    available = h - top - bottom;
-  const artHeight = Math.min(available, w / ratio),
-    artWidth = artHeight * ratio;
-  return (
-    bitmap(back, 0, 0, w, h, 'slice') +
-    bitmap(media, (w - artWidth) / 2, top + (available - artHeight) / 2, artWidth, artHeight) +
-    `<rect width="${w}" height="${top}" fill="#111" opacity=".5"/><rect y="${h - bottom}" width="${w}" height="${bottom}" fill="#111" opacity=".58"/>` +
-    avatar(s, 18, 14, 8) +
-    label(s.account, 32, 18, 11, { bold: true, maxWidth: w - 74 }) +
-    icon('mute', w - 24, 7, 14) +
-    label(s.label, 12, h - 12, 11, { bold: true, maxWidth: w - 64 }) +
-    icon('send', w - 24, h - 23, 14) +
-    `<rect x="12" y="${h - 5}" width="${w - 24}" height="2" fill="#ffffff66"/><rect x="12" y="${h - 5}" width="${(w - 24) * 0.32}" height="2" fill="#fff"/>`
-  );
-}
-
 export async function socialScreen(root, source, social, nextSource, face) {
   const [width, height] = face,
     w = 420,
@@ -187,11 +174,13 @@ export async function socialScreen(root, source, social, nextSource, face) {
   const meta = await sharp(source).metadata(),
     ratio = meta.width / meta.height,
     media = await toUri(source);
-  if (!['feed', 'story', 'link', 'player'].includes(social.format))
+  if (!['feed', 'story'].includes(social.format))
     throw new Error('Format social inconnu : ' + social.format);
   let body;
   if (social.format === 'feed') {
-    body = feed(media, ratio, nextSource ? await toUri(nextSource) : null, social, w, h);
+    body = social.platform
+      ? platformPost(media, ratio, social, w, h)
+      : feed(media, ratio, nextSource ? await toUri(nextSource) : null, social, w, h);
   } else {
     const photo = social.backdrop ? join(root, social.backdrop) : source;
     const bg = await sharp(photo)
@@ -201,10 +190,7 @@ export async function socialScreen(root, source, social, nextSource, face) {
       .jpeg()
       .toBuffer();
     const back = 'data:image/jpeg;base64,' + bg.toString('base64');
-    body =
-      social.format === 'player'
-        ? player(media, ratio, back, social, w, h)
-        : story(media, ratio, back, social, w, h);
+    body = story(media, ratio, back, social, w, h);
   }
   const def =
     '<defs><linearGradient id="top" x2="0" y2="1"><stop stop-color="#000" stop-opacity=".8"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient><linearGradient id="bottom" x2="0" y2="1"><stop stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></linearGradient></defs>';

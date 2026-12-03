@@ -36,19 +36,23 @@ async function main() {
       continue;
     }
     const design = edition.get(s.slug);
+    if (design && (!design.caption || !design.captionEn)) throw new Error('Légende manquante : ' + s.slug);
     const dimensions = design?.format === '3:4' ? '1080×1440' : '1440×1080';
-    const prompt = design?.artwork.setting === 'outdoor' ? design.artwork.brief : design && [
+    const prompt = design && [
       design.artwork.brief,
-      'Use the listed final artwork. Generate physical print or smartphone supports on pure white (#FFFFFF).',
-      'Preserve the original images, logos, colours and type. Place each digital asset on a smartphone.',
+      ...design.artwork.sources.map(source => source.presentation + '.'),
+      'Conserver le cadrage, les textes, les couleurs et les signatures des masters.',
     ].join(' ');
     // galerie = tout sauf 01.webp (doublon du hero)
     const gallery = (m.gallery || []).filter((g) => !/\/01\.(webp|jpg)$/.test(g));
     const refs = design?.artwork.sources.map(source => source.file) ?? [];
 
-    const galleryTs = gallery
-      .map((src, i) => `    { src: ${J(src)}${i === 0 ? ", span: 'full' as const" : ''} },`)
-      .join('\n');
+    const captions = s.imageCaptions ?? {};
+    const galleryTs = gallery.map((src, index) => {
+      const alt = captions[src] ? `, alt: ${J(captions[src])}` : '';
+      const span = index === 0 && s.galleryLeadSpan !== 'half' ? ", span: 'full' as const" : '';
+      return `    { src: ${J(src)}${alt}${span} },`;
+    }).join('\n');
 
     const hiddenLine = s.hidden ? `\n    hidden: true,` : '';
 
@@ -61,8 +65,8 @@ async function main() {
     year: ${J(s.year)},
     hat: ${J(s.hat)},
     tags: ${J(s.medium || [])},
-    hero: ${J(m.hero)},
-    context: ${bi(s.context_fr, s.context_en)},${['role', 'process', 'result'].filter(k => s[k + '_fr']).map(k => `
+    hero: ${J(m.hero)},${captions[m.hero] ? `\n    heroAlt: ${J(captions[m.hero])},` : ''}
+    ${s.galleryLeadSpan ? `galleryLeadSpan: ${J(s.galleryLeadSpan)},\n    ` : ''}context: ${bi(s.context_fr, s.context_en)},${['role', 'process', 'result'].filter(k => s[k + '_fr']).map(k => `
     ${k}: ${bi(s[k + '_fr'], s[k + '_en'])},`).join('')}${s.proofs ? `
     proofs: ${J(s.proofs)},` : ''}
     gallery: [
@@ -71,6 +75,7 @@ ${galleryTs}
     ${!design ? '' : `heroMockup: {
       type: ${J('Mise en situation ImageGen')},
       dimensions: ${J(dimensions)},
+      caption: ${bi(design.caption, design.captionEn)},
       prompt: ${J(prompt)},
       references: ${J(refs)},
     },`}
@@ -95,8 +100,8 @@ ${galleryTs}
     `export type CaseHat = 'strategy' | 'art' | 'execution';\n\n` +
     `export type CaseProof = { label: Bi; host: string; url: string };\n\n` +
     `export type CaseImage = { src: string; alt?: Bi; span?: 'full' | 'half' };\n\n` +
-    `export type HeroMockupSpec = {\n  type: string;\n  dimensions: string;\n  prompt: string;\n  references: string[];\n};\n\n` +
-    `export type CaseStudy = {\n  slug: string;\n  kind: 'case' | 'collection';\n  hidden?: boolean;\n  name: Bi;\n  client: Bi;\n  year: string;\n  hat: CaseHat;\n  tags: string[];\n  hero: string;\n  context: Bi;\n  role?: Bi;\n  process?: Bi;\n  result?: Bi;\n  gallery: CaseImage[];\n  proofs?: CaseProof[];\n  heroMockup?: HeroMockupSpec;\n};\n\n` +
+    `export type HeroMockupSpec = {\n  type: string;\n  dimensions: string;\n  caption: Bi;\n  prompt: string;\n  references: string[];\n};\n\n` +
+    `export type CaseStudy = {\n  slug: string;\n  kind: 'case' | 'collection';\n  hidden?: boolean;\n  name: Bi;\n  client: Bi;\n  year: string;\n  hat: CaseHat;\n  tags: string[];\n  hero: string;\n  heroAlt?: Bi;\n  galleryLeadSpan?: 'half' | 'full';\n  context: Bi;\n  role?: Bi;\n  process?: Bi;\n  result?: Bi;\n  gallery: CaseImage[];\n  proofs?: CaseProof[];\n  heroMockup?: HeroMockupSpec;\n};\n\n` +
     `export const HAT_LABEL: Record<CaseHat, Bi> = {\n  strategy: { fr: 'Stratégie', en: 'Strategy' },\n  art: { fr: 'Direction Artistique', en: 'Art Direction' },\n  execution: { fr: 'Exécution', en: 'Execution' },\n};\n\n` +
     `export const HAT_CODE: Record<CaseHat, string> = {\n  strategy: 'P · 01',\n  art: 'P · 02',\n  execution: 'P · 03',\n};\n\n` +
     `export const CASE_STUDIES: CaseStudy[] = [\n${entries.join('\n')}\n];\n\n` +

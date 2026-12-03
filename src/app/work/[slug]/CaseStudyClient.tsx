@@ -51,6 +51,7 @@ export function CaseStudyClient({
   const gallery = c.gallery.filter((img) => img.src !== c.hero && !evidence.some(item => item.src === img.src));
   const agency = agencyForCase(c.slug);
   const mockup = PROJECT_PRESENTATIONS[c.slug];
+  const caption = c.heroMockup && pick(c.heroMockup.caption, lang);
   const narrative = [
     { key: 'role', title: L('Le rôle', 'The role'), body: c.role },
     { key: 'process', title: L('La démarche', 'The process'), body: c.process },
@@ -80,37 +81,13 @@ export function CaseStudyClient({
           priority
           sizes="92vw"
           quality={88}
-          alt={
-            mockup
-              ? `${title} — ${L('visualisation de présentation', 'presentation visualization')}`
-              : title
-          }
+          alt={mockup && caption ? caption : title}
         />
-        {(c.slug === 'la-barre' || agency) && (
-          <figcaption>
-            {c.slug === 'la-barre' && (
-              <>
-                {L(
-                  'La Barre sur écrans mobiles — galerie, revue et projets',
-                  'La Barre on mobile screens — gallery, review and projects'
-                )}
-                {agency && ' · '}
-              </>
-            )}
-            {agency && (
-              <>
-                {L('Avec', 'With')} {agency}
-              </>
-            )}
-          </figcaption>
-        )}
+        {agency && <figcaption>{L('Avec', 'With')} {agency}</figcaption>}
       </figure>
       {mockup && (
         <p className={s.generatedCaption}>
-          {L(
-            'Visualisation de présentation générée par IA à partir de la création originale.',
-            'AI-generated presentation visualization based on the original artwork.'
-          )}
+          {caption} {L('Supports simulés avec ImageGen.', 'Presentation mockups created with ImageGen.')}
         </p>
       )}
       <section className={s.caseIntro}>
@@ -209,7 +186,7 @@ export function CaseStudyClient({
         aria-label={L('Visuels du projet', 'Project visuals')}
       >
         {(mockup
-          ? [{ src: c.hero, span: 'full' as const }, ...gallery]
+          ? [{ src: c.hero, alt: c.heroAlt, span: c.galleryLeadSpan ?? 'full' as const }, ...gallery]
           : gallery
         ).map((img, i) => {
           const alt =
@@ -245,7 +222,7 @@ export function CaseStudyClient({
                 <span aria-hidden="true">+</span>
               </button>
               <figcaption>
-                {String(i + 1).padStart(2, '0')} / {title}
+                {img.alt ? alt : `${String(i + 1).padStart(2, '0')} / ${title}`}
               </figcaption>
             </figure>
           );

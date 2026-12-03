@@ -496,7 +496,7 @@
   },
   {
     "folder": "Spawt",
-    "source": "vitrine-publique",
+    "source": "application-android-et-vitrine-publique",
     "slug": "spawt",
     "kind": "case",
     "name_fr": "SPAWT — Où manger à Abidjan ?",
@@ -510,12 +510,12 @@
       "Produit mobile",
       "Direction créative"
     ],
-    "context_fr": "SPAWT aide à choisir où manger à Abidjan. La vitrine présente les trouvailles de la Bande et distribue l’application Android.",
-    "context_en": "SPAWT helps people decide where to eat in Abidjan. Its public site showcases the Bande’s finds and distributes the Android app.",
+    "context_fr": "SPAWT aide à choisir où manger à Abidjan. L’application rassemble des fiches de restaurants et les avis de la Bande. Sa vitrine web permet aussi de consulter une sélection de tables.",
+    "context_en": "SPAWT helps people choose where to eat in Abidjan. The app brings together restaurant profiles and reviews from the Bande. A selection of places can also be explored on its public website.",
     "role_fr": "Direction créative, conception de l’identité et du parcours produit, de la découverte d’une table à la consultation de sa fiche.",
     "role_en": "Creative direction, identity and product design, from discovering a restaurant to reading its profile.",
-    "result_fr": "La fiche Kaiten réunit le quartier, le budget et les avis. Les captures montrent la vitrine publique et la fiche telles qu’elles se lisent sur téléphone.",
-    "result_en": "The Kaiten profile brings together location, budget and reviews. The screenshots show the public site and restaurant profile on a phone.",
+    "result_fr": "Les captures de l’application Android 1.1.8 montrent l’entrée, le menu de Le Cha et le passage de sa fiche à un avis détaillé. La galerie présente aussi l’accueil web et la fiche publique de Kaiten.",
+    "result_en": "Screenshots from the Android app, version 1.1.8, show the welcome screen, Le Cha’s menu and the journey from its profile to a detailed review. The gallery also includes the website homepage and the public Kaiten profile.",
     "capture": true,
     "proofs": [
       {
@@ -533,8 +533,43 @@
         },
         "host": "SPAWT",
         "url": "https://spawt.online/trouvailles/kaiten"
+      },
+      {
+        "label": {
+          "fr": "Ouvrir l’avis sur Le Cha",
+          "en": "Open the Le Cha review"
+        },
+        "host": "SPAWT",
+        "url": "https://spawt.online/ouvrir/avis/le-cha-alexandre"
       }
-    ]
+    ],
+    "imageCaptions": {
+      "/work/cases/spawt/android-le-cha.webp": {
+        "fr": "Le Cha dans l’application Android de SPAWT.",
+        "en": "Le Cha in the SPAWT Android app."
+      },
+      "/work/cases/spawt/android-entree.webp": {
+        "fr": "L’écran d’entrée de SPAWT sur Android.",
+        "en": "The SPAWT welcome screen on Android."
+      },
+      "/work/cases/spawt/android-avis.webp": {
+        "fr": "Le détail d’un avis sur Le Cha dans l’application.",
+        "en": "A detailed review of Le Cha in the app."
+      },
+      "/work/cases/spawt/android-menu.webp": {
+        "fr": "Le menu de Le Cha dans l’application Android.",
+        "en": "Le Cha’s menu in the Android app."
+      },
+      "/work/cases/spawt/accueil.webp": {
+        "fr": "L’accueil de la vitrine web de SPAWT sur téléphone.",
+        "en": "The SPAWT website homepage on a phone."
+      },
+      "/work/cases/spawt/kaiten.webp": {
+        "fr": "Kaiten sur la vitrine web de SPAWT.",
+        "en": "Kaiten on the SPAWT website."
+      }
+    },
+    "galleryLeadSpan": "half"
   },
   {
     "folder": "Delys ",

@@ -182,8 +182,12 @@
   },
   {
     "slug": "spawt",
-    "hero": "/work/cases/spawt/accueil.webp",
+    "hero": "/work/cases/spawt/android-le-cha.webp",
     "gallery": [
+      "/work/cases/spawt/android-entree.webp",
+      "/work/cases/spawt/android-avis.webp",
+      "/work/cases/spawt/android-menu.webp",
+      "/work/cases/spawt/accueil.webp",
       "/work/cases/spawt/kaiten.webp"
     ]
   },

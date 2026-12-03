@@ -58,7 +58,7 @@ async function imprint(photo, surface, source, index) {
   }
 }
 
-export async function renderImprints(plate, surfaces, originals, dimensions, crop) {
+export async function imprintPlate(plate, surfaces, originals) {
   if (surfaces.length !== originals.length) throw new Error('Chaque support demande un master.');
   const photo = await sharp(plate)
     .flatten({ background: '#ffffff' })
@@ -68,8 +68,13 @@ export async function renderImprints(plate, surfaces, originals, dimensions, cro
     .toBuffer({ resolveWithObject: true });
   for (const [index, surface] of surfaces.entries())
     await imprint(photo, surface, originals[index], index);
+  return sharp(photo.data, { raw: photo.info });
+}
+
+export async function renderImprints(plate, surfaces, originals, dimensions, crop) {
   const [width, height] = dimensions;
-  return sharp(photo.data, { raw: photo.info })
+  const image = await imprintPlate(plate, surfaces, originals);
+  return image
     .extract(crop)
     .resize(width - 24, height - 24, { fit: 'contain', background: '#ffffff' })
     .extend({ left: 12, right: 12, top: 12, bottom: 12, background: '#ffffff' })

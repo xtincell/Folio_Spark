@@ -8,7 +8,7 @@ etat: "ebauche"
 # Spawt
 
 <!-- wiki:infobox -->
-![Spawt](../../public/work/cases/spawt/hero.webp)
+![Spawt](../../public/folio-planches/spawt.webp)
 
 | Spawt | |
 | --- | --- |

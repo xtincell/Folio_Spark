@@ -45,8 +45,11 @@ export const SELECTED_PROJECTS: ProjectReading[] = [
     reason: { fr: 'Relier la découverte culinaire à une adresse concrète à Abidjan.', en: 'Connect food discovery to a real place in Abidjan.' },
     title: { fr: 'Du quartier à la table.', en: 'From the neighbourhood to the table.' },
     challenge: { fr: 'Aider à choisir une table en quelques gestes sur téléphone.', en: 'Help people choose a table in a few taps on their phone.' },
-    choice: { fr: 'La fiche rassemble le quartier, le budget et les avis de la Bande. L’accueil relie les trouvailles et le téléchargement de l’application.', en: 'The profile brings together the neighbourhood, budget and reviews from the Bande. The homepage connects restaurant discovery with the app download.' },
-    evidence: [{ src: '/work/cases/spawt/kaiten.webp', caption: { fr: 'La fiche publique de Kaiten, telle qu’elle se lit sur téléphone.', en: 'Kaiten’s public profile as it appears on a phone.' } }],
+    choice: { fr: 'La fiche donne d’abord le quartier et le budget. Le menu permet de regarder les plats et leurs prix, puis le détail d’un avis éclaire la cuisine, le cadre et le service.', en: 'The profile starts with location and budget. The menu lists dishes and prices, while individual reviews cover the food, atmosphere and service.' },
+    evidence: [
+      { src: '/work/cases/spawt/android-menu.webp', caption: { fr: 'Dans l’application Android, le menu de Le Cha affiche les plats et leurs prix en F CFA.', en: 'In the Android app, Le Cha’s menu shows dishes and their prices in CFA francs.' } },
+      { src: '/work/cases/spawt/kaiten.webp', caption: { fr: 'Sur la vitrine web mobile, la fiche de Kaiten est accessible depuis un navigateur.', en: 'On the mobile website, the Kaiten profile is accessible from a browser.' } },
+    ],
   },
   {
     slug: 'la-barre',
