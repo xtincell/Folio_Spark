@@ -62,6 +62,15 @@ try {
           window.scrollTo(0, y);
           await new Promise((resolve) => setTimeout(resolve, 40));
         }
+        // Horizontal slides also need to enter the viewport to trigger native lazy loading.
+        for (const rail of document.querySelectorAll('[role="region"][id^="gallery-"]')) {
+          rail.scrollIntoView({ block: 'center', behavior: 'instant' });
+          for (const slide of rail.children) {
+            rail.scrollTo({ left: slide.offsetLeft, behavior: 'instant' });
+            await new Promise((resolve) => setTimeout(resolve, 100));
+          }
+          rail.scrollTo({ left: 0, behavior: 'instant' });
+        }
         // Wait for visited lazy images to resolve, instead of mistaking an in-flight decode for a broken asset.
         await Promise.all(
           [...document.images]
