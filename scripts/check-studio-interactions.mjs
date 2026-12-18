@@ -20,11 +20,24 @@ try {
   assert.equal(await page.evaluate(button => document.activeElement === button, menu), true);
   console.log('PASS mobile menu: Escape closes and restores focus');
 
+  await page.waitForSelector('#direction article');
+  assert.equal(await page.$$eval('#direction article', rows => rows.length), 4);
+  for (const story of await page.$$('#direction article')) {
+    const [previous, next] = await story.$$('button');
+    const image = () => story.$eval('img', img => img.alt);
+    const start = await image();
+    await next.click();
+    assert.notEqual(await image(), start);
+    await previous.click();
+    assert.equal(await image(), start);
+  }
+  console.log('PASS selected project frames move in both directions');
+
   await page.click('button[aria-label="Switch to English"]');
   await page.waitForFunction(() => document.documentElement.lang === 'en');
   await go('/work');
   await page.waitForFunction(() => document.documentElement.lang === 'en');
-  assert.match(await page.$eval('h1', h => h.textContent), /The idea/);
+  assert.match(await page.$eval('h1', h => h.textContent), /Work/);
   await page.waitForSelector('section[aria-label="Selected work"]');
   assert.equal(await page.$$eval('section[aria-label="Selected work"] a[href^="/work/"]', links => links.length), 5);
   await page.click('nav[aria-label="Choose a way to explore"] button:nth-of-type(2)');
@@ -60,9 +73,15 @@ try {
   assert.equal(video.width, 1920);
   assert.equal(video.muted, true);
   assert.ok(Math.abs(video.duration - 48) < .1);
-  await page.click('button[aria-label="Pause showreel"]');
+  assert.equal(await page.$eval('video', v => v.controls), true);
+  await page.$eval('video', v => v.pause());
   await page.waitForFunction(() => document.querySelector('video').paused);
-  console.log('PASS reduced-motion suppresses autoplay; manual video play/pause works');
+  await page.$eval('video', v => v.play());
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('dialog[open]', { hidden: true });
+  await page.waitForFunction(() => document.querySelector('video').paused);
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'showreel');
+  console.log('PASS manual video play/pause, Escape pauses the reel and restores focus');
 
   await go('/tarifs');
   await page.type('#brief-challenge', 'A campaign direction to clarify.');

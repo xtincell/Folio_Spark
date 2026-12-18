@@ -280,3 +280,9 @@
   .cvMeta dd { min-width: 0; overflow-wrap: anywhere; }
   .cvMeta dd a { white-space: nowrap; }
 }
+
+.cvHead .cvTag {font-style:normal;letter-spacing:-.04em;font-weight:500}
+.cvHead .cvMeta {font:400 14px var(--font);letter-spacing:-.02em;grid-template-columns:minmax(70px,auto) minmax(0,1fr)}
+.cvHead .cvMeta dt {letter-spacing:.04em}
+.cvDownloads .pdfBtn {font:500 13px var(--font);text-transform:none;letter-spacing:-.01em;border-radius:24px;border-color:var(--line-2)}
+@media(max-width:460px) {.cvHead .cvMeta {grid-template-columns:1fr;gap:4px}.cvMeta dd {margin-bottom:10px}}

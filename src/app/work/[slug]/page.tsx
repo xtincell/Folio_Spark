@@ -11,7 +11,7 @@ const lite = (c: CaseStudy): CaseLite => ({
   name: c.name,
   client: c.client,
   year: c.year,
-  hero: PROJECT_PRESENTATIONS[c.slug] || c.hero,
+  hero: c.hero,
   hat: c.hat,
 });
 

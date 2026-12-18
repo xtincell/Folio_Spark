@@ -7,6 +7,21 @@ import { LanguageProvider } from "@/lib/i18n";
 import { SkipLink } from "@/components/folio/SkipLink";
 import { SiteJsonLd } from "@/components/folio/SiteJsonLd";
 
+const anton = localFont({
+  src: "../../public/fonts/anton-latin-400-normal.woff2",
+  variable: "--display",
+  display: "swap",
+});
+const inter = localFont({
+  src: [
+    {path: "../../public/fonts/inter-latin-400-normal.woff2", weight: "400"},
+    {path: "../../public/fonts/inter-latin-500-normal.woff2", weight: "500"},
+    {path: "../../public/fonts/inter-latin-600-normal.woff2", weight: "600"},
+  ],
+  variable: "--sans",
+  display: "swap",
+});
+
 const instrumentSerif = localFont({
   src: [
     {
@@ -67,9 +82,9 @@ const jetbrainsMono = localFont({
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://xtincell.powerupgraders.com";
 const SITE_TITLE =
-  "Xtincell — Alexandre Djengue · Direction créative, photographie & outils";
+  "Alexandre Djengue — Directeur de la création · Xtincell";
 const SITE_DESC =
-  "Alexandre « Xtincell » Djengue : direction créative, photographie et outils. Comprendre ce qui bloque, trouver une direction et construire avec d’autres de quoi avancer.";
+  "Portfolio d’Alexandre « Xtincell » Djengue, directeur de la création à Douala. Campagnes, identités de marque, photographie et direction d’équipe chez MATANGA Agency et UPgraders.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -97,9 +112,9 @@ export const metadata: Metadata = {
     description: SITE_DESC,
     images: [
       {
-        url: "/portrait.jpg",
-        width: 610,
-        height: 762,
+        url: "/studio/xtincell.jpg",
+        width: 1200,
+        height: 630,
         alt: "Alexandre Djengue — Xtincell",
       },
     ],
@@ -109,7 +124,7 @@ export const metadata: Metadata = {
     title: SITE_TITLE,
     description: SITE_DESC,
     creator: "@xtincell",
-    images: ["/portrait.jpg"],
+    images: ["/studio/xtincell.jpg"],
   },
 };
 
@@ -121,7 +136,7 @@ export default function RootLayout({
   return (
     <html
       lang="fr"
-      className={`${instrumentSerif.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
+      className={`${anton.variable} ${inter.variable} ${instrumentSerif.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
       <body>
         <SiteJsonLd />

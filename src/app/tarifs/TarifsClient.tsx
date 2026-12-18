@@ -190,7 +190,7 @@ export function TarifsClient() {
         <section className={s.briefSection} id="point-de-depart" aria-labelledby="brief-heading">
           <div className={s.briefIntro}>
             <span className={s.eyebrow}>{L('Votre point de départ', 'Your starting point')}</span>
-            <h2 id="brief-heading">{L('Ce que vous avez', 'What you have')}<br /><em>{L('en tête.', 'in mind.')}</em></h2>
+            <h2 id="brief-heading">{L('Votre projet', 'Your project')}</h2>
             <p>{L('Quelques lignes suffisent pour ouvrir la discussion. Vous pourrez relire le message avant de l’ouvrir dans WhatsApp ou votre messagerie.', 'A few lines are enough to start a conversation. You can review the message before opening it in WhatsApp or your email app.')}</p>
             <div className={s.directContact}>
               <span>{L('Vous préférez écrire directement ?', 'Prefer to write directly?')}</span>

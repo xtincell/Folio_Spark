@@ -77,22 +77,9 @@ export function WorkClient({
   return (
     <StudioShell>
       <header className={`${s.pageHead} ${e.workHead}`}>
-        <span className={s.eyebrow}>
-          {L('Folio / Sélection & index', 'Portfolio / Selection & index')} —{' '}
-          {projects.length} {L('dossiers', 'projects')}
-        </span>
-        <h1>
-          {L('L’idée.', 'The idea.')}
-          <br />
-          <em>{L('Et ce qu’on en fait.', 'And what we make of it.')}</em>
-        </h1>
+        <h1>{L('Projets', 'Work')}<sup>{projects.length}</sup></h1>
         <div className={s.pageIntro}>
-          <p>
-            {L(
-              'Cinq projets pour entrer dans ma pratique. Les campagnes, le terrain, le commerce, la marque et l’outil. L’index complet reste à portée de main.',
-              'Five projects to explore my practice: campaigns, the field, retail, brand and tools. The full index is always within reach.'
-            )}
-          </p>
+          <p>{L('Des campagnes, des identités et des produits. Pour chaque projet, les images, mon rôle et les équipes avec qui j’ai travaillé.', 'Campaigns, identities and products. Explore the work, my role and the people behind each project.')}</p>
           <div className={s.downloads}>
             <a href="/folio.pdf" download>
               {L('Folio PDF ↓', 'Portfolio PDF (French) ↓')}

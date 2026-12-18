@@ -2,19 +2,10 @@
 import { useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import {
-  type CaseStudy,
-  type CaseHat,
-  HAT_LABEL,
-} from '@/components/folio/data/cases';
+import { type CaseStudy, type CaseHat, HAT_LABEL } from '@/components/folio/data/cases';
 import { useLang, pick, type Bi } from '@/lib/i18n';
 import { agencyForCase } from '@/components/folio/agencyCredit';
-import {
-  StudioShell,
-  Arrow,
-  SectionHeading,
-  ProjectCard,
-} from '@/components/studio/Studio';
+import { StudioShell, Arrow, SectionHeading, ProjectCard } from '@/components/studio/Studio';
 import s from '@/styles/studio.module.css';
 import { PROJECT_PRESENTATIONS } from '@/lib/project-presentations';
 import { readingForProject } from '@/components/folio/data/project-editorial';
@@ -48,48 +39,63 @@ export function CaseStudyClient({
   const title = pick(c.name, lang);
   const reading = readingForProject(c.slug);
   const evidence = reading?.evidence ?? [];
-  const gallery = c.gallery.filter((img) => img.src !== c.hero && !evidence.some(item => item.src === img.src));
+  const gallery = c.gallery.filter(
+    (img) => img.src !== c.hero && !evidence.some((item) => item.src === img.src)
+  );
   const agency = agencyForCase(c.slug);
   const mockup = PROJECT_PRESENTATIONS[c.slug];
   const caption = c.heroMockup && pick(c.heroMockup.caption, lang);
   const narrative = [
-    { key: 'role', title: L('Le rôle', 'The role'), body: c.role },
     { key: 'process', title: L('La démarche', 'The process'), body: c.process },
     { key: 'result', title: L('Le résultat', 'The result'), body: c.result },
   ].filter((block) => block.body);
   return (
     <StudioShell>
       <header className={s.caseHeader}>
-        <nav
-          className={s.breadcrumb}
-          aria-label={L('Fil d’Ariane', 'Breadcrumb')}
-        >
+        <nav className={s.breadcrumb} aria-label={L('Fil d’Ariane', 'Breadcrumb')}>
           <Link href="/work">← {L('Retour aux projets', 'Back to projects')}</Link>
           <span>/</span>
           <span>{pick(HAT_LABEL[c.hat], lang)}</span>
         </nav>
-        <div className={s.caseHeading}>
-          <h1>{title}</h1>
-          <span>{c.year}</span>
+        <div className={s.caseSpread}>
+          <div className={s.caseHeading}>
+            <span>
+              {c.year}
+              {agency && ' · ' + agency}
+            </span>
+            <h1>{title.split(' — ')[0]}</h1>
+            {title.includes(' — ') && <p>{title.split(' — ').slice(1).join(' — ')}</p>}
+            {c.role && (
+              <div>
+                <strong>{L('Mon rôle', 'My role')}</strong>
+                <p>{pick(c.role, lang)}</p>
+              </div>
+            )}
+          </div>
+          <div>
+            <figure className={s.caseHero} style={mockup ? { background: '#fff' } : undefined}>
+              <Image
+                src={mockup || c.hero}
+                width={1800}
+                height={1100}
+                priority
+                sizes="92vw"
+                quality={88}
+                alt={mockup && caption ? caption : title}
+              />
+            </figure>
+            {mockup && (
+              <p className={s.generatedCaption}>
+                {caption}{' '}
+                {L(
+                  'Supports simulés avec ImageGen.',
+                  'Presentation mockups created with ImageGen.'
+                )}
+              </p>
+            )}
+          </div>
         </div>
       </header>
-      <figure className={s.caseHero} style={mockup ? { background: "#fff" } : undefined}>
-        <Image
-          src={mockup || c.hero}
-          width={1800}
-          height={1100}
-          priority
-          sizes="92vw"
-          quality={88}
-          alt={mockup && caption ? caption : title}
-        />
-        {agency && <figcaption>{L('Avec', 'With')} {agency}</figcaption>}
-      </figure>
-      {mockup && (
-        <p className={s.generatedCaption}>
-          {caption} {L('Supports simulés avec ImageGen.', 'Presentation mockups created with ImageGen.')}
-        </p>
-      )}
       <section className={s.caseIntro}>
         <div>
           <h2>{L('Le projet', 'The project')}</h2>
@@ -139,7 +145,9 @@ export function CaseStudyClient({
       {reading?.title && (
         <section className={e.decision} aria-labelledby="decision-title">
           <header className={e.decisionHead}>
-            <span className={s.eyebrow}>{L('Un choix, dans les images', 'A decision, shown in the work')}</span>
+            <span className={s.eyebrow}>
+              {L('Un choix, dans les images', 'A decision, shown in the work')}
+            </span>
             <h2 id="decision-title">{pick(reading.title, lang)}</h2>
           </header>
           <div className={e.decisionText}>
@@ -153,15 +161,26 @@ export function CaseStudyClient({
             </div>
           </div>
           <div className={`${e.evidence} ${evidence.length === 1 ? e.evidenceSingle : ''}`}>
-            {evidence.map(item => {
+            {evidence.map((item) => {
               const caption = pick(item.caption, lang);
               return (
                 <figure key={item.src}>
-                  <button type="button" aria-label={`${L('Agrandir', 'Enlarge')} : ${caption}`} onClick={() => {
-                    setZoom({src: item.src, alt: caption});
-                    dialog.current?.showModal();
-                  }}>
-                    <Image src={item.src} alt={caption} width={1600} height={1200} sizes={evidence.length === 1 ? '90vw' : '(max-width:560px) 90vw, 45vw'} loading="lazy" />
+                  <button
+                    type="button"
+                    aria-label={`${L('Agrandir', 'Enlarge')} : ${caption}`}
+                    onClick={() => {
+                      setZoom({ src: item.src, alt: caption });
+                      dialog.current?.showModal();
+                    }}
+                  >
+                    <Image
+                      src={item.src}
+                      alt={caption}
+                      width={1600}
+                      height={1200}
+                      sizes={evidence.length === 1 ? '90vw' : '(max-width:560px) 90vw, 45vw'}
+                      loading="lazy"
+                    />
                     <span aria-hidden="true">+</span>
                   </button>
                   <figcaption>{caption}</figcaption>
@@ -181,18 +200,15 @@ export function CaseStudyClient({
           ))}
         </section>
       )}
-      <section
-        className={s.caseGallery}
-        aria-label={L('Visuels du projet', 'Project visuals')}
-      >
+      <section className={s.caseGallery} aria-label={L('Visuels du projet', 'Project visuals')}>
         {(mockup
-          ? [{ src: c.hero, alt: c.heroAlt, span: c.galleryLeadSpan ?? 'full' as const }, ...gallery]
+          ? [
+              { src: c.hero, alt: c.heroAlt, span: c.galleryLeadSpan ?? ('full' as const) },
+              ...gallery,
+            ]
           : gallery
         ).map((img, i) => {
-          const alt =
-            'alt' in img && img.alt
-              ? pick(img.alt, lang)
-              : `${title} — ${i + 1}`;
+          const alt = 'alt' in img && img.alt ? pick(img.alt, lang) : `${title} — ${i + 1}`;
           return (
             <figure
               key={`${img.src}-${i}`}
@@ -211,11 +227,7 @@ export function CaseStudyClient({
                   alt={alt}
                   width={1600}
                   height={1100}
-                  sizes={
-                    img.span === 'full'
-                      ? '92vw'
-                      : '(max-width:430px) 90vw, 46vw'
-                  }
+                  sizes={img.span === 'full' ? '92vw' : '(max-width:430px) 90vw, 46vw'}
                   quality={85}
                   loading="lazy"
                 />
@@ -230,9 +242,7 @@ export function CaseStudyClient({
       </section>
       {c.proofs && c.proofs.length > 0 && (
         <section className={s.caseProofs}>
-          <h2>
-            {L('Le projet, en situation.', 'The project, out in the world.')}
-          </h2>
+          <h2>{L('Le projet, en situation.', 'The project, out in the world.')}</h2>
           <div>
             {c.proofs.map((proof) => (
               <a
@@ -274,10 +284,7 @@ export function CaseStudyClient({
       )}
       {!!related.length && (
         <section className={s.section}>
-          <SectionHeading
-            number="+"
-            title={L('Prolonger le regard.', 'Keep looking.')}
-          />
+          <SectionHeading number="+" title={L('Autres projets', 'More work')} />
           <div className={s.relatedGrid}>
             {related.slice(0, 3).map((r, i) => (
               <ProjectCard

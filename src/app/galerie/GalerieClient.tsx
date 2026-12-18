@@ -78,22 +78,9 @@ export function GalerieClient() {
   return (
     <StudioShell>
       <header className={s.pageHead}>
-        <span className={s.eyebrow}>
-          {L('Photographie / Collections', 'Photography / Collections')} —{' '}
-          {GALLERIES.length}
-        </span>
-        <h1>
-          {L('L’œil.', 'The eye.')}
-          <br />
-          <em>{L('Et ce qui reste.', 'And what stays.')}</em>
-        </h1>
+        <h1>{L('Photographie', 'Photography')}<sup>{GALLERIES.length}</sup></h1>
         <div className={s.pageIntro}>
-          <p>
-            {L(
-              'Un regard sur les gens, les lieux, les moments. Portraits, mariages, festivals et reportages : les collections complètes vous attendent sur Pixieset.',
-              'An eye for people, places, moments. Portraits, weddings, festivals and documentary work: explore the complete collections on Pixieset.'
-            )}
-          </p>
+          <p>{L('De la scène aux coulisses, mes portraits d’artistes, festivals et reportages. Retrouvez les séries complètes sur Pixieset.', 'From front of stage to backstage, my portraits, festivals and documentary work. Explore the full series on Pixieset.')}</p>
           <a
             className={s.pillLink}
             href="https://xtincell.pixieset.com"

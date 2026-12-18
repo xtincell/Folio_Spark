@@ -21,9 +21,9 @@ export function PersonJsonLd() {
     alternateName: "Xtincell",
     url: SITE_URL,
     image: `${SITE_URL}/portrait.jpg`,
-    jobTitle: "Directeur créatif et artistique",
+    jobTitle: "Directeur de la création",
     description:
-      "Directeur créatif et artistique, photographe et concepteur d’outils, formé en télécommunications et réseaux. Relier les pratiques et construire avec d’autres de quoi avancer.",
+      "Directeur de la création à Douala. Campagnes, identités de marque, photographie et direction d’équipe.",
     nationality: "Cameroonian",
     knowsLanguage: ["fr", "en"],
     worksFor: [
@@ -56,7 +56,7 @@ export function PersonJsonLd() {
         "@type": "ProfilePage",
         "@id": `${SITE_URL}/#webpage`,
         url: SITE_URL,
-        name: "Xtincell — Alexandre Djengue · Direction créative, photographie & outils",
+        name: "Xtincell — Alexandre Djengue · Directeur de la création",
         inLanguage: "fr",
         mainEntity: { "@id": `${SITE_URL}/#person` },
       },

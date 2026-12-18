@@ -1,10 +1,9 @@
 .page {
-  --line: #393631;
-  --muted: #b6b0a6;
-  --orange: #ff682f;
-  --ink: #f5f0e8;
-  color: var(--ink);
-  background: #080808;
+  --orange:#ba3409;
+  --folio-serif:var(--sans);
+  --folio-grotesk:var(--sans);
+  color:var(--ink);
+  background:var(--paper);
 }
 .hero,
 .interventions,
@@ -37,11 +36,11 @@
   padding-top: 28px;
 }
 .hero h1 {
-  font: 400 clamp(64px, 7.3vw, 108px)/.98 var(--folio-serif), Georgia, serif;
+  font: 400 clamp(46px, 7.3vw, 108px)/1.06 var(--display);text-transform:uppercase;
   letter-spacing: -.035em;
   margin: 0;
 }
-.hero h1 em { color: var(--orange); font-weight: 400; }
+.hero h1 em {font-style:normal;}
 .pricing { max-width: 1600px; margin-inline: auto; padding: 46px 4vw 74px; }
 .pricingTop { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 30px; }
 .pricingTop h2 { font: 400 clamp(30px, 3.5vw, 46px)/1.15 var(--folio-serif), Georgia, serif; margin: 0; }
@@ -99,7 +98,7 @@
 .recurring h3 { font: 400 28px/1.2 var(--folio-serif), Georgia, serif; }
 .recurring p { color: var(--muted); font-size: 13px; line-height: 1.75; }
 .recurring .caseLink { margin: 0; white-space: nowrap; }
-.page section[id] { scroll-margin-top: 80px; }
+.page section[id] { scroll-margin-top: 0; }
 .page :where(a,button,input,select,textarea):focus-visible { outline: 2px solid var(--orange); outline-offset: 4px; }
 .field :is(select,input) { display: block; width: 100%; min-height: 48px; margin-top: 12px; border: 1px solid var(--line); border-radius: 0; padding: 12px; color: var(--ink); background: var(--paper); font: 14px var(--folio-grotesk), Arial, sans-serif; }
 .field input::placeholder { color: var(--muted); }
@@ -132,13 +131,13 @@
   min-height: 48px;
   border: 1px solid transparent;
   background: var(--orange);
-  color: #080808;
+  color: #fff;
   padding: 13px 18px;
   font: 500 13px/1.4 var(--folio-grotesk), Arial, sans-serif;
   cursor: pointer;
   transition: background .2s;
 }
-.primary:hover { background: #ff9b72; }
+.primary:hover { background: var(--ink); }
 .primary svg { width: 18px; height: 18px; flex-shrink: 0; }
 .smallNote { display: block; margin-top: 16px; color: var(--muted); font-size: 11px; line-height: 1.6; }
 .interventions { padding-bottom: 90px; }
@@ -163,7 +162,7 @@
 .number { font: 13px/1.5 var(--folio-mono), monospace; color: var(--orange); padding-top: 6px; }
 .interventionCopy { padding-right: 5vw; }
 .intervention h3 { font: 400 clamp(32px, 3.4vw, 50px)/1.08 var(--folio-serif), Georgia, serif; letter-spacing: -.015em; }
-.situation { font-size: 13px; line-height: 1.7; color: #f5f0e8; margin-top: 15px !important; }
+.situation { font-size: 13px; line-height: 1.7; color: var(--ink); margin-top: 15px !important; }
 .body { font-size: 14px; line-height: 1.8; color: var(--muted); margin-top: 17px !important; max-width: 520px; }
 .caseLink { display: inline-flex; align-items: center; gap: 16px; font-size: 12px; line-height: 1.6; margin-top: 28px; border-bottom: 1px solid #6b6154; padding-bottom: 7px; }
 .caseLink svg { width: 17px; height: 17px; flex-shrink: 0; }
@@ -183,7 +182,7 @@
   background: #e9e5dc;
 }
 .agreementLead { max-width: 620px; }
-.agreement .eyebrow { color: #716c61; }
+.agreement .eyebrow { color: #4e493f; }
 .agreement h2 { font: 400 clamp(42px, 5vw, 76px)/1.04 var(--folio-serif), Georgia, serif; letter-spacing: -.025em; margin-block: 23px !important; }
 .agreement h2 em { font-weight: 400; }
 .agreementLead > p { max-width: 430px; font-size: 15px; line-height: 1.8; color: #53554c; }
@@ -208,19 +207,19 @@
 .field { margin-bottom: 28px; min-width: 0; }
 .field label { display: flex; gap: 15px; justify-content: space-between; font-size: 13px; line-height: 1.6; }
 .field label > span { font: 9px/2 var(--folio-mono), monospace; color: var(--muted); }
-.field > p { font-size: 11px; line-height: 1.7; color: var(--muted); margin-top: 6px !important; margin-bottom: 11px !important; }
-.field textarea { display: block; width: 100%; min-height: 100px; resize: vertical; border: 1px solid #48443d; border-radius: 0; padding: 13px 14px; color: var(--ink); background: #131312; font: 14px/1.7 var(--folio-grotesk), Arial, sans-serif; }
+.field > p { font-size: 13px; line-height: 1.7; color: var(--muted); margin-top: 6px !important; margin-bottom: 11px !important; }
+.field textarea { display: block; width: 100%; min-height: 100px; resize: vertical; border: 1px solid #48443d; border-radius: 0; padding: 13px 14px; color: var(--ink); background: var(--paper); font: 14px/1.7 var(--folio-grotesk), Arial, sans-serif; }
 .field textarea:focus-visible { outline: 2px solid #ff9b72; outline-offset: 3px; }
 .field textarea[aria-invalid=true] { border-color: #ff9b72; }
-.field > p.error { color: #ffab88; }
+.field > p.error { color: var(--orange); }
 .fieldPair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .fieldPair .field > p { min-height: 38px; }
 .formNote { font-size: 11px; line-height: 1.8; color: var(--muted); margin-top: 14px !important; max-width: 510px; }
-.preview { background: #191918; border-top: 2px solid var(--orange); margin-top: 32px; padding: 25px; scroll-margin-top: 28px; }
+.preview { background: var(--surface); border-top: 2px solid var(--orange); margin-top: 32px; padding: 25px; scroll-margin-top: 28px; }
 .preview:focus-visible { outline: 2px solid #ff9b72; outline-offset: 4px; }
 .preview .eyebrow { color: var(--orange); }
 .preview h3 { font: 400 29px/1.2 var(--folio-serif), Georgia, serif; margin-top: 12px !important; }
-.preview pre { white-space: pre-wrap; overflow-wrap: anywhere; color: #d0cbc2; font: 12px/1.8 var(--folio-grotesk), Arial, sans-serif; border-block: 1px solid var(--line); padding-block: 20px; margin-block: 20px; }
+.preview pre { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--ink); font: 12px/1.8 var(--folio-grotesk), Arial, sans-serif; border-block: 1px solid var(--line); padding-block: 20px; margin-block: 20px; }
 .draftActions { display: flex; flex-wrap: wrap; gap: 16px 22px; align-items: center; }
 .emailLink { display: inline-flex; align-items: center; gap: 12px; font-size: 12px; padding-block: 10px; border-bottom: 1px solid #6b6154; }
 .emailLink svg { width: 16px; height: 16px; }
@@ -327,3 +326,17 @@
 
 /* Porte « passionnés » (plan de vie 02 : nourrir et connecter) */
 .passionNote { margin-top: 20px; max-width: 360px; font-size: 13px; line-height: 1.55; color: var(--muted); border-left: 2px solid var(--orange, #ff682f); padding-left: 14px; }
+
+.page h2,.page h3 {font-weight:600;letter-spacing:-.045em}
+.page .briefIntro h2 {font:400 clamp(44px,5vw,90px)/1.16 var(--display);text-transform:uppercase;letter-spacing:-.015em}
+.briefIntro em {font-style:normal}
+.field textarea,.field :is(input,select) {background:white;border:1px solid var(--line);font-size:16px}
+.field label {font-size:15px;font-weight:500}
+.field label>span {font-size:11px}
+.field :is(input,textarea)::placeholder {color:#666}
+.field :is(input,textarea,select):focus-visible {outline:2px solid var(--orange)}
+.service .galleryControls span,.serviceFigure figcaption {font-size:12px}
+.page .primary {border-radius:30px;background:var(--ink);font-size:14px}
+.page .primary:hover {background:var(--orange)}
+.caseImage>span {color:white}
+@media(max-width:760px) { .page .hero h1 {font-size:12.4vw} }

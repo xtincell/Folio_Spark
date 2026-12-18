@@ -1,29 +1,62 @@
-/* Shared secondary-page rhythm, within the original Xtincell identity. */
+/* Shared typography and paper for the longer reading pages. */
 .root.root {
-  --bg: var(--xt-ink);
-  --bg-2: var(--xt-graphite);
-  --paper: var(--xt-ink);
-  --ink: var(--xt-paper);
-  --ink-2: #d1cabf;
-  --ink-3: var(--xt-secondary);
-  --muted: var(--xt-secondary);
-  --line: var(--xt-line);
-  --line-2: #4c4942;
-  --accent: var(--xt-flame);
-  --orange: var(--xt-flame);
-  --accent-soft: #ff682f18;
-  --font: var(--folio-grotesk), system-ui, sans-serif;
-  --serif: var(--folio-serif), Georgia, serif;
+  color-scheme: light;
+  --bg: #f6f5ef;
+  --bg-2: #eeede7;
+  --paper: var(--bg);
+  --ink: #121210;
+  --ink-2: #32332f;
+  --ink-3: #585853;
+  --muted: var(--ink-3);
+  --line: #c7c6bf;
+  --line-2: #adada7;
+  --accent: #bc3308;
+  --accent-2: #155a70;
+  --gold: var(--accent);
+  --orange: #ff4819;
+  --accent-soft: #ff481914;
+  --font: var(--sans), Arial, sans-serif;
+  --serif: var(--font);
+  --grotesk: var(--font);
   --mono: var(--folio-mono), monospace;
   background: var(--bg);
   color: var(--ink);
+  font-family: var(--font);
+  letter-spacing: -0.02em;
   min-height: 100vh;
+}
+.root.root main h1 {
+  font-family: var(--display), Impact, sans-serif;
+  text-transform: uppercase;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+.root.root main h1 em {
+  font-style: normal;
+  color: inherit;
+}
+.root.root main :global(.title) {
+  font: 600 clamp(26px, 2.5vw, 42px)/1.1 var(--font);
+  letter-spacing: -0.05em;
+}
+.root.root main :global(.role),
+.root.root main h2 {
+  font-weight: 600;
+  letter-spacing: -0.045em;
+}
+.root.root main p {
+  letter-spacing: -0.015em;
+}
+.root.root main dl {
+  overflow-wrap: anywhere;
 }
 .root > main {
   isolation: isolate;
 }
 .root main section[id] {
-  scroll-margin-top: 175px;
+  scroll-margin-top: 0;
 }
 .index {
   position: sticky;
@@ -35,9 +68,11 @@
   padding: 0 4vw;
   min-height: 56px;
   border-block: 1px solid var(--line);
-  background: #080808f2;
+  background: #f6f5eff5;
+  --accent: #b9350c;
+  --ink-3: #52524e;
   backdrop-filter: blur(16px);
-  font: 12px var(--mono);
+  font: 500 14px var(--font);
   color: var(--ink-3, var(--muted));
 }
 .index > span {
@@ -81,7 +116,7 @@
     top: 0;
     gap: 20px;
     padding-inline: 5vw;
-    font-size: 10px;
+    font-size: 13px;
   }
   .index > span {
     display: none;
@@ -89,9 +124,6 @@
   .index > div {
     gap: 23px;
     width: 100%;
-  }
-  .root main section[id] {
-    scroll-margin-top: 150px;
   }
 }
 @media print {
@@ -104,5 +136,7 @@
   }
 }
 
-.root main section[id] { scroll-margin-top: 90px; }
-.root :where(a,button,summary,input,select,textarea):focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.root :where(a, button, summary, input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}

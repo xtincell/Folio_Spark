@@ -277,7 +277,7 @@ export function CvClient() {
             <p className={styles.lede} dangerouslySetInnerHTML={{ __html: t.cv.s1lede }} />
             <ul className={styles.pillars}>
               <li>
-                <span className="k">T-SHAPED</span>
+                <span className="k">{lang === 'fr' ? 'Pratique' : 'Practice'}</span>
                 <span>
                   <span className="t">{t.cv.tShaped}</span>
                   <span className="d">{t.cv.tShapedD}</span>

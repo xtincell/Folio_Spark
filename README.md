@@ -1,20 +1,8 @@
 # Xtincell Folio · Folio_Spark
 
-Personal portfolio + UPgraders agency site for Alexandre « Xtincell » Djengue.
+Portfolio bilingue d’Alexandre « Xtincell » Djengue, directeur de la création à Douala. Le même dépôt héberge le site de l’agence UPgraders.
 
-Built from a Claude Design HTML/React-CDN prototype, ported to Next.js 15 (App Router) with TypeScript strict and CSS Modules.
-
----
-
-## Stack
-
-- **Next.js 15** · React 19 · TypeScript strict + `noUncheckedIndexedAccess`
-- **CSS Modules** scopés sous `.folioRoot`
-- **Polices** via `next/font/google` : Instrument Serif (display), Space Grotesk (UI), JetBrains Mono (meta), Fraunces (UPgraders only)
-- **Zéro dépendance externe** au-delà de Next/React
-- **Node 22+** requis (utilise `fetch` natif et `child_process` pour les scripts de sync)
-
----
+Le folio utilise Next.js 15, React 19, TypeScript strict, CSS Modules et des polices locales. Voir [DESIGN.md](DESIGN.md) pour la couverture, les crédits et les choix typographiques. Utiliser Node.js 22 ou supérieur.
 
 ## Dev
 
@@ -44,12 +32,14 @@ Pour actualiser une fiche, vérifier d’abord les masters de campagne ou la ver
 
 | Route | Description |
 | --- | --- |
-| `/` | Folio principal — masthead éditorial, manifeste, méthode ADVE/RTIS, trois casquettes, UPgraders teaser, Travaux, LaFusée, contact |
-| `/cv` | CV éditorial v15.0 — 60 secondes, print-ready |
-| `/tech` | Folio tech — approche d'ingénieur, process idée → expérience, réalisations (BanaHealth, Motion19, Spawt, Shakazz, LaFusée, MATANGA…), stack & tarifs |
-| `/work` | Folio approfondi en 3 pratiques : Stratégie · Direction Créative & Artistique · Exécution. Avec chaînes de filiation (AgencyChain) et preuves vidéo embed |
-| `/galerie` | Galerie photo — 18 collections Pixieset + 8 dernières vidéos YouTube + cards Instagram/Facebook |
-| `/upgraders` | Page dédiée à l'agence UPgraders (méthode, OS LaFusée, La Guilde, terminal interactif) |
+| `/` | Portrait, showreel, quatre projets, profil, carnet et publications |
+| `/work` | Sélection et index filtrable des projets |
+| `/work/[slug]` | Dossier, rôle, crédits et visuels |
+| `/galerie` | Collections photographiques et liens Pixieset |
+| `/cv` | Parcours professionnel et CV imprimable |
+| `/tech` | Outils et expériences |
+| `/tarifs` | Prestations et préparation du brief |
+| `/upgraders` | Site de l’agence |
 
 ---
 
@@ -124,10 +114,13 @@ src/
       layout.tsx            # /upgraders + Fraunces font scope
       page.tsx
       Terminal.tsx          # 'use client' island
-  components/folio/         # 22 components (Hero, Method, Practices, …)
+  components/studio/        # Cover, StudioHome, Showreel, StudioShell
+  components/folio/
     data/                   # data modules
       contact.ts            # email, WhatsApp, socials
-      practices.ts          # 20 projets (3 pratiques)
+      cases.ts              # catalogue des projets
+      project-editorial.ts  # sélection et dossiers
+      practices.ts          # pratiques
       method.ts             # ADVE/RTIS framework
       agencies.ts           # MATANGA, Bimstr, Her Media, …
       pillars.ts
@@ -136,10 +129,11 @@ src/
       social-feed.ts        # ⚙️  AUTO-GENERATED (YouTube)
   styles/
     globals.css
-    home.module.css
+    studio.module.css
+    portrait.module.css
     cv.module.css
-    work.module.css
-    galerie.module.css
+    project-editorial.module.css
+    studioPages.module.css
     upgraders.module.css
 scripts/
   sync-galleries.mjs        # Pixieset + YouTube auto-sync
@@ -202,19 +196,9 @@ Le script imprime :
 
 ---
 
-## CTA — priorité WhatsApp partout
+## Contact
 
-L'ordre des canaux de contact est figé site-wide : **WhatsApp en primaire, Email en secondaire**.
-
-| Endroit | Primaire | Secondaire |
-| --- | --- | --- |
-| Section Contact landing (`Contact.tsx`) | Card WhatsApp (orange, `contactMain`) | Card Email |
-| Topbars `/work`, `/galerie`, `/cv` | Lien "Contact" → `wa.me` | — |
-| Footers CTA `/work`, `/galerie`, `/cv` | Bouton orange WhatsApp | Bouton ghost Email |
-| Footer `/upgraders` | CTA WhatsApp | CTA Email (opacity 0.85) |
-| CV `<dl>` meta | WhatsApp en haut | Email en dessous |
-
-**Source unique de vérité** : `src/components/folio/data/contact.ts` (`whatsappLink`, `whatsappDisplay`, `email`).
+Le lien Contact mène au pied de page partagé. Le visiteur peut écrire directement à Alexandre ou préparer un brief via `/tarifs#point-de-depart`. Les coordonnées sont dans `src/components/folio/data/contact.ts`.
 
 ---
 
@@ -236,50 +220,13 @@ UMA, Chococam direct, Orange/McCann, KEMCARE, Omenkart sont **off-LinkedIn** car
 
 ---
 
-## Page `/galerie` — 4 sections
+## Vérification du folio
 
-1. **Masthead éditorial** — eyebrow `GALERIE · 18 COLLECTIONS · HOSTED ON PIXIESET`, h1 *« La main tient l'outil. »*, lede contexte.
-2. **Filtres catégories** — chips mono caps (Mariage, Festival, Portrait Musique, Corporate, Reportage, Événement).
-3. **Grid Pixieset** — 18 cards, 3 colonnes desktop. Cover hot-linkée (CDN cache 1 an), patch `via Pixieset` top-left, badge `Privée` si galerie verrouillée par mot de passe Pixieset, click → ouvre Pixieset en nouvel onglet.
-4. **Aussi sur — multiplateforme**
-   - h2 *« Au-delà de la photo. »*
-   - Grid YouTube 4 colonnes : 8 dernières vidéos, thumbnails HD, play overlay, click → YouTube.
-   - 3 profile cards : Instagram (`@xtincell`), Facebook (`/xtincell`), YouTube channel (`@x-tincell`).
-   - Patch `via YouTube/Instagram/Facebook` sur chaque card.
+Lancer le serveur puis, dans un autre terminal, exécuter les commandes suivantes.
 
-**Pourquoi pas d'iframe Pixieset** : Pixieset envoie `X-Frame-Options: SAMEORIGIN` — embed iframe impossible. La stratégie hot-link cover + redirect préserve le contrôle d'accès Pixieset (mots de passe, statistiques, téléchargements).
+```bash
+npm run check:interactions
+npm run check:studio
+```
 
-**Pourquoi pas d'iframe Instagram/Facebook** : nécessite des post URLs spécifiques + JS embed lourd. Les link-out cards profil sont plus rapides et propres pour de l'audience-builder.
-
-**Whitelist images** : `next.config.ts` autorise `images.pixieset.com` dans `images.remotePatterns`. YouTube thumbnails (`i.ytimg.com`) ne passent pas par `next/image` actuellement (background-image CSS pour le contrôle bgPosition).
-
----
-
-## Page `/work` — parité avec landing
-
-`/work` rend exactement les mêmes données que la section `Practices` de la landing :
-
-- **`AgencyChain`** : chaîne complète de filiation (Client ← Agence relais ← Cellule d'exécution) avec tooltips.
-- **`ProofEmbed`** : embeds vidéo YouTube/Facebook/Instagram pour les projets qui en ont (Retlaw, Tartina, Maison Gimane, Oceanis Kribi, Chococam capsules…).
-- **Eyebrow** : `20 PROJETS · 15 ANS · 25+ MARQUES` (compte réel des entries de `practices.ts`).
-
----
-
-## Décisions design
-
-- **Masthead éditorial** sur le hero (`Hero.tsx`) : ligne d'ours `Vol. 15 · DISPONIBLE · FOLIO ÉDITION 2026`, kicker italique *« — Alexandre Djengue — »*, titre `XTINCELL` lettres justifiées edge-to-edge (Instrument Serif), bottom rule `BRAND ARCHITECT · STORYTELLING CONSULTANT · TOOLSMITH`.
-- **Macarons portrait** : deux disques circulaires (orange + crème) sur le portrait — *Rôle principal · CEO · UPgraders* + *Mandat actif · DC&A · MATANGA Agency*.
-- **Nav cohérence** :
-  - **Landing** : `Manifeste · Méthode · Folio ↗ · Galerie ↗ · CV ↗ · Contact` (les 2 premiers sont des hash-anchors in-page, les 3 suivants sortent vers les pages internes, "Contact" scroll vers la section #contact riche).
-  - **Pages internes** (/work, /galerie, /cv, /upgraders) : strictement le **même set 5 items** `Accueil · Folio · Galerie · CV · Contact`. Page active marquée `aria-current="page"` (highlight orange).
-  - **Contact** : sur la landing → ancre `#contact` (qui contient déjà la card WhatsApp primaire). Sur pages internes → lien direct `wa.me` (WhatsApp prioritaire partout).
-- **Patch source** : pastille mono caps avec point pulsé orange, top-left de chaque card galerie. Cohérence cross-plateforme (Pixieset, YouTube, Instagram, Facebook).
-
----
-
-## Conventions de code
-
-- **CSS Modules** : tokens (`--bg`, `--ink`, `--accent`, `--serif`, etc.) déclarés dans `.folioRoot` de chaque module ; pas de `@import` cross-module (CSS Modules ne le gère pas proprement).
-- **Polices** : `var(--folio-serif)`, `var(--folio-grotesk)`, `var(--folio-mono)` exposées par le root layout via `next/font`.
-- **Aria-hidden** : utilisé sur le masthead et les patches décoratifs.
-- **Liens externes** : toujours `target="_blank" rel="noopener noreferrer"` (ou `noreferrer` seul pour les contextes internes).
+Les scripts utilisent Chromium et ciblent le port 1009 par défaut. Adapter `PUPPETEER_EXECUTABLE_PATH` et `STUDIO_BASE_URL` si nécessaire. Pour inclure les contrôles d’accessibilité, fournir à `AXE_SCRIPT_PATH` le chemin local vers `axe.min.js`. Les parcours testent la préparation du brief sans envoyer de message.

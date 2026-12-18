@@ -1,42 +1,29 @@
-# Xtincell — Parce qu’il y a toujours un moyen.
+# Xtincell · Directeur de la création
 
-Direction mise à jour le 25 octobre 2026.
+## Couverture
 
-## Contrat de conception
+Le portrait d’Alexandre traverse les lettres de XTINCELL. Le trait orange reprend la couleur de la flamme. Le nom, le métier, Douala et le film restent visibles dès le premier écran.
 
-Le portfolio relie le regard, la direction créative et la fabrication d’Alexandre Djengue autour d’un moteur : comprendre ce qui bloque, équiper les autres et rendre une suite possible. L’ouverture retenue est **« Parce qu’il y a toujours un moyen. »** / **“Because there’s always a way.”** Le portrait réel et le nom XTINCELL donnent un visage à cette pratique.
+La composition vit dans `src/components/studio/Cover.tsx` et `src/styles/portrait.module.css`. Le tracé de découpe suit précisément le portrait de `public/portrait-p2.jpg`. Si la photo change, reprendre le tracé, les cadrages portrait et paysage et la vignette de partage `public/studio/xtincell.jpg`.
 
-Cette évolution éditoriale prolonge la composition existante. Elle conserve le noir, l’orange, la flamme, les instruments typographiques et les œuvres. Le site reste un portfolio personnel.
+## Identité
 
-## Langage visuel
-
-| Rôle | Valeur |
+| Usage | Valeur |
 | --- | --- |
-| Noir | `#080808` |
-| Graphite | `#191918` |
-| Papier | `#f5f0e8` |
-| Flamme | `#ff682f` |
-| Secondaire | `#b6b0a6` |
-| Trait | `#393631` |
+| Papier | `#f6f5ef` |
+| Encre | `#121210` |
+| Texte secondaire | `#5a5a54` |
+| Trait | `#c7c6bf` |
+| Accent | `#ff4819` |
 
-**Instrument Serif** porte les signatures et titres ; **Space Grotesk**, la lecture et les contrôles ; **JetBrains Mono**, les dates et métadonnées. Conserver les polices locales, leurs licences et le logo existant. UPgraders garde son identité distincte.
+Anton compose le nom. Inter porte les titres, le texte et les commandes. Les polices locales et leurs licences sont dans `public/fonts`. Les couleurs et marges partagées viennent de `src/styles/studio.module.css`. UPgraders conserve sa propre identité.
 
-Les tokens `--xt-*` vivent dans `src/styles/globals.css`. `portrait.module.css` compose l’accueil ; `studio.module.css` porte son cadre partagé. Les espacements et les planches se recomposent selon la largeur disponible.
+## Projets et crédits
 
-## Parcours
+La sélection de l’accueil montre une décision de création par projet. Chaque entrée de `stories` dans `StudioHome.tsx` associe trois images, les légendes françaises et anglaises, un crédit et un lien vers le dossier complet. Garder les visuels dans leur format d’origine et préciser les simulations. Vérifier le rôle d’Alexandre et le crédit d’agence à chaque mise à jour.
 
-Trois actes organisent les preuves : **le regard**, **la direction**, **la fabrique**. Un index indique le chapitre parcouru. Les photographies, campagnes et outils disposent de compositions adaptées à leur matière, avec rôles et crédits à proximité.
+Les dossiers de `/work` utilisent le catalogue `cases.ts` et les textes de `project-editorial.ts`. Les collections photographiques conservent leurs liens Pixieset. Les couvertures locales sont référencées dans `src/lib/gallery-assets.ts`.
 
-Le carnet comporte trois notes : **le jeu**, origine des apprentissages ; **le joker**, plaisir d’équiper et de transmettre ; **hors commande**, curiosité et création sans livrable attendu. Ses commandes restent explicites et accessibles au clavier.
+## Contrôles
 
-Le chapitre orange **« Diriger sans perdre la main »** ouvre la suite : donner une direction avec d’autres, expliquer ses choix et laisser chacun exercer son métier. Le film, les archives et les publications prolongent la visite.
-
-`/tarifs`, désormais **« Travailler ensemble »**, précise les interventions et prépare une conversation autour du projet. `/tech`, **« Outils & expériences »**, distingue réalisations, travaux en cours et outils internes. Le contact partagé conduit vers ce cadre de collaboration.
-
-## Preuves et accès
-
-Conserver les œuvres et portraits réels. Identifier les illustrations conceptuelles et les mises en situation générées. Préserver les sources des cas et leurs crédits ; aucun rôle ni résultat ne doit être inventé pour compléter la composition.
-
-Sur mobile, préserver l’ordre de lecture et les légendes. Les ancres restent visibles sous le header. Employer des liens natifs, des focus visibles et des commandes bilingues. Respecter `prefers-reduced-motion` ; aucun contenu essentiel ne dépend d’une animation. Le film garde des commandes manuelles.
-
-Vérifier couverture, chapitres, carnet, formulaire, changement de langue et film sur plusieurs largeurs. Les évolutions de contenu suivent `docs/folio-editorial-2026-10.md`.
+Pour chaque langue, vérifier la couverture, les légendes, la recherche, le film et la préparation d’un brief. Sur mobile, les flèches doublent le balayage. Au clavier, Échap ferme le menu, la visionneuse ou le film et rend le focus au déclencheur. Préserver les commandes quand la réduction des animations est activée.

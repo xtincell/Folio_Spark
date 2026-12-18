@@ -345,3 +345,9 @@
 @media(min-width:950px) { .head { grid-template-columns: 1.25fr 1fr; } .section { grid-template-columns: minmax(180px,.4fr) 1.6fr; } }
 @media(max-width:760px) { .page { padding: 40px 5vw 55px; } .name { font-size: 15vw; } .section { padding-top: 44px; } .meta { padding: 20px; } .sectionHead :global(.title) { font-size: 32px; } }
 @media print { .page { padding: 0; } .meta,.project { background: none; } }
+
+.head .tag {font-style:normal;letter-spacing:-.04em;font-weight:500}
+.head .meta {font:400 14px/1.45 var(--font);letter-spacing:-.02em}
+.head .meta dt {letter-spacing:.04em}
+.actions .pdfBtn,.actions .ghostBtn {font:500 13px var(--font);text-transform:none;letter-spacing:-.01em;border-radius:24px;border-color:var(--line-2)}
+@media(max-width:460px) {.head .meta {grid-template-columns:1fr;gap:4px}.meta dd {margin-bottom:10px}}

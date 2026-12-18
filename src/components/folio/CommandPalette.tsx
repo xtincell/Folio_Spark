@@ -96,8 +96,8 @@ export function CommandPalette() {
         group: p.groupSections,
         label:
           lang === "fr"
-            ? "La direction — Campagnes"
-            : "The direction — Campaigns",
+            ? "Projets sélectionnés"
+            : "Selected work",
         run: go("/#direction"),
       },
       {
@@ -317,7 +317,7 @@ export function CommandPalette() {
                 <kbd>↵</kbd>
                 {p.open}
               </span>
-              <span className={styles.footerBrand}>BRAND OS · XTINCELL</span>
+              <span className={styles.footerBrand}>XTINCELL</span>
             </div>
           </div>
         </div>

@@ -12,7 +12,7 @@ export function pageMeta(opts: {
   path: string;
   image?: string;
 }): Metadata {
-  const { title, description, path, image = '/portrait.jpg' } = opts;
+  const { title, description, path, image = '/studio/xtincell.jpg' } = opts;
   return {
     title,
     description,

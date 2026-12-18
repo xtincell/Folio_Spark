@@ -4,13 +4,13 @@
  */
 export const LOCAL_GALLERY_COVERS: Record<string, string> = {
   kmerotakufestival24: '/work/galerie-pixieset/01-kof-festival-2024.jpg',
-  shevolution: '/work/galerie-pixieset/02-shevolution-2025.jpg',
+  shevolution: '/gallery/covers/shevolution.jpg',
   lydol: '/work/galerie-pixieset/03-lydol-portrait.jpg',
-  h3riq: '/work/galerie-pixieset/04-h3riq-portrait.jpg',
-  afrobit: '/work/galerie-pixieset/05-afrobit-evenement.jpg',
+  h3riq: '/gallery/covers/h3riq.jpg',
+  afrobit: '/gallery/covers/afrobit.jpg',
   ammco: '/work/galerie-pixieset/06-ammco-corporate.jpg',
-  'roadtripnord-1': '/work/galerie-pixieset/07-roadtrip-nord.jpg',
-  mounpoubeyi: '/work/galerie-pixieset/08-mounpoubeyi-portrait.jpg',
+  'roadtripnord-1': '/gallery/covers/roadtripnord-1.jpg',
+  mounpoubeyi: '/gallery/covers/mounpoubeyi.jpg',
   'kmerotakufestival23': '/gallery/covers/kmerotakufestival23.webp',
   'kmerotakufestival22': '/gallery/covers/kmerotakufestival22.webp',
   'kmerotakufestival25': '/gallery/covers/kmerotakufestival25.webp',
