@@ -43,6 +43,7 @@ function dossier(
       note,
       simulated:
         id.startsWith('@') ||
+        id === '/shinkiro/visuels/abidjan.webp' ||
         id.startsWith('/studio/') ||
         id.startsWith('/folio-planches/') ||
         (slug === 'friesland-campina' && id === '13') ||
@@ -52,53 +53,103 @@ function dossier(
     })),
   };
 }
+export const shinkiroStudies = dossier(
+  'shinkiro',
+  'Shinkiro',
+  'atelier',
+  '#ffbc38',
+  ['Direction de la création · UPgraders', 'Creative direction · UPgraders'],
+  [
+    'Que doit savoir l’équipe avant de décliner une campagne ?',
+    'What does the team need to know before adapting a campaign?',
+  ],
+  [
+    [
+      'phase-method',
+      ['Le brief.', 'The brief.'],
+      [
+        'Je pars du diagnostic de marque mené avec la méthode ADVE. La Fusée en conserve la trace. Dans le brief, je précise ce qui permettra de juger la création.',
+        'I start with a brand assessment using the ADVE method. La Fusée keeps the findings. In the brief, I spell out how we’ll judge the work.',
+      ],
+    ],
+    [
+      'phase-company',
+      ['Les marchés.', 'The markets.'],
+      [
+        'Avec l’équipe d’UPgraders, je distingue ce qui doit rester commun à tous les pays et ce qui peut varier dans la langue, le produit, la marque ou les mentions légales.',
+        'With the UPgraders team, I define what stays the same across markets and where language, product, branding or legal copy can change.',
+      ],
+    ],
+    [
+      'phase-execution',
+      ['La production.', 'Production.'],
+      [
+        'Galahad coordonne les agents qui peuvent prendre en charge des recherches. Je garde la responsabilité de choisir la piste à produire et d’en expliquer les raisons à l’équipe.',
+        'Galahad coordinates agents that can take on research. I’m responsible for choosing the creative direction and explaining that choice to the team.',
+      ],
+    ],
+    [
+      'phase-tools',
+      ['La revue.', 'The review.'],
+      [
+        'Dans La Barre, je retrouve la version à examiner avec le brief et les retours du client. Si le prix change sur une seule affiche, je peux rattacher la correction à cette affiche.',
+        'In La Barre, I see the version under review alongside the brief and client feedback. If a price changes on a single poster, I can attach that correction to just that poster.',
+      ],
+    ],
+  ],
+  ['Étude de l’atelier', 'Workshop study'],
+);
+
 export const dossiers: Dossier[] = [
-  dossier(
-    'shinkiro',
-    'Shinkiro',
-    'atelier',
-    '#ffbc38',
-    ['Direction du programme · UPgraders', 'Programme lead · UPgraders'],
-    [
-      'Comment garder le fil d’une décision créative, du diagnostic au livrable ?',
-      'How can a creative decision survive the journey from diagnosis to delivery?',
-    ],
-    [
+  {
+    ...dossier(
+      'shinkiro',
+      'Shinkiro',
+      'atelier',
+      '#ff724e',
+      ['Direction de la création · UPgraders', 'Creative direction · UPgraders'],
       [
-        'phase-method',
-        ['La méthode.', 'The method.'],
-        [
-          'Une équipe peut répondre brillamment au mauvais problème. Avec ADVE, le travail commence par un diagnostic de marque. La Fusée en garde la trace pour que le brief explique le choix de direction.',
-          'A team can do brilliant work on the wrong problem. ADVE starts with a brand diagnosis. La Fusée keeps that record so the brief can explain the direction.',
-        ],
+        'Comment décliner une même idée dans trois pays ?',
+        'How do you adapt one idea for three markets?',
       ],
       [
-        'phase-company',
-        ['L’agence.', 'The agency.'],
         [
-          'Chez UPgraders, une recommandation doit pouvoir être défendue devant le client, puis confiée à une équipe. C’est là que se décident le périmètre, la responsabilité et le travail attendu.',
-          'At UPgraders, a recommendation needs to stand up in front of a client and then be handed over to a team. This is where scope, ownership and delivery are agreed.',
+          '/shinkiro/visuels/abidjan.webp',
+          ['Changer de moment.', 'A new occasion.'],
+          [
+            'Orvelle, marque fictive de notre démonstration, est associée au déjeuner. Le brief déplace la boisson vers le matin. À Abidjan, j’imagine cette première rencontre dans la rue.',
+            'Orvelle, the fictional brand in our demo, is a lunchtime drink. The brief moves it to the morning. In Abidjan, I picture that first encounter on the street.',
+          ],
+        ],
+        [
+          '/shinkiro/visuels/orvelle/kv-master.jpg',
+          ['Garder la lumière.', 'Keep the light.'],
+          [
+            'Le rayon oblique évoque une fenêtre au réveil. Avec la canette et le citron, il donne aux équipes un point de départ commun pour les affiches et les réseaux sociaux.',
+            'A shaft of light suggests a window at daybreak. Together with the can and lime, it gives the teams a common starting point for outdoor and social.',
+          ],
+        ],
+        [
+          'marches',
+          ['Revenir au brief.', 'Back to the brief.'],
+          [
+            'Au Ghana, seule la référence produit devait changer. L’équipe a aussi traduit le titre. Dans La Barre, je peux isoler cet écart et demander une décision.',
+            'Only the product line was meant to change in Ghana. The team translated the headline too. La Barre lets me flag that change for a decision.',
+          ],
+        ],
+        [
+          'bat',
+          ['Autoriser l’impression.', 'Sign off on print.'],
+          [
+            'Les deux affiches ont le même visuel. La Côte d’Ivoire a signé son bon à tirer. Le Sénégal doit encore signer le sien. Les deux dossiers restent distincts.',
+            'Both posters use the same artwork. Côte d’Ivoire has signed off on print. Senegal still needs to sign. The two approvals stay separate.',
+          ],
         ],
       ],
-      [
-        'phase-execution',
-        ['L’exécution.', 'Execution.'],
-        [
-          'Avec Galahad, la recherche, la coordination et le développement peuvent être confiés à des agents. Le choix de la piste à produire reste une décision de direction créative.',
-          'With Galahad, agents can take on research, coordination and development. Choosing which direction goes into production remains a creative decision.',
-        ],
-      ],
-      [
-        'phase-tools',
-        ['Les outils métier.', 'Creative tools.'],
-        [
-          'Argos rassemble les références. La Barre réunit la pièce à juger, le brief et les retours. La différence se joue dans ce qu’on demande à la personne devant l’écran. Cherche-t-elle une référence ou doit-elle signer un bon à tirer ?',
-          'Argos collects references. La Barre brings the asset, brief and feedback together. The difference lies in the decision facing the person at the screen. Are they looking for a reference or signing off on production?',
-        ],
-      ],
-    ],
-    ['Illustration du portail', 'Portal artwork'],
-  ),
+      ['Démonstration Orvelle', 'Orvelle demo'],
+    ),
+    coverLabel: ['Étude de l’atelier', 'Workshop study'],
+  },
   dossier(
     'neo-kinara',
     'NEO-KINARA',
@@ -406,16 +457,16 @@ export const dossiers: Dossier[] = [
         '@02',
         ['Décider dans le contexte.', 'Decide in context.'],
         [
-          'Dans le bureau, la pièce reste à côté du brief et des retours. Beignet Paradise, la marque d’exercice, permet de montrer cette revue sans exposer un échange client.',
-          'At the desk, the work sits next to its brief and feedback. Beignet Paradise is a practice brand used to show the review without exposing client conversations.',
+          'Dans le bureau, la pièce reste à côté du brief et des retours. Beignet Paradise, la marque fictive, permet de montrer cette revue sans exposer un échange client.',
+          'At the desk, the work sits next to its brief and feedback. Beignet Paradise is a fictional brand used to show the review without exposing client conversations.',
         ],
       ],
       [
         '@03',
         ['Changer d’échelle.', 'Zoom out.'],
         [
-          'Pour savoir ce qui reste à livrer, je reviens aux projets. La supervision et la revue ont chacune leur espace. Les échanges automatiques avec Radar et Argos restent à construire.',
-          'To see what remains to be delivered, I return to projects. Oversight and review have separate spaces. Automated exchanges with Radar and Argos still need to be built.',
+          'Je reviens à la liste des projets pour voir ce qui reste à livrer. J’ouvre ensuite le dossier concerné pour retrouver la pièce et son historique.',
+          'I return to the project list to see what’s left to deliver. From there I can open a project and find the asset and its history.',
         ],
       ],
     ],

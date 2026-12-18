@@ -22,50 +22,50 @@
         "en": "Shinkiro on a studio monitor. Presentation mockup."
       },
       "/work/cases/shinkiro/mobile.webp": {
-        "fr": "Accueil et recherche de composants sur mobile. Mise en situation.",
-        "en": "Home and component search on phones. Presentation mockup."
+        "fr": "Accueil et revue Orvelle sur mobile. Mise en situation.",
+        "en": "Homepage and Orvelle review on mobile. Presentation mockup."
       },
       "/work/cases/shinkiro/accueil.webp": {
-        "fr": "Accueil du portail UPgraders et parcours du brief en quatre étapes.",
-        "en": "UPgraders portal homepage and the four stages of a creative brief."
+        "fr": "Shinkiro, le programme de direction créative d’UPgraders.",
+        "en": "Shinkiro, the creative direction programme at UPgraders."
       },
       "/work/cases/shinkiro/suite.webp": {
-        "fr": "La suite. Recherche et filtres parmi les 17 composants.",
-        "en": "The suite. Search and filters for all 17 components."
+        "fr": "Index illustré des 17 composants de Shinkiro.",
+        "en": "An illustrated index of all 17 Shinkiro components."
       },
       "/work/cases/shinkiro/revue.webp": {
-        "fr": "Exercice de revue. Comparer les deux affiches de Shinkiro et trancher.",
-        "en": "Review exercise. Compare two Shinkiro posters and choose a direction."
+        "fr": "La Barre · Comparaison des deux versions du visuel Orvelle, marque fictive.",
+        "en": "La Barre · Comparing two versions of the key visual for Orvelle, a fictional brand."
       },
       "/work/cases/shinkiro/la-barre.webp": {
-        "fr": "Démonstration de La Barre avec la campagne fictive Orvelle.",
-        "en": "La Barre demonstration with the fictional Orvelle campaign."
+        "fr": "Capture de la vitrine de La Barre avec la campagne fictive Orvelle.",
+        "en": "Screenshot of the La Barre demo page for the fictional Orvelle campaign."
       },
       "/work/cases/shinkiro/catalogue.webp": {
-        "fr": "Le catalogue, ici pour déployer une campagne dans plusieurs pays.",
-        "en": "The catalogue, shown here for a campaign across several countries."
+        "fr": "Les sept offres d’UPgraders, du diagnostic à la transformation de l’agence.",
+        "en": "Seven UPgraders services, from an initial assessment to agency transformation."
       },
       "/work/cases/shinkiro/galahad.webp": {
-        "fr": "Galahad et les offres qui mobilisent ses agents.",
-        "en": "Galahad and the services that use its agents."
+        "fr": "Fiche de Galahad, le moteur qui coordonne les agents.",
+        "en": "Galahad, the engine that coordinates the agents."
       },
       "/work/cases/shinkiro/livraison.webp": {
-        "fr": "Les pièces à réunir selon le support et l’étape de validation.",
-        "en": "Required assets by format and approval stage."
+        "fr": "Les fichiers à livrer selon le format et l’étape de validation.",
+        "en": "Files required for each format and approval stage."
       }
     },
-    "name_fr": "Shinkiro — du brief au jugement créatif",
-    "name_en": "Shinkiro — from brief to creative judgement",
-    "role_fr": "J’ai dirigé Shinkiro chez UPgraders. Mon travail a consisté à relier la méthode ADVE, l’organisation de l’agence, les moyens de production et les outils des équipes créatives.",
-    "role_en": "I led Shinkiro at UPgraders. My job was to connect the ADVE method, the way the agency works, production resources and the tools used by creative teams.",
+    "name_fr": "Shinkiro — diriger la création du brief au bon à tirer",
+    "name_en": "Shinkiro — creative direction from brief to print approval",
+    "role_fr": "Chez UPgraders, j’ai dirigé Shinkiro à partir de ma pratique de directeur de la création. J’ai conçu La Barre pour que l’équipe retrouve ce que j’ai validé, sur quelle version et pourquoi.",
+    "role_en": "I led Shinkiro at UPgraders, drawing on my work as a creative director. I designed La Barre so the team could see what I approved, which version I reviewed and why.",
     "client_fr": "UPgraders",
     "client_en": "UPgraders",
-    "context_fr": "Quand un brief passe de la stratégie à la création puis à la production, une question revient. Pourquoi a-t-on retenu cette piste ? Shinkiro part de ce moment fragile, où l’intention d’une marque risque de se perdre entre deux personnes, deux versions ou deux logiciels.",
-    "context_en": "When a brief moves from strategy to creative work and production, one question keeps coming up. Why did we choose this direction? Shinkiro starts at that handover, where brand intent can get lost between people, versions or software.",
-    "process_fr": "Dans La Barre, la personne qui tranche a la création, le brief et les retours sous les yeux. Le portail permet d’essayer ce geste sur deux affiches. L’une montre le robot seul, l’autre montre aussi son concepteur. Laquelle respecte le brief ?",
-    "process_en": "La Barre brings the artwork, brief and feedback together for the person making the decision. Try it on the portal with two posters. One shows the robot alone. The other includes its designer. Which one meets the brief?",
-    "result_fr": "Le portail réunit 17 composants. Depuis le 12 novembre 2026, Radar lit les décisions dans La Barre. À la clôture du programme, le 18 novembre, la reprise automatique du bilan dans le brief suivant restait à construire.",
-    "result_en": "The portal maps 17 components. Radar started reading decisions from La Barre on 12 November 2026. When the programme closed on 18 November, the next brief still needed a way to bring in the previous review automatically.",
+    "context_fr": "Dans la démo, la marque fictive Orvelle lance une eau pétillante au citron vert dans trois pays. Le visuel principal est validé. Le Sénégal exige une mention sur l’affiche. Au Ghana, le titre a été traduit. Qui peut dire à l’imprimeur quelle affiche est prête ?",
+    "context_en": "In the demo, Orvelle, a fictional brand, is launching a lime-flavoured sparkling water in three countries. The key visual is approved. Senegal requires a legal notice. In Ghana, the headline has been translated. Who can tell the printer which poster is ready?",
+    "process_fr": "J’ai séparé le choix de la piste, la revue du visuel et le bon à tirer. Dans la démo Orvelle, l’affiche ivoirienne porte la signature du client. Celle du Sénégal attend encore la sienne.",
+    "process_en": "I treated concept selection, artwork review and print approval as separate decisions. In the Orvelle demo, the client has signed off on the poster for Côte d’Ivoire. The Senegal version still needs a signature.",
+    "result_fr": "Shinkiro réunit 17 composants. La Barre conserve le motif de chaque décision avec la version concernée. La Fusée peut ensuite recueillir le bilan de campagne. À la clôture du programme, le 18 novembre 2026, son intégration au brief suivant restait manuelle.",
+    "result_en": "Shinkiro brings together 17 components. La Barre keeps each decision and its rationale with the version under review. La Fusée can then receive the campaign report. When the programme closed on 18 November 2026, carrying that report into the next brief was still a manual step.",
     "proofs": [
       {
         "url": "https://xtincell.powerupgraders.com/shinkiro/index.html",
@@ -167,8 +167,8 @@
     "role_en": "Product conception, UX/UI direction and AI-assisted development. Defining professional workflows and La Barre’s role within Shinkiro, the UPgraders programme.",
     "process_fr": "Audit du parcours et du code, puis séparation de deux activités : examiner une création et traiter les engagements. Le Bureau réunit la pièce, sa version, son responsable et le brief. Les retours client restent individuels, avec les seuls livrables concernés. Recherche de projets, états vides, clavier et mise en page mobile complètent le parcours.",
     "process_en": "A review of the interface and code separated two activities: examining creative work and managing commitments. The workspace brings together the asset, version, owner and brief. Client feedback stays individual, showing only affected deliverables. Project search, empty states, keyboard access and mobile layouts complete the flow.",
-    "result_fr": "Une refonte implémentée, avec une revue par pièce et une navigation projet simplifiée. Shinkiro documente le passage du cadrage ADVE au jugement créatif, puis à l’exécution. Les échanges automatiques avec Radar et Argos restent à construire. Les captures viennent de l’outil en service : la galerie des campagnes, le bureau de revue (sur Beignet Paradise, la marque d’exercice) et la liste des projets. Aucun gain de productivité n’est revendiqué sans étude d’usage.",
-    "result_en": "An implemented redesign with asset-by-asset review and simpler project navigation. Shinkiro documents the path from ADVE framing to creative judgement and execution. Automated exchanges with Radar and Argos remain to be built. The screenshots come from the tool in use: the campaign gallery, the review desk (on Beignet Paradise, the practice brand) and the project list. No productivity gain is claimed without a user study.",
+    "result_fr": "Le Bureau permet de revoir chaque pièce avec son brief. Les captures montrent la galerie, la revue d’un visuel pour la marque fictive Beignet Paradise et la liste des projets. En production, Radar a pu consulter le registre de La Barre le 12 novembre 2026. Il ne contenait encore aucune décision.",
+    "result_en": "The review desk pairs each asset with its brief. The screenshots show the campaign gallery, a review for the fictional brand Beignet Paradise and the project list. Radar first read the La Barre decision log in production on 12 November 2026. The log was still empty.",
     "proofs": [
       {
         "label": {

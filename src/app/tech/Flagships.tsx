@@ -4,10 +4,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useLang } from '@/lib/i18n';
 import { Arrow } from '@/components/studio/Studio';
-import { findDossier } from '@/components/studio/dossiers';
+import { findDossier, shinkiroStudies as shinkiro } from '@/components/studio/dossiers';
 import s from '@/styles/tech.module.css';
 
-const shinkiro = findDossier('shinkiro')!;
 const kinara = findDossier('neo-kinara')!;
 const links = [
   ['#lafusee', 'La Fusée'],
@@ -50,7 +49,7 @@ export function Flagships() {
               />
             </div>
             <div className={s.legend}>
-              <span>{i ? 'Shinkiro · The workshop' : 'Shinkiro · L’atelier'}</span>
+              <span>{i ? 'Shinkiro · Early studies' : 'Shinkiro · Recherches initiales'}</span>
               <div>
                 {[-1, 1].map((n) => (
                   <button

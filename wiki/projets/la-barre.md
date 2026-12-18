@@ -47,7 +47,7 @@ Audit du parcours et du code, puis séparation de deux activités : examiner une
 
 ## Résultat
 
-Une refonte implémentée, avec une revue par pièce et une navigation projet simplifiée. Shinkiro documente le passage du cadrage ADVE au jugement créatif, puis à l’exécution. Les échanges automatiques avec Radar et Argos restent à construire. Le schéma de présentation illustre le fonctionnement du produit ; aucun gain de productivité n’est revendiqué sans étude d’usage.
+Le Bureau permet de revoir chaque pièce avec son brief. Les captures montrent la galerie, la revue d’un visuel pour la marque fictive Beignet Paradise et la liste des projets. En production, Radar a pu consulter le registre de La Barre le 12 novembre 2026. Il ne contenait encore aucune décision.
 
 ## Preuves et médias
 

@@ -16,31 +16,34 @@ export const SELECTED_PROJECTS: ProjectReading[] = [
   {
     slug: 'shinkiro',
     reason: {
-      fr: 'Relier les décisions de toute une agence à l’intention de départ.',
-      en: 'Connecting decisions across an agency to the original intent.',
+      fr: 'Garder la trace de chaque choix créatif jusqu’à l’impression.',
+      en: 'Tracing creative decisions all the way to print.',
     },
-    title: { fr: 'Qu’est-ce que je valide, au juste ?', en: 'What exactly am I approving?' },
+    title: {
+      fr: 'À trois mètres, lit-on la marque ?',
+      en: 'Can you read the brand from three metres away?',
+    },
     challenge: {
-      fr: 'Un client fait deux remarques sur la même affiche. La première concerne le visuel de toute la campagne. La seconde, un prix sur une seule déclinaison. Si on les range dans une liste de corrections, comment savoir quelles pièces reprendre ?',
-      en: 'A client makes two comments on one poster. The first concerns the image used across the campaign. The second is about a price on one version. In a list of corrections, how do you tell which assets need reworking?',
+      fr: 'Avec « Le premier zeste du jour », Orvelle veut installer sa boisson au petit déjeuner. La lumière du matin donne le ton, mais sur la première version, le nom sur la canette se perd dans l’ombre.',
+      en: 'With “First zest of the day”, Orvelle wants a place at the breakfast table. The morning light sets the mood, but in the first version the brand name on the can disappears into shadow.',
     },
     choice: {
-      fr: 'Dans La Barre, j’ai choisi de garder les mots du client et de rattacher chaque remarque aux pièces concernées. Au moment de trancher, j’ai la version sous les yeux, le brief à droite et un nom en face du projet.',
-      en: 'In La Barre I kept the client’s exact words and tied each comment to the affected assets. When it’s time to decide, the version is in front of me, the brief is on the right and the person responsible is identified.',
+      fr: 'J’ai voulu que le motif de la correction reste visible dans La Barre. Ici, le brief exige que la marque se lise à trois mètres. La V1 revient en création. Sur la V2, la lumière et la mise au point rendent le nom lisible.',
+      en: 'I wanted La Barre to keep the reason for each change in view. Here the brief says the brand must be legible from three metres away. V1 goes back to the studio. In V2, the lighting and focus make the name clear.',
     },
     evidence: [
       {
-        src: '/work/cases/shinkiro/revue.webp',
+        src: '/shinkiro/visuels/orvelle/kv-master-v1.jpg',
         caption: {
-          fr: 'Portail Shinkiro · Revue de deux versions d’une affiche dans l’exercice La Barre.',
-          en: 'Shinkiro portal · Reviewing two versions of a poster in the La Barre exercise.',
+          fr: 'V1 · Le citron se détache sur le fond bleu. La marque reste dans l’ombre.',
+          en: 'V1 · The lime stands out against the blue backdrop. The brand is lost in shadow.',
         },
       },
       {
-        src: '/work/cases/la-barre/02.webp',
+        src: '/shinkiro/visuels/orvelle/kv-master.jpg',
         caption: {
-          fr: 'La Barre · Revue de la piste « Le produit roi » pour Beignet Paradise.',
-          en: 'La Barre · Reviewing the “Le produit roi” direction for Beignet Paradise.',
+          fr: 'V2 · Le regard revient à la canette. Ce visuel devient la référence des trois marchés.',
+          en: 'V2 · The eye returns to the can. This becomes the master artwork for all three markets.',
         },
       },
     ],

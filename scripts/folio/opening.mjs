@@ -79,8 +79,8 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
     const sh = slug === 'shinkiro',
       n = index + 2;
     const project = projects.find((item) => item.slug === slug);
-    const color = sh ? '#130f1b' : '#241c25',
-      gold = sh ? '#ffbf4c' : '#ffca86';
+    const color = sh ? '#171713' : '#241c25',
+      gold = sh ? '#ff7658' : '#ffca86';
     const title = sh ? 'Shinkiro' : 'NEO-KINARA';
     const folder = sh ? 'work/cases/shinkiro/' : 'medias-wiki/projets/neo-kinara/';
     page(title, color);
@@ -95,7 +95,7 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
     label(project.year, 470, 28, 95, paper, { align: 'right' });
     serif(title, m, 44, inner, 64);
     serif(
-      sh ? 'Du diagnostic de marque à la décision créative' : 'Le Tambour des Égun',
+      sh ? 'Diriger une campagne de Douala à Dakar' : 'Le Tambour des Égun',
       m,
       124,
       inner,
@@ -103,15 +103,15 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
       gold,
     );
     if (sh) {
-      await image(folder + 'atelier.webp', m, 173, 360, 240);
-      await image(folder + 'phase-company.webp', m + 366, 173, inner - 366, 240);
+      await image(folder + 'atelier.webp', m, 173, 334, 240);
+      await image('shinkiro/visuels/eclate.webp', m + 340, 173, inner - 340, 240);
     } else {
       await image(folder + '03.webp', m, 173, inner * 0.53, 240);
       await image(folder + '05.webp', m + inner * 0.53 + 5, 173, inner * 0.47 - 5, 240);
     }
     text(
       sh
-        ? 'L’atelier de Shinkiro. Du dessin d’une pièce à l’assemblage du robot, chaque décision engage l’équipe.'
+        ? 'À la planche à dessin et dans l’index des outils, le robot représente les pièces de Shinkiro.'
         : 'Recherches de personnages. La ville de NEO-KINARA, entre magie ancestrale et néons.',
       m,
       422,
@@ -123,11 +123,11 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
       ? [
           [
             'LE BRIEF',
-            'Quand une campagne change de mains, que reste-t-il de l’intention de départ ? Chez UPgraders, j’ai dirigé Shinkiro pour relier la stratégie, le travail de l’agence, la production et les outils de création.',
+            'Comment garder le cap quand une campagne change de pays et d’équipe ? J’ai réuni la stratégie de marque, les agents de production et les outils de revue d’UPgraders dans un même atelier.',
           ],
           [
             'LA DÉCISION',
-            'La Fusée conserve le diagnostic de marque. Dans La Barre, on examine une version précise avec son brief et les retours du client. Chaque remarque reste attachée aux pièces qu’elle concerne.',
+            'Dans la démo Orvelle, la marque doit se lire à trois mètres. La première version échoue. La Barre garde le motif du refus avec le visuel, puis distingue la correction du bon à tirer de chaque pays.',
           ],
         ]
       : [
@@ -155,7 +155,7 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
     }
     text(
       sh
-        ? 'Le portail sur ordinateur et sur mobile. Mises en situation à partir des captures d’écran.'
+        ? 'Accueil et revue de la campagne fictive Orvelle. Mises en situation à partir des captures du portail.'
         : 'Concept d’interface et référence de travail pour la narration, le modèle Save the Cat.',
       m,
       728,
@@ -169,6 +169,15 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
       underline: true,
       link: url('/work/' + slug),
     });
+    if (sh) {
+      text('Comparer les versions dans La Barre', 302, 755, 263, 11, {
+        color: paper,
+        font: 'Helvetica-Bold',
+        align: 'right',
+        underline: true,
+        link: url('/shinkiro/la-barre.html'),
+      });
+    }
     foot(n);
   }
 }

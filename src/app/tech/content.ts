@@ -86,8 +86,8 @@ const DECISIONS: Decision[] = [
       en: 'What still needs to work together?',
     },
     d: {
-      fr: 'Une fois la marque reliée, La Barre reprend son contexte dans le brief. À la clôture de Shinkiro, il restait à transmettre automatiquement les décisions à Radar et à intégrer le bilan au brief suivant.',
-      en: 'Once a brand is linked, La Barre imports its context into the brief. When Shinkiro closed, two tasks remained unfinished. Decisions still had to reach Radar automatically, and the review had to feed into the next brief.',
+      fr: 'La Barre reprend le contexte de la marque dans le brief. Radar a consulté le registre des décisions en production alors qu’il était encore vide. À la clôture de Shinkiro, il restait à intégrer automatiquement le bilan de campagne au brief suivant.',
+      en: 'La Barre brings the brand context into the brief. Radar first read the decision log in production while it was still empty. When Shinkiro closed, the team still needed to automate the transfer of campaign reviews into the next brief.',
     },
   },
 ];
