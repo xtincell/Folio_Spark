@@ -4,7 +4,7 @@
 
 **Avancement** : 110/548 fiches au niveau « standard » ou « complet » (20 %).
 
-- [À vérifier](#à-vérifier) (51) · [Absents du folio](#absents-du-folio) (304) · [Sans page dédiée](#sans-page-dédiée) (17) · [Sans date](#sans-date) (64) · [Ébauches](#ébauches) (387)
+- [À vérifier](#à-vérifier) (51) · [Absents du folio](#absents-du-folio) (302) · [Sans page dédiée](#sans-page-dédiée) (17) · [Sans date](#sans-date) (64) · [Ébauches](#ébauches) (387)
 
 ## À vérifier
 
@@ -122,7 +122,7 @@ Contradictions entre sources ou hypothèses de rattachement. Une fois tranché :
 
 Projets historisés ici mais sans page sur le site. Le folio doit à terme montrer l’intégralité des travaux : chaque ligne est une page `/work/…` à créer (ou un `masque_folio: true` assumé).
 
-### Stratégie (22)
+### Stratégie (21)
 
 - [Argos Studio](projets/argos-studio.md) — 2026–…
 - [DataCollector](projets/datacollector.md) — 2026–…
@@ -130,7 +130,6 @@ Projets historisés ici mais sans page sur le site. Le folio doit à terme montr
 - [Indice de maturité créative ADVE](projets/indice-maturite.md) — 2026–…
 - [La Fusée — Blueprint](projets/la-fusee-blueprint.md) — 2026–…
 - [Market Expansion System](projets/market-expansion-system.md) — 2026–…
-- [Shinkiro](projets/shinkiro.md) — 2026–…
 - [La Fusée — Creative Industry OS](projets/la-fusee.md) — 2025–…
 - [Geek de brousse (podcast, tests)](projets/podcast-geek-de-brousse.md) — 2024
 - [Créapreneur (podcast)](projets/creapreneur-podcast.md) — 2018–2021
@@ -147,14 +146,13 @@ Projets historisés ici mais sans page sur le site. Le folio doit à terme montr
 - [Tu tires je tiens](projets/tu-tires-je-tiens.md)
 - [Whatever Maid Café et lectures](projets/whatever-maid-cafe.md)
 
-### Direction créative & artistique (42)
+### Direction créative & artistique (41)
 
 - [15B Stories](projets/15b-stories.md) — 2026–…
 - [An Atlas of Recorded Sound](projets/atlas-of-recorded-sound.md) — 2026–…
 - [Cosmic Machine](projets/cosmic-machine.md) — 2026–…
 - [Forgemonde](projets/forgemonde.md) — 2026
 - [Moteurs de character design (LSI-CD, Character Engine)](projets/moteur-charadesign.md) — 2026–…
-- [NEO-KINARA : Le Tambour des Egun](projets/neo-kinara.md) — 2026–…
 - [Captain Lion](projets/captain-lion.md) — 2025
 - [Darkroom](projets/darkroom.md) — 2025
 - [The Burger Bar — travaux](projets/the-burger-bar-travaux.md) — 2025

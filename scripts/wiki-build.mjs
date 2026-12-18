@@ -179,7 +179,12 @@ function ownImages(a) {
   if (imageCache.has(a.key)) return imageCache.get(a.key);
   const d = a.data; const out = []; const seen = new Set();
   const push = (img) => { if (img && !seen.has(img.src)) { seen.add(img.src); out.push(img); } };
-  for (const f of listImages(`public/medias-wiki/${a.key}`)) push(fileImg(f, titleOf(a)));
+  // Une sélection éditoriale remplace la collecte automatique du dossier d’archives.
+  const images = d.selection_images ?? listImages(`public/medias-wiki/${a.key}`);
+  for (const f of images) {
+    if (!IMG_EXT.test(f) || !fs.existsSync(path.join(ROOT, f))) throw new Error(`${a.key} : image absente ou invalide (${f})`);
+    push(fileImg(f, titleOf(a)));
+  }
   if (d.image) push(/^https?:/.test(d.image) ? { src: d.image, alt: titleOf(a) } : fileImg(d.image, titleOf(a)));
   if (d.couverture) push({ src: d.couverture, alt: `${titleOf(a)} — couverture` });
   for (const dir of asArr(d.medias)) for (const f of listImages(dir).slice(0, 12)) push(fileImg(f, titleOf(a)));

@@ -1,5 +1,27 @@
 [
   {
+    "slug": "shinkiro",
+    "hero": "/work/cases/shinkiro/portail-index.webp",
+    "gallery": [
+      "/work/cases/shinkiro/portail-suite.webp",
+      "/work/cases/shinkiro/portail-la-barre.webp",
+      "/work/cases/shinkiro/la-barre.webp",
+      "/work/cases/shinkiro/argos.webp",
+      "/work/cases/shinkiro/method.webp",
+      "/work/cases/shinkiro/company.webp",
+      "/work/cases/shinkiro/execution.webp",
+      "/work/cases/shinkiro/tools.webp"
+    ]
+  },
+  {
+    "slug": "neo-kinara",
+    "hero": "/medias-wiki/projets/neo-kinara/06.webp",
+    "gallery": [
+      "/medias-wiki/projets/neo-kinara/03.webp",
+      "/medias-wiki/projets/neo-kinara/05.webp"
+    ]
+  },
+  {
     "slug": "la-barre",
     "hero": "/work/cases/la-barre/hero.webp",
     "gallery": [

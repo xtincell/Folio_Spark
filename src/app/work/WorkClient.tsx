@@ -93,8 +93,8 @@ export function WorkClient({
         <div className={s.pageIntro}>
           <p>
             {L(
-              'Du panneau dans la rue à la carte à jouer, onze projets racontés à travers les décisions que j’ai prises avec mes équipes.',
-              'From street billboards to playing cards, eleven projects told through the decisions I made with my teams.',
+              'De Shinkiro au monde de NEO-KINARA, treize projets racontés à travers les décisions qui les ont façonnés.',
+              'From Shinkiro to the world of NEO-KINARA, thirteen projects told through the decisions that shaped them.',
             )}
           </p>
           <div className={s.downloads}>
@@ -125,7 +125,7 @@ export function WorkClient({
       </nav>
       {view === 'selection' ? (
         <section className={e.selection} aria-label={L('La sélection', 'Selected work')}>
-          <h2 className={s.srOnly}>{L('Onze projets choisis', 'Eleven selected projects')}</h2>
+          <h2 className={s.srOnly}>{L('Treize projets choisis', 'Thirteen selected projects')}</h2>
           <div className={e.selectionGrid}>
             {selected.map(({ project, reading }, i) => (
               <article key={project.slug}>
@@ -133,6 +133,9 @@ export function WorkClient({
                   <div className={e.print}>
                     <Image
                       src={reading.cover}
+                      style={
+                        project.slug === 'neo-kinara' ? { objectPosition: '50% 27%' } : undefined
+                      }
                       unoptimized
                       width={1440}
                       height={1080}
@@ -140,7 +143,7 @@ export function WorkClient({
                       alt={pick(project.name, lang)}
                       priority={i === 0}
                     />
-                    <span>{L('Mise en situation', 'Presentation mockup')}</span>
+                    <span>{reading.coverLabel[lang === 'fr' ? 0 : 1]}</span>
                   </div>
                   <div>
                     <small>

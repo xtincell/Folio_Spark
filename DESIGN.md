@@ -29,11 +29,17 @@ Les polices sont locales. La typographie manuscrite du nom est une composition e
 
 La page d’accueil présente six études à travers trois chapitres. Chaque carrousel doit garder ses textes FR et EN, son crédit et son lien vers le dossier complet. Les légendes des simulations doivent rester visibles. Le travail de Brand Manager et les créations retail de 2025 chez Motion19 restent distincts.
 
-La pellicule de couverture alterne le portrait et sept projets. La sélection manuelle suspend la lecture, tout comme l’ouverture du film. La préférence de mouvement réduit laisse les commandes disponibles. La table de jeu à la fin de « La fabrique » met en main trois cartes du dossier Puissance Lactée.
+La pellicule de couverture alterne le portrait et neuf projets. La sélection manuelle suspend la lecture, tout comme l’ouverture du film. La préférence de mouvement réduit laisse les commandes disponibles. La table de jeu à la fin de « La fabrique » met en main trois cartes du dossier Puissance Lactée.
 
-Dans `/work`, la sélection réunit onze études. L’index conserve les 39 projets publics. Les informations métier viennent de `cases.ts`. Les choix de création documentés par des pièces sont dans `project-editorial.ts`. Le rôle vient de la fiche ou, pour les fiches courtes, de la discipline renseignée.
+Dans `/work`, la sélection réunit treize études. L’index conserve les 41 projets publics. Les informations métier viennent de `cases.ts`. Les choix de création documentés par des pièces sont dans `project-editorial.ts`. Le rôle vient de la fiche ou, pour les fiches courtes, de la discipline renseignée.
 
-Chaque étude débute par une mise en situation, puis montre l’original, les crédits, une question de création et les étapes commentées. `src/components/studio/dossiers.ts` associe chacune des 36 étapes à un fichier, à ses deux légendes et à son statut. Les commentaires portent sur le travail visible. Aucun résultat commercial ne peut être déduit d’une simulation.
+Chaque étude identifie son visuel de couverture et présente le rôle, une question de création et les étapes commentées. `src/components/studio/dossiers.ts` associe chacune des 43 étapes à un fichier, à ses deux légendes et à son statut. Les commentaires portent sur le travail visible. Aucun résultat commercial ne peut être déduit d’une simulation.
+
+## Outils et expériences
+
+Shinkiro et NEO-KINARA ouvrent la sélection et figurent dans « La fabrique ». Leurs dossiers sont propres au web. Les gravures et captures de Shinkiro viennent du [portail UPgraders](https://github.com/xtincell/shinkiro/tree/e96df63). Les portraits et la maquette de NEO-KINARA sont des recherches visuelles du fonds du projet. Le mini-jeu de l’ordinateur est indépendant de NEO-KINARA.
+
+Les neuf autres fiches de `/tech` et leurs légendes se trouvent dans `src/app/tech/content.ts`. Les cinq galeries distinguent les versions d’un produit. Les quatre illustrations et l’ordinateur créés avec ImageGen sont sur fond transparent dans `public/tech`.
 
 ## Mises en situation
 

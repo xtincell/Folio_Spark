@@ -345,12 +345,12 @@ La ligne de temps du travail d’Alexandre « Xtincell » Djengue, de la formati
 - [Matanga Agency — Casting & marque](projets/matanga-agency.md) — 2026 · MATANGA Agency · Direction créative & artistique
 - [Moteurs de character design (LSI-CD, Character Engine)](projets/moteur-charadesign.md) — 2026–… · perso · Direction créative & artistique · _hors folio_
 - [Musina 9 — Festival](projets/musina-festival.md) — 2026 · Festival Musina · Direction créative & artistique
-- [NEO-KINARA : Le Tambour des Egun](projets/neo-kinara.md) — 2026–… · perso · Direction créative & artistique · _hors folio_
+- [NEO-KINARA : Le Tambour des Egun](projets/neo-kinara.md) — 2026–… · perso · Direction créative & artistique
 - [NSIA Tontines & Voyages — campagnes 2026](projets/nsia.md) — 2026 · NSIA Assurances · Direction créative & artistique
 - [Perso — Carnet d'art personnel](projets/perso-sketchbook.md) — 2026 · perso · Direction créative & artistique · _hors folio_
 - [Radar](projets/radar.md) — 2026–… · perso · Exécution · _hors folio_
 - [Robuste — Packaging aliments](projets/robuste-packaging.md) — 2026 · Groupe Cadyst · Exécution
-- [Shinkiro](projets/shinkiro.md) — 2026–… · UPgraders · Stratégie · _hors folio_
+- [Shinkiro](projets/shinkiro.md) — 2026 · UPgraders · Stratégie
 - [Spawt — La carte du bon goût](projets/spawt.md) — 2026 · Spawt · Direction créative & artistique
 - [Stoneshed Asset Management — travaux](projets/stoneshed-asset-management-travaux.md) — 2026 · Stoneshed Asset Management · Exécution · _hors folio_
 - [Stylisme — Mode africaine](projets/stylisme.md) — 2026 · perso · Direction créative & artistique

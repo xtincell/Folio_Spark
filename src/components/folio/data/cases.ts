@@ -52,6 +52,53 @@ export const HAT_CODE: Record<CaseHat, string> = {
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
+    slug: "shinkiro",
+    kind: "case",
+    name: { fr: "Shinkiro — du brief au jugement créatif", en: "Shinkiro — from brief to creative judgement" },
+    client: { fr: "UPgraders", en: "UPgraders" },
+    year: "2026",
+    hat: "strategy",
+    tags: ["Direction de la création","ADVE","UPgraders","Creative operations","La Barre","Galahad","La Fusée"],
+    hero: "/work/cases/shinkiro/portail-index.webp",
+    heroAlt: {"fr":"Accueil du portail Shinkiro, UPgraders.","en":"Shinkiro portal home, UPgraders."},
+    context: { fr: "Quand un brief passe de la stratégie à la création puis à la production, une question revient. Pourquoi a-t-on retenu cette piste ? Shinkiro part de ce moment fragile, où l’intention d’une marque risque de se perdre entre deux personnes, deux versions ou deux logiciels.", en: "When a brief moves from strategy to creative work and production, one question keeps coming up. Why did we choose this direction? Shinkiro starts at that handover, where brand intent can get lost between people, versions or software." },
+    role: { fr: "J’ai dirigé Shinkiro chez UPgraders. Mon travail a consisté à relier la méthode ADVE, l’organisation de l’agence, les moyens de production et les outils des équipes créatives.", en: "I led Shinkiro at UPgraders. My job was to connect the ADVE method, the way the agency works, production resources and the tools used by creative teams." },
+    process: { fr: "J’ai pris la revue d’une création comme point de passage. La Fusée fournit le contexte de marque. La Barre place la proposition devant la personne qui doit trancher, avec le brief et les retours. Une décision peut alors être formulée pour la production. Radar sert au suivi des tâches. Argos conserve les références qui pourront nourrir le prochain projet.", en: "I used creative review as the meeting point. La Fusée provides the brand context. La Barre puts the proposal, brief and feedback in front of the decision maker. The production team can then act on a clear decision. Radar tracks tasks. Argos keeps references for the next project." },
+    result: { fr: "Le portail rassemble 17 composants et précise ce que chacun prend en charge. Dans La Barre, une fois la marque reliée, le brief reprend son contexte et distingue les éléments à confirmer. Le programme a été clos le 18 novembre 2026. La transmission des décisions à Radar et la reprise automatique du bilan dans le brief suivant restaient à construire.", en: "The portal maps 17 components and their responsibilities. Once a brand is linked, La Barre brings its context into the brief and flags what still needs confirmation. The programme closed on 18 November 2026. Automatic transfer of decisions to Radar and reuse of the previous review in the next brief remained unfinished." },
+    proofs: [{"url":"https://github.com/xtincell/shinkiro","host":"GitHub","label":{"fr":"Le programme Shinkiro","en":"The Shinkiro programme"}},{"url":"https://github.com/xtincell/shinkiro/blob/main/docs/LA-BARRE.md","host":"GitHub","label":{"fr":"La Barre dans Shinkiro","en":"La Barre in Shinkiro"}}],
+    gallery: [
+    { src: "/work/cases/shinkiro/portail-suite.webp", alt: {"fr":"Les composants du programme, leur rôle et leur état.","en":"Programme components, roles and status."}, span: 'full' as const },
+    { src: "/work/cases/shinkiro/portail-la-barre.webp", alt: {"fr":"Les quatre responsabilités autour de la revue créative.","en":"Four responsibilities in the creative review process."} },
+    { src: "/work/cases/shinkiro/la-barre.webp", alt: {"fr":"Démonstration de La Barre avec une campagne fictive.","en":"La Barre demonstration using a fictional campaign."} },
+    { src: "/work/cases/shinkiro/argos.webp", alt: {"fr":"Argos Studio, bibliothèque de campagnes.","en":"Argos Studio, a library of campaigns."} },
+    { src: "/work/cases/shinkiro/method.webp", alt: {"fr":"La méthode, illustration du portail.","en":"Method, portal illustration."} },
+    { src: "/work/cases/shinkiro/company.webp", alt: {"fr":"L’entreprise, illustration du portail.","en":"Company, portal illustration."} },
+    { src: "/work/cases/shinkiro/execution.webp", alt: {"fr":"L’exécution, illustration du portail.","en":"Execution, portal illustration."} },
+    { src: "/work/cases/shinkiro/tools.webp", alt: {"fr":"Les outils métier, illustration du portail.","en":"Creative tools, portal illustration."} },
+    ],
+
+  },
+  {
+    slug: "neo-kinara",
+    kind: "case",
+    name: { fr: "NEO-KINARA — Le Tambour des Égun", en: "NEO-KINARA — Le Tambour des Égun" },
+    client: { fr: "Projet personnel", en: "Personal project" },
+    year: "2026",
+    hat: "art",
+    tags: ["Jeu de rôle","Afrofuturisme","Narrative design","Direction artistique","Python","Kinara"],
+    hero: "/medias-wiki/projets/neo-kinara/06.webp",
+    heroAlt: {"fr":"Concept d’interface du jeu, acte I.","en":"Game interface concept, act I."},
+    context: { fr: "À NEO-KINARA, la magie ancestrale d’Afrique centrale côtoie les néons d’une mégalopole. Je voulais qu’une parole donnée ou la mémoire d’une injustice puisse changer le cours d’une partie. On peut traverser le récit sans être obligé de se battre.", en: "In NEO-KINARA, ancestral magic from Central Africa meets the neon of a megacity. I wanted a promise or the memory of an injustice to change the course of a game. A player can finish the story without being forced into combat." },
+    role: { fr: "Direction créative et artistique de ce jeu de rôle personnel. J’ai construit l’univers, ses règles de narration et la façon dont le joueur dialogue avec le griot.", en: "Creative and art direction for this personal role-playing game. I developed the world, the narrative rules and the way the player interacts with the griot." },
+    process: { fr: "Le joueur écrit son action librement. Un griot, maître du jeu animé par un modèle de langage, interprète ce geste. Le récit avance en quinze battements. Quand l’issue est incertaine, le système Ngoma oppose deux dés à douze faces, les Ancêtres et le Tumulte.", en: "The player writes an action in their own words. A griot, the game master powered by a language model, interprets the action. The story unfolds in fifteen beats. When the outcome is uncertain, the Ngoma system pits two twelve-sided dice against each other, the Ancestors and the Tumult." },
+    result: { fr: "Une version jouable en terminal et dans le navigateur partage le même moteur narratif. Le griot conserve la mémoire des choix. Quatre voix intérieures, ubuntu, sankofa, nommo et maat, orientent le dénouement. Les planches présentées ici sont des recherches visuelles et des concepts d’interface.", en: "The terminal and browser versions share a playable narrative engine. The griot remembers choices. Four inner voices, ubuntu, sankofa, nommo and maat, shape the ending. The artwork shown here consists of visual studies and interface concepts." },
+    gallery: [
+    { src: "/medias-wiki/projets/neo-kinara/03.webp", alt: {"fr":"Étude de personnage, capuche blanche et parures dorées.","en":"Character study with a white hood and gold details."}, span: 'full' as const },
+    { src: "/medias-wiki/projets/neo-kinara/05.webp", alt: {"fr":"Étude de silhouette dans la rue, entre néons et étoffes.","en":"Silhouette study in the street, between neon and fabric."} },
+    ],
+
+  },
+  {
     slug: "la-barre",
     kind: "case",
     name: { fr: "La Barre — concevoir le poste de travail du DC", en: "La Barre — designing the creative director’s workspace" },

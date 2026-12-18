@@ -86,7 +86,7 @@ export function CaseStudyClient({
   ];
   if (book) {
     const scenes = [
-      { src: book.cover, alt: book.name + ' · ' + L('Simulation', 'Mockup') },
+      { src: book.cover, alt: book.name + ' · ' + book.coverLabel[lang === 'fr' ? 0 : 1] },
       ...book.frames.map((f) => ({
         src: f.src,
         alt: f.title[lang === 'fr' ? 0 : 1] + (f.simulated ? L(' · Simulation', ' · Mockup') : ''),

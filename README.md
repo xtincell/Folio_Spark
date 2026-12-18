@@ -33,12 +33,12 @@ Pour actualiser une fiche, vérifier d’abord les masters de campagne ou la ver
 
 | Route | Description |
 | --- | --- |
-| `/` | Portrait animé, trois chapitres, six études de cas, cartes à jouer, carnet, profil, showreel et publications |
-| `/work` | Onze études en images et index filtrable des 39 projets |
+| `/` | Portrait animé, trois chapitres, six études de cas, Shinkiro et NEO-KINARA, cartes à jouer, carnet, profil, showreel et publications |
+| `/work` | Treize études en images et index filtrable des 41 projets |
 | `/work/[slug]` | Dossier, rôle, crédits et visuels |
 | `/galerie` | Collections photographiques et liens Pixieset |
 | `/cv` | Parcours professionnel et CV imprimable |
-| `/tech` | Outils et expériences |
+| `/tech` | Shinkiro, NEO-KINARA, neuf autres projets, galeries et mini-jeu |
 | `/tarifs` | Prestations et préparation du brief |
 | `/upgraders` | Site de l’agence |
 

@@ -4,8 +4,10 @@ titre: "Shinkiro"
 categorie: "programme"
 casquette: "strategie"
 debut: 2026
-fin: "en cours"
+fin: 2026
 client: "upgraders"
+selection_images: ["public/work/cases/shinkiro/flotte.webp", "public/work/cases/shinkiro/portail-index.webp", "public/work/cases/shinkiro/portail-suite.webp", "public/work/cases/shinkiro/portail-la-barre.webp", "public/work/cases/shinkiro/method.webp", "public/work/cases/shinkiro/company.webp", "public/work/cases/shinkiro/execution.webp", "public/work/cases/shinkiro/tools.webp", "public/work/cases/shinkiro/la-barre.webp", "public/work/cases/shinkiro/argos.webp"]
+folio: "/work/shinkiro"
 repos: ["shinkiro"]
 sources: ["github:xtincell"]
 etat: "standard"
@@ -13,21 +15,21 @@ etat: "standard"
 # Shinkiro
 
 <!-- wiki:infobox -->
-![Shinkiro](../../public/medias-wiki/projets/shinkiro/01.webp)
+![Shinkiro](../../public/work/cases/shinkiro/flotte.webp)
 
 | Shinkiro | |
 | --- | --- |
 | Client | [UPgraders](../organisations/upgraders.md) |
-| Période | 2026–… |
+| Période | 2026 |
 | Casquette | Stratégie |
 | Catégorie | Programme |
 | Sous-projets | [Argos Studio](argos-studio.md) · [DataCollector](datacollector.md) · [Générateur d'approches publicitaires](generateur-approches.md) · [La Barre — concevoir le poste de travail du DC](la-barre.md) · [Market Expansion System](market-expansion-system.md) |
-| Folio | _pas encore sur le site_ |
+| Folio | [Étude de cas ↗](https://xtincell.powerupgraders.com/work/shinkiro) |
 | Code | `shinkiro` |
 | État de la fiche | Standard |
 <!-- /wiki:infobox -->
 
-**Shinkiro** est un programme développé au sein de [UPgraders](../organisations/upgraders.md) (2026–…).
+**Shinkiro** est un programme développé au sein de [UPgraders](../organisations/upgraders.md) en 2026. La [clôture du programme](https://github.com/xtincell/shinkiro/blob/main/docs/CLOTURE.md) est documentée au 18 novembre 2026.
 
 ## Description
 
@@ -42,11 +44,15 @@ Programme porté par UPgraders qui unifie méthode (ADVE), entreprise, exécutio
 ## Galerie
 
 <!-- wiki:galerie -->
-<a href="../../public/medias-wiki/projets/shinkiro/02.webp"><img src="../../public/medias-wiki/projets/shinkiro/02.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/medias-wiki/projets/shinkiro/03.webp"><img src="../../public/medias-wiki/projets/shinkiro/03.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/medias-wiki/projets/shinkiro/04.webp"><img src="../../public/medias-wiki/projets/shinkiro/04.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/medias-wiki/projets/shinkiro/05.webp"><img src="../../public/medias-wiki/projets/shinkiro/05.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/medias-wiki/projets/shinkiro/06.webp"><img src="../../public/medias-wiki/projets/shinkiro/06.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/portail-index.webp"><img src="../../public/work/cases/shinkiro/portail-index.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/portail-suite.webp"><img src="../../public/work/cases/shinkiro/portail-suite.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/portail-la-barre.webp"><img src="../../public/work/cases/shinkiro/portail-la-barre.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/method.webp"><img src="../../public/work/cases/shinkiro/method.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/company.webp"><img src="../../public/work/cases/shinkiro/company.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/execution.webp"><img src="../../public/work/cases/shinkiro/execution.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/tools.webp"><img src="../../public/work/cases/shinkiro/tools.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/la-barre.webp"><img src="../../public/work/cases/shinkiro/la-barre.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/argos.webp"><img src="../../public/work/cases/shinkiro/argos.webp" alt="Shinkiro" width="240"></a>
 <!-- /wiki:galerie -->
 
 ## Archives de travail

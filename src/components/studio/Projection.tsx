@@ -7,7 +7,9 @@ import { dossiers } from './dossiers';
 import s from '@/styles/projection.module.css';
 
 const sequence = [
+  'shinkiro',
   'friesland-campina',
+  'neo-kinara',
   'kof-festival',
   'spawt',
   'goodlocs',
@@ -176,7 +178,7 @@ export function Projection({ children, coverClass }: { children: ReactNode; cove
                   </svg>
                 </span>
               </div>
-              <small>{fr ? 'Simulation' : 'Mockup'}</small>
+              <small>{active.coverLabel[fr ? 0 : 1]}</small>
             </Link>
           )}
         </div>
@@ -210,7 +212,7 @@ export function Projection({ children, coverClass }: { children: ReactNode; cove
           </button>
           <div aria-live={paused ? 'polite' : 'off'}>
             <small>
-              0{idx + 1} / 0{length}
+              {String(idx + 1).padStart(2, '0')} / {length}
             </small>
             <strong>{active?.name || 'Alexandre Djengue'}</strong>
           </div>

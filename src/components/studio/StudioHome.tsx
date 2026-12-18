@@ -305,7 +305,7 @@ export function StudioHome() {
               </a>
             ))}
           </nav>
-          <Link href="/work?vue=index">{L('Les 39 projets', 'All 39 projects')} ↗</Link>
+          <Link href="/work?vue=index">{L('Les 41 projets', 'All 41 projects')} ↗</Link>
         </aside>
         <div className={s.chapters}>
           <section className={s.chapter} id="regard">
@@ -482,6 +482,38 @@ export function StudioHome() {
                 'My background is in telecommunications and networks. When a problem keeps coming up at work, I want to understand what causes it. Sometimes, a tool is the answer. Its place in the work still has to be tested through use.',
               )}
             </p>
+            <div className={s.features}>
+              <Link href="/work/shinkiro">
+                <Image
+                  src="/work/cases/shinkiro/flotte.webp"
+                  width={1200}
+                  height={800}
+                  alt=""
+                  unoptimized
+                />
+                <span>
+                  <small>
+                    {L('Direction du programme · UPgraders', 'Programme lead · UPgraders')}
+                  </small>
+                  Shinkiro <Arrow diagonal />
+                </span>
+              </Link>
+              <Link href="/work/neo-kinara">
+                <Image
+                  src="/medias-wiki/projets/neo-kinara/03.webp"
+                  width={1024}
+                  height={1024}
+                  alt=""
+                  unoptimized
+                />
+                <span>
+                  <small>
+                    {L('Création d’univers · Jeu de rôle', 'Worldbuilding · Role-playing game')}
+                  </small>
+                  NEO-KINARA <Arrow diagonal />
+                </span>
+              </Link>
+            </div>
             <Story n={3}>
               <p>
                 {L(
@@ -596,6 +628,19 @@ export function StudioHome() {
               {L(
                 'Pour Bonnet Rouge, le travail commence avant le shooting. Avec l’équipe, je prépare les gestes et les expressions dont on aura besoin pour les prochaines campagnes. Je dirige ensuite la séance et je sélectionne les images que les directeurs artistiques pourront réutiliser.',
                 'For Bonnet Rouge, the work starts before the shoot. My team and I plan the gestures and expressions we’ll need for the next campaigns. I then direct the shoot and select the images the art directors will be able to reuse.',
+              )}
+            </p>
+            <p>
+              {L('Chez UPgraders, j’ai dirigé ', 'At UPgraders I led ')}
+              <Link href="/work/shinkiro">Shinkiro</Link>
+              {L(
+                ' pour qu’on puisse retrouver, jusque dans le fichier livré, la raison d’un choix créatif. Dans mon jeu de rôle ',
+                ' so we could trace a creative decision all the way to the delivered file. In my role-playing game ',
+              )}
+              <Link href="/work/neo-kinara">NEO-KINARA</Link>
+              {L(
+                ', c’est le griot qui garde la mémoire des choix du joueur.',
+                ', the griot remembers the choices each player makes.',
               )}
             </p>
             <p>

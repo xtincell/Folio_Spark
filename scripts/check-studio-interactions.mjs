@@ -21,7 +21,7 @@ try {
   console.log('PASS mobile menu: Escape closes and restores focus');
 
   await page.click('button[aria-label="Projection suivante"]')
-  await page.waitForSelector('#top a[href="/work/friesland-campina"]')
+  await page.waitForSelector('#top a[href="/work/shinkiro"]')
   await page.click('button[aria-label="Projection précédente"]')
   await page.waitForSelector('button[aria-label="Portrait d’Alexandre"][aria-pressed=true]')
   await page.click('#puissance-lactee button[aria-label]')
@@ -62,7 +62,7 @@ try {
   await page.waitForFunction(() => document.documentElement.lang === 'en');
   assert.match(await page.$eval('h1', h => h.textContent), /The idea/);
   await page.waitForSelector('section[aria-label="Selected work"]');
-  assert.equal(await page.$$eval('section[aria-label="Selected work"] a[href^="/work/"]', links => links.length), 11);
+  assert.equal(await page.$$eval('section[aria-label="Selected work"] a[href^="/work/"]', links => links.length), 13);
   await page.click('nav[aria-label="Choose a way to explore"] button:nth-of-type(2)');
   await page.waitForSelector('input[type="search"]');
   const total = await page.$eval('[role="status"]', el => Number.parseInt(el.textContent));
@@ -131,6 +131,18 @@ try {
   await page.click('button[aria-label="Passer en français"]');
   await page.waitForFunction(() => document.documentElement.lang === 'fr');
   console.log('PASS switch back to French');
+  await go('/tech');
+  await page.click('#shinkiro button[aria-label="Volet suivant"]');
+  await page.waitForSelector('#layer-1:not([hidden])');
+  await page.click('#shinkiro button[aria-controls="layer-3"]');
+  await page.waitForSelector('#layer-3:not([hidden]) a[href="/work/la-barre"]');
+  await page.waitForSelector('#shinkiro a[href="/work/shinkiro"]');
+  await page.waitForSelector('#neo-kinara a[href="/work/neo-kinara"]');
+  await page.click('#spawt figure > button');
+  await page.waitForSelector('#spawt dialog[open]');
+  await page.keyboard.press('Escape');
+  await page.waitForSelector('#spawt dialog[open]', { hidden: true });
+  console.log('PASS Shinkiro chapters, NEO-KINARA link and SPAWT gallery');
 } finally {
   await browser.close();
 }

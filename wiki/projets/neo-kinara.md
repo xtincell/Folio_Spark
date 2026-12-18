@@ -6,6 +6,8 @@ casquette: "direction-artistique"
 debut: 2026
 fin: "en cours"
 client: "perso"
+selection_images: ["public/medias-wiki/projets/neo-kinara/03.webp", "public/medias-wiki/projets/neo-kinara/05.webp", "public/medias-wiki/projets/neo-kinara/06.webp", "public/medias-wiki/projets/neo-kinara/02.webp"]
+folio: "/work/neo-kinara"
 repos: ["neo-kinara"]
 sources: ["github:xtincell", "imac-2026-11"]
 etat: "ebauche"
@@ -13,7 +15,7 @@ etat: "ebauche"
 # NEO-KINARA : Le Tambour des Egun
 
 <!-- wiki:infobox -->
-![NEO-KINARA : Le Tambour des Egun](../../public/medias-wiki/projets/neo-kinara/01.webp)
+![NEO-KINARA : Le Tambour des Egun](../../public/medias-wiki/projets/neo-kinara/03.webp)
 
 | NEO-KINARA : Le Tambour des Egun | |
 | --- | --- |
@@ -21,7 +23,7 @@ etat: "ebauche"
 | Période | 2026–… |
 | Casquette | Direction créative & artistique |
 | Catégorie | Jeu |
-| Folio | _pas encore sur le site_ |
+| Folio | [Étude de cas ↗](https://xtincell.powerupgraders.com/work/neo-kinara) |
 | Code | `neo-kinara` |
 | État de la fiche | Ébauche |
 <!-- /wiki:infobox -->
@@ -51,11 +53,9 @@ Le jeu reprend un document d’univers antérieur (castes, classes, Plan astral,
 ## Galerie
 
 <!-- wiki:galerie -->
-<a href="../../public/medias-wiki/projets/neo-kinara/02.webp"><img src="../../public/medias-wiki/projets/neo-kinara/02.webp" alt="NEO-KINARA : Le Tambour des Egun" width="240"></a>
-<a href="../../public/medias-wiki/projets/neo-kinara/03.webp"><img src="../../public/medias-wiki/projets/neo-kinara/03.webp" alt="NEO-KINARA : Le Tambour des Egun" width="240"></a>
-<a href="../../public/medias-wiki/projets/neo-kinara/04.webp"><img src="../../public/medias-wiki/projets/neo-kinara/04.webp" alt="NEO-KINARA : Le Tambour des Egun" width="240"></a>
 <a href="../../public/medias-wiki/projets/neo-kinara/05.webp"><img src="../../public/medias-wiki/projets/neo-kinara/05.webp" alt="NEO-KINARA : Le Tambour des Egun" width="240"></a>
 <a href="../../public/medias-wiki/projets/neo-kinara/06.webp"><img src="../../public/medias-wiki/projets/neo-kinara/06.webp" alt="NEO-KINARA : Le Tambour des Egun" width="240"></a>
+<a href="../../public/medias-wiki/projets/neo-kinara/02.webp"><img src="../../public/medias-wiki/projets/neo-kinara/02.webp" alt="NEO-KINARA : Le Tambour des Egun" width="240"></a>
 <!-- /wiki:galerie -->
 
 ## Archives de travail

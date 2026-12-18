@@ -24,7 +24,14 @@ export function CaseOpening({
         onClick={open}
         type="button"
       >
-        <Image src={book.cover} alt={book.name} priority unoptimized fill />
+        <Image
+          src={book.cover}
+          style={book.slug === 'neo-kinara' ? { objectPosition: '50% 25%' } : undefined}
+          alt={book.name}
+          priority
+          unoptimized
+          fill
+        />
       </button>
       <Link href="/work" className={s.back}>
         ← {i ? 'Case studies' : 'Études de cas'}
@@ -36,7 +43,7 @@ export function CaseOpening({
         <h1>{book.name}</h1>
         <a href="#sequence">{i ? 'See the process' : 'Voir la démarche'} ↓</a>
       </div>
-      <small>{i ? 'Presentation mockup' : 'Mise en situation'}</small>
+      <small>{book.coverLabel[i]}</small>
     </section>
   );
 }
@@ -172,7 +179,7 @@ export function CaseSequence({ book, open }: { book: Dossier; open: (src: string
               </button>
             ) : (
               <span>
-                {activeFrame.simulated ? (i ? 'Mockup' : 'Simulation') : i ? 'Source' : 'Original'}
+                {activeFrame.simulated ? (i ? 'Mockup' : 'Simulation') : book.sourceLabel[i]}
               </span>
             )}
           </div>

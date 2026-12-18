@@ -54,7 +54,7 @@ Son profil Facebook date son arrivée chez UPgraders de février 2017 et note un
 <a href="../../public/work/historique/01-upgraders-agency/01-upgraders-agency-06.jpg"><img src="../../public/work/historique/01-upgraders-agency/01-upgraders-agency-06.jpg" alt="UPgraders" width="240"></a>
 <a href="../projets/kosskoss-select-travaux.md"><img src="../../public/medias-wiki/projets/kosskoss-select-travaux/01.webp" alt="KossKoss Select — travaux" width="240"></a>
 <a href="../projets/mammy-watta-travaux.md"><img src="../../public/medias-wiki/projets/mammy-watta-travaux/01.webp" alt="Mammy Watta — travaux" width="240"></a>
-<a href="../projets/shinkiro.md"><img src="../../public/medias-wiki/projets/shinkiro/01.webp" alt="Shinkiro" width="240"></a>
+<a href="../projets/shinkiro.md"><img src="../../public/work/cases/shinkiro/flotte.webp" alt="Shinkiro" width="240"></a>
 <a href="../projets/stoneshed-asset-management-travaux.md"><img src="../../public/medias-wiki/projets/stoneshed-asset-management-travaux/01.webp" alt="Stoneshed Asset Management — travaux" width="240"></a>
 <a href="../projets/evt-2026-01-29-vernissage-et-residence-d-artistes-janvier-2026.md"><img src="../../public/medias-wiki/projets/evt-2026-01-29-vernissage-et-residence-d-artistes-janvier-2026/01.webp" alt="Vernissage et résidence d'artistes (janvier 2026)" width="240"></a>
 <a href="../projets/akwa-palace.md"><img src="../../public/work/tier23/akwa-palace-2025/akwa-palace-2025-01.jpg" alt="Akwa Palace — vidéo publicitaire" width="240"></a>
@@ -128,7 +128,7 @@ _Relevé en lecture seule des disques de travail, 2026-11-09. Les pièces admini
 - **2026–…** — [La Fusée — Blueprint](../projets/la-fusee-blueprint.md)
 - **2026** — [Mammy Watta — travaux](../projets/mammy-watta-travaux.md) _(en tant qu’agence relais)_
 - **2026–…** — [Market Expansion System](../projets/market-expansion-system.md)
-- **2026–…** — [Shinkiro](../projets/shinkiro.md)
+- **2026** — [Shinkiro](../projets/shinkiro.md)
 - **2026** — [Stoneshed Asset Management — travaux](../projets/stoneshed-asset-management-travaux.md) _(en tant qu’agence relais)_
 - **2026** — [Vernissage et résidence d'artistes (janvier 2026)](../projets/evt-2026-01-29-vernissage-et-residence-d-artistes-janvier-2026.md) _(en tant qu’agence relais)_
 - **2025** — [AG Partners Cameroun — travaux](../projets/ag-partners-cameroun-travaux.md) _(en tant qu’agence relais)_

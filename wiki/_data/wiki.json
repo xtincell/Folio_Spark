@@ -12220,6 +12220,13 @@
       "debut": 2026,
       "fin": "en cours",
       "client": "perso",
+      "selection_images": [
+        "public/medias-wiki/projets/neo-kinara/03.webp",
+        "public/medias-wiki/projets/neo-kinara/05.webp",
+        "public/medias-wiki/projets/neo-kinara/06.webp",
+        "public/medias-wiki/projets/neo-kinara/02.webp"
+      ],
+      "folio": "/work/neo-kinara",
       "repos": [
         "neo-kinara"
       ],
@@ -12230,28 +12237,20 @@
       "etat": "ebauche",
       "enfants": [],
       "image": {
-        "src": "/medias-wiki/projets/neo-kinara/01.webp",
+        "src": "/medias-wiki/projets/neo-kinara/03.webp",
         "alt": "NEO-KINARA : Le Tambour des Egun"
       },
       "galerie": [
-        {
-          "src": "/medias-wiki/projets/neo-kinara/02.webp",
-          "alt": "NEO-KINARA : Le Tambour des Egun"
-        },
-        {
-          "src": "/medias-wiki/projets/neo-kinara/03.webp",
-          "alt": "NEO-KINARA : Le Tambour des Egun"
-        },
-        {
-          "src": "/medias-wiki/projets/neo-kinara/04.webp",
-          "alt": "NEO-KINARA : Le Tambour des Egun"
-        },
         {
           "src": "/medias-wiki/projets/neo-kinara/05.webp",
           "alt": "NEO-KINARA : Le Tambour des Egun"
         },
         {
           "src": "/medias-wiki/projets/neo-kinara/06.webp",
+          "alt": "NEO-KINARA : Le Tambour des Egun"
+        },
+        {
+          "src": "/medias-wiki/projets/neo-kinara/02.webp",
           "alt": "NEO-KINARA : Le Tambour des Egun"
         }
       ]
@@ -14230,12 +14229,25 @@
       "slug": "shinkiro",
       "path": "wiki/projets/shinkiro.md",
       "titre": "Shinkiro",
-      "resume": "Shinkiro est un programme développé au sein de UPgraders (2026–…).",
+      "resume": "Shinkiro est un programme développé au sein de UPgraders en 2026. La clôture du programme est documentée au 18 novembre 2026.",
       "categorie": "programme",
       "casquette": "strategie",
       "debut": 2026,
-      "fin": "en cours",
+      "fin": 2026,
       "client": "upgraders",
+      "selection_images": [
+        "public/work/cases/shinkiro/flotte.webp",
+        "public/work/cases/shinkiro/portail-index.webp",
+        "public/work/cases/shinkiro/portail-suite.webp",
+        "public/work/cases/shinkiro/portail-la-barre.webp",
+        "public/work/cases/shinkiro/method.webp",
+        "public/work/cases/shinkiro/company.webp",
+        "public/work/cases/shinkiro/execution.webp",
+        "public/work/cases/shinkiro/tools.webp",
+        "public/work/cases/shinkiro/la-barre.webp",
+        "public/work/cases/shinkiro/argos.webp"
+      ],
+      "folio": "/work/shinkiro",
       "repos": [
         "shinkiro"
       ],
@@ -14251,28 +14263,44 @@
         "market-expansion-system"
       ],
       "image": {
-        "src": "/medias-wiki/projets/shinkiro/01.webp",
+        "src": "/work/cases/shinkiro/flotte.webp",
         "alt": "Shinkiro"
       },
       "galerie": [
         {
-          "src": "/medias-wiki/projets/shinkiro/02.webp",
+          "src": "/work/cases/shinkiro/portail-index.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/medias-wiki/projets/shinkiro/03.webp",
+          "src": "/work/cases/shinkiro/portail-suite.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/medias-wiki/projets/shinkiro/04.webp",
+          "src": "/work/cases/shinkiro/portail-la-barre.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/medias-wiki/projets/shinkiro/05.webp",
+          "src": "/work/cases/shinkiro/method.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/medias-wiki/projets/shinkiro/06.webp",
+          "src": "/work/cases/shinkiro/company.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/execution.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/tools.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/la-barre.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/argos.webp",
           "alt": "Shinkiro"
         }
       ]
@@ -20370,7 +20398,7 @@
           "href": "/wiki/projets/mammy-watta-travaux"
         },
         {
-          "src": "/medias-wiki/projets/shinkiro/01.webp",
+          "src": "/work/cases/shinkiro/flotte.webp",
           "alt": "Shinkiro",
           "href": "/wiki/projets/shinkiro"
         },

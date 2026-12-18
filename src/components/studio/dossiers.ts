@@ -5,6 +5,8 @@ export type Dossier = {
   slug: string;
   name: string;
   cover: string;
+  coverLabel: Copy;
+  sourceLabel: Copy;
   question: Copy;
   field: Copy;
   frames: Frame[];
@@ -18,6 +20,7 @@ function dossier(
   field: Copy,
   question: Copy,
   items: [string, Copy, Copy][],
+  sourceLabel?: Copy,
 ): Dossier {
   const asset = (id: string) =>
     id.startsWith('/')
@@ -29,6 +32,8 @@ function dossier(
     slug,
     name,
     cover: asset(cover),
+    coverLabel: sourceLabel ?? ['Mise en situation', 'Presentation mockup'],
+    sourceLabel: sourceLabel ?? ['Original', 'Source'],
     accent,
     field,
     question,
@@ -48,6 +53,90 @@ function dossier(
   };
 }
 export const dossiers: Dossier[] = [
+  dossier(
+    'shinkiro',
+    'Shinkiro',
+    'flotte',
+    '#a0e8be',
+    ['Direction du programme · UPgraders', 'Programme lead · UPgraders'],
+    [
+      'Comment garder le fil d’une décision créative, du diagnostic au livrable ?',
+      'How can a creative decision survive the journey from diagnosis to delivery?',
+    ],
+    [
+      [
+        'method',
+        ['La méthode.', 'The method.'],
+        [
+          'Une équipe peut répondre brillamment au mauvais problème. Avec ADVE, le travail commence par un diagnostic de marque. La Fusée en garde la trace pour que le brief explique le choix de direction.',
+          'A team can do brilliant work on the wrong problem. ADVE starts with a brand diagnosis. La Fusée keeps that record so the brief can explain the direction.',
+        ],
+      ],
+      [
+        'company',
+        ['L’agence.', 'The agency.'],
+        [
+          'Chez UPgraders, une recommandation doit pouvoir être défendue devant le client, puis confiée à une équipe. C’est là que se décident le périmètre, la responsabilité et le travail attendu.',
+          'At UPgraders, a recommendation needs to stand up in front of a client and then be handed over to a team. This is where scope, ownership and delivery are agreed.',
+        ],
+      ],
+      [
+        'execution',
+        ['L’exécution.', 'Execution.'],
+        [
+          'Avec Galahad, la recherche, la coordination et le développement peuvent être confiés à des agents. Le choix de la piste à produire reste une décision de direction créative.',
+          'With Galahad, agents can take on research, coordination and development. Choosing which direction goes into production remains a creative decision.',
+        ],
+      ],
+      [
+        'tools',
+        ['Les outils métier.', 'Creative tools.'],
+        [
+          'Argos rassemble les références. La Barre réunit la pièce à juger, le brief et les retours. La différence se joue dans ce qu’on demande à la personne devant l’écran. Cherche-t-elle une référence ou doit-elle signer un bon à tirer ?',
+          'Argos collects references. La Barre brings the asset, brief and feedback together. The difference lies in the decision facing the person at the screen. Are they looking for a reference or signing off on production?',
+        ],
+      ],
+    ],
+    ['Illustration du portail', 'Portal artwork'],
+  ),
+  dossier(
+    'neo-kinara',
+    'NEO-KINARA',
+    '/medias-wiki/projets/neo-kinara/03.webp',
+    '#ffcf87',
+    ['Le Tambour des Égun · Jeu de rôle', 'Le Tambour des Égun · Role-playing game'],
+    [
+      'Comment donner autant de poids à la parole qu’à un combat ?',
+      'How can words carry as much weight as a fight?',
+    ],
+    [
+      [
+        '/medias-wiki/projets/neo-kinara/03.webp',
+        ['Habiter la ville.', 'Living in the city.'],
+        [
+          'Dans cette recherche, la capuche blanche et la broderie dorée prennent la lumière de la rue. Le personnage porte l’histoire du monde avant que le griot en dise un mot.',
+          'In this study, a white hood and golden embroidery catch the street light. The character carries the history of the world before the griot speaks.',
+        ],
+      ],
+      [
+        '/medias-wiki/projets/neo-kinara/05.webp',
+        ['Écrire son geste.', 'Write an action.'],
+        [
+          'Dans la rue, on peut négocier, interroger un témoin ou choisir de repartir. Le joueur formule lui-même ce qu’il tente. Le griot interprète le geste à partir de ce que le monde sait déjà.',
+          'In the street you can negotiate, question a witness or leave. Players describe what they want to try. The griot interprets the action in light of what the world already knows.',
+        ],
+      ],
+      [
+        '/medias-wiki/projets/neo-kinara/06.webp',
+        ['Garder la mémoire.', 'Keeping memories.'],
+        [
+          'Au centre de cette maquette, la scène en cours. Autour, les liens, les quêtes et la progression du récit. Ce sont les traces que je veux laisser au joueur pour qu’il retrouve le fil de sa partie.',
+          'This concept places the scene at the centre, surrounded by relationships, quests and narrative progress. Those are the traces I want players to find when they return to their story.',
+        ],
+      ],
+    ],
+    ['Recherche visuelle', 'Concept art'],
+  ),
   dossier(
     'friesland-campina',
     'Bonnet Rouge & Peak',

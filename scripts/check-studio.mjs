@@ -11,6 +11,8 @@ const base = process.env.STUDIO_BASE_URL || 'http://127.0.0.1:1009';
 const paths = process.env.STUDIO_CHECK_PATHS ? process.env.STUDIO_CHECK_PATHS.split(',') : [
   '/',
   '/work',
+  '/work/shinkiro',
+  '/work/neo-kinara',
   '/work/friesland-campina',
   '/work/la-barre',
   '/galerie',

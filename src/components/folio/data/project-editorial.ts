@@ -14,6 +14,63 @@ export type ProjectReading = {
 
 export const SELECTED_PROJECTS: ProjectReading[] = [
   {
+    slug: 'shinkiro',
+    reason: {
+      fr: 'Relier les décisions de toute une agence à l’intention de départ.',
+      en: 'Connecting decisions across an agency to the original intent.',
+    },
+    title: { fr: 'Qu’est-ce que je valide, au juste ?', en: 'What exactly am I approving?' },
+    challenge: {
+      fr: 'Un client fait deux remarques sur la même affiche. La première concerne le visuel de toute la campagne. La seconde, un prix sur une seule déclinaison. Si on les range dans une liste de corrections, comment savoir quelles pièces reprendre ?',
+      en: 'A client makes two comments on one poster. The first concerns the image used across the campaign. The second is about a price on one version. In a list of corrections, how do you tell which assets need reworking?',
+    },
+    choice: {
+      fr: 'Dans La Barre, j’ai choisi de garder les mots du client et de rattacher chaque remarque aux pièces concernées. Au moment de trancher, j’ai la version sous les yeux, le brief à droite et un nom en face du projet.',
+      en: 'In La Barre I kept the client’s exact words and tied each comment to the affected assets. When it’s time to decide, the version is in front of me, the brief is on the right and the person responsible is identified.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/shinkiro/portail-la-barre.webp',
+        caption: {
+          fr: 'Portail Shinkiro · Le passage du diagnostic à la revue, puis à la production.',
+          en: 'Shinkiro portal · Moving from diagnosis to review and then to production.',
+        },
+      },
+      {
+        src: '/work/cases/la-barre/02.webp',
+        caption: {
+          fr: 'La Barre · Revue de la piste « Le produit roi » pour Beignet Paradise.',
+          en: 'La Barre · Reviewing the “Le produit roi” direction for Beignet Paradise.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'neo-kinara',
+    reason: { fr: 'Faire de la parole un geste de jeu.', en: 'Making speech a playable action.' },
+    title: {
+      fr: 'Le joueur improvise. Le griot se souvient.',
+      en: 'The player improvises. The griot remembers.',
+    },
+    challenge: {
+      fr: 'Comment écrire une histoire dont je ne connais pas la prochaine réplique ? Si le joueur préfère demander justice à un ancien plutôt que défier son adversaire, le récit doit savoir quoi faire de cette parole.',
+      en: 'How do you write a story when you don’t know the next line? If a player asks an elder for justice instead of challenging an opponent, the story has to respond to that choice.',
+    },
+    choice: {
+      fr: 'Je donne au griot une structure en quinze temps et je laisse au joueur le choix des mots. Le griot peut ainsi faire revenir une promesse au moment du dénouement. Le système Ngoma intervient quand le succès d’une action reste incertain.',
+      en: 'I give the griot a fifteen-beat structure and leave the words to the player. That way a promise can resurface in the final scene. The Ngoma system comes into play when the outcome of an action is uncertain.',
+    },
+    evidence: [
+      {
+        src: '/medias-wiki/projets/neo-kinara/02.webp',
+        caption: {
+          fr: 'Référence de travail · Les quinze battements du modèle narratif Save the Cat.',
+          en: 'Working reference · The fifteen beats of the Save the Cat narrative model.',
+        },
+      },
+    ],
+  },
+  {
     slug: 'friesland-campina',
     reason: {
       fr: 'Tenir une marque à travers des moments de vie différents.',
