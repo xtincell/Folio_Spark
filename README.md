@@ -17,9 +17,11 @@ npm run lint              # next lint
 
 > Le port est forcé à **1009** (depuis `package.json`) au lieu du 3000 par défaut.
 
+Le CV de deux pages se régénère avec `npm run cv:pdf`. Vérifier les coordonnées, les dates, les liens et le cadrage du portrait avant de versionner `public/cv.pdf`. Les versions PowerPoint restent des archives.
+
 Le site recompose `public/folio.pdf` au démarrage en développement et à chaque build. Pour le générer seul, lancer `npm run folio:pdf`.
 
-Chaque page A4 présente deux projets. Le fichier `scripts/folio/edition.fr.json` fixe les paires, les titres, les textes, les légendes et le format de chaque planche (4:3 ou 3:4). Les noms des clients, crédits d’agence, métiers, années et liens proviennent du catalogue du site. Le générateur vérifie que chaque projet public de l’édition figure une seule fois et signale les projets à renseigner avant publication. La fiche Dr Ikito est exclue du PDF.
+L’édition de 22 pages s’ouvre sur un sommaire interactif et deux études pleine page, Shinkiro et NEO-KINARA, composées par `scripts/folio/opening.mjs`. Les 19 pages suivantes présentent deux projets chacune. Le fichier `scripts/folio/edition.fr.json` fixe les paires, les titres, les textes, les légendes et le format de chaque planche (4:3 ou 3:4). Les noms des clients, crédits d’agence, métiers, années et liens proviennent du catalogue du site. Le générateur vérifie que chaque projet public de l’édition figure une seule fois et signale les projets à renseigner avant publication. La fiche Dr Ikito est exclue du PDF.
 
 Le site et le PDF partagent les planches de `public/folio-planches/`. Chaque source de l’édition indique son usage (`usage`) et son support de présentation (`presentation`). Une capture de produit conserve la navigation du produit. Une campagne d’affichage reprend la proportion du master et un décor qui donne l’échelle. Une étiquette apparaît sur son conditionnement, une couverture sur son édition. La légende précise les simulations.
 

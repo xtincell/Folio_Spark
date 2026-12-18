@@ -10,10 +10,12 @@ import { agencyForCase } from '../src/components/folio/agencyCredit.ts';
 import { CONTACT } from '../src/components/folio/data/contact.ts';
 import { SITE_URL } from '../src/lib/page-meta.ts';
 import { PROJECT_PRESENTATIONS } from '../src/lib/project-presentations.ts';
+import { opening, features } from './folio/opening.mjs';
 import { makeBoard } from './folio/board.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const spreads = JSON.parse(await readFile(new URL('./folio/edition.fr.json', import.meta.url), 'utf8'));
+const pageCount = spreads.length + features.length + 1;
 const projects = new Map(
   CASE_STUDIES.filter((p) => Object.hasOwn(PROJECT_PRESENTATIONS, p.slug)).map((p) => [p.slug, p]),
 );
@@ -58,7 +60,7 @@ const finished = new Promise((resolve, reject) => {
 const ink = '#20201c',
   muted = '#534f46',
   ember = '#a63c20',
-  paper = '#ffffff';
+  paper = '#fffdf8';
 const margin = 28;
 
 function text(value, x, y, width, size, options = {}) {
@@ -75,6 +77,8 @@ function rule(x, y, width, color = '#bab5aa', height = 0.6) {
 }
 function chrome(section, number) {
   doc.addPage();
+  doc.addNamedDestination('page-'+number);
+  doc.outline.addItem(section);
   const { width, height } = doc.page;
   doc.rect(0, 0, width, height).fill(paper);
   text('Xtincell', margin, 11, 150, 32, { font: 'Serif' });
@@ -84,7 +88,7 @@ function chrome(section, number) {
   rule(margin, 794, width - 2 * margin);
   text('Alexandre Djengue', margin, 809, 133, 9, { font: 'Helvetica-Bold' });
   text(CONTACT.email, 167, 809, 200, 9, { color: muted, link: 'mailto:' + CONTACT.email });
-  text(number + ' / ' + spreads.length, width - 100, 807, 100 - margin, 11, {
+  text(number + ' / ' + pageCount, width - 100, 807, 100 - margin, 11, {
     align: 'right',
     font: 'Serif',
   });
@@ -134,8 +138,9 @@ async function half(entry, top, reverse) {
   if (Math.max(captionEnd, y) > top + 349)
     throw new Error('Débordement : ' + entry.slug + ' ' + Math.ceil(Math.max(captionEnd, y) - top));
 }
+await opening({doc, text, rule, root, contact: CONTACT, site: SITE_URL, total: pageCount, projects: CASE_STUDIES});
 for (const [index, spread] of spreads.entries()) {
-  chrome(spread.section, index + 1);
+  chrome(spread.section, index + 2 + features.length);
   await half(spread.projects[0], 66, false);
   rule(margin, 422, doc.page.width - 2 * margin, ink, 0.8);
   await half(spread.projects[1], 437, true);
@@ -152,4 +157,4 @@ try {
     if (error.code !== 'ENOENT') throw error;
   });
 }
-console.log('Portfolio PDF · ' + included.size + ' projets · ' + spreads.length + ' pages');
+console.log('Portfolio PDF · ' + (included.size + features.length) + ' projets · ' + pageCount + ' pages');

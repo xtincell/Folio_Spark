@@ -37,7 +37,7 @@ Chaque étude identifie son visuel de couverture et présente le rôle, une ques
 
 ## Outils et expériences
 
-Shinkiro et NEO-KINARA ouvrent la sélection et figurent dans « La fabrique ». Leurs dossiers sont propres au web. Les gravures et captures de Shinkiro viennent du [portail UPgraders](https://github.com/xtincell/shinkiro/tree/e96df63). Les portraits et la maquette de NEO-KINARA sont des recherches visuelles du fonds du projet. Le mini-jeu de l’ordinateur est indépendant de NEO-KINARA.
+Shinkiro et NEO-KINARA ouvrent la sélection et figurent dans « La fabrique ». Ils ouvrent également le portfolio PDF, avec une page chacun. Les gravures et captures de Shinkiro viennent du [portail UPgraders](https://github.com/xtincell/shinkiro/tree/e96df63). Les portraits et la maquette de NEO-KINARA sont des recherches visuelles du fonds du projet. Le mini-jeu de l’ordinateur est indépendant de NEO-KINARA.
 
 Les neuf autres fiches de `/tech` et leurs légendes se trouvent dans `src/app/tech/content.ts`. Les cinq galeries distinguent les versions d’un produit. Les quatre illustrations et l’ordinateur créés avec ImageGen sont sur fond transparent dans `public/tech`.
 

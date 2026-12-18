@@ -12,6 +12,8 @@ await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduc
 const go = path => page.goto(base + path, { waitUntil: 'networkidle2', timeout: 90000 });
 try {
   await go('/');
+  const portfolio = 'a[href="/folio.pdf"][download="Alexandre-Djengue-Portfolio.pdf"]';
+  await page.waitForSelector('#profil ' + portfolio, {visible: true});
   const cv = 'a[href="/cv.pdf"][download="Alexandre-Djengue-CV.pdf"]';
   for (const section of ['header', '#profil']) {
     const link = await page.waitForSelector(section + ' ' + cv, {visible: true});
@@ -71,6 +73,7 @@ try {
   await page.click('button[aria-label="Switch to English"]');
   await page.waitForFunction(() => document.documentElement.lang === 'en');
   await go('/work');
+  await page.waitForSelector('main ' + portfolio, {visible: true});
   await page.waitForFunction(() => document.documentElement.lang === 'en');
   assert.match(await page.$eval('h1', h => h.textContent), /The idea/);
   await page.waitForSelector('section[aria-label="Selected work"]');
@@ -144,6 +147,7 @@ try {
   await page.waitForFunction(() => document.documentElement.lang === 'fr');
   console.log('PASS switch back to French');
   await go('/cv');
+  await page.waitForSelector('main ' + portfolio, {visible: true});
   await page.waitForSelector('main ' + cv, {visible: true});
   await go('/tech');
   await page.click('#shinkiro button[aria-label="Volet suivant"]');

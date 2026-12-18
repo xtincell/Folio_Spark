@@ -1,14 +1,13 @@
 'use client';
 
 import { PageIndex } from '@/components/studio/PageIndex';
-import { CvDownload, StudioFooter } from '@/components/studio/Studio';
-import pageStudio from '@/styles/studioPages.module.css';
+import { Arrow, CvDownload, StudioFooter } from '@/components/studio/Studio';
 
 import Link from 'next/link';
 import styles from '@/styles/cv.module.css';
 import { CONTACT } from '@/components/folio/data/contact';
 import { FolioTopbar } from '@/components/folio/FolioTopbar';
-import { FlameMark } from '@/components/folio/FlameMark';
+import Image from 'next/image';
 import { useT, useLang, pick, type Bi } from '@/lib/i18n';
 
 type TLEntry = {
@@ -28,8 +27,8 @@ const PARCOURS: TLEntry[] = [
     rolePrefix: { fr: 'Directeur ', en: 'Creative & ' },
     roleEm: { fr: 'Créatif & Artistique', en: 'Art Director' },
     desc: {
-      fr: "Responsable de la narration et de la cohérence des opérations clients. Coordination de l'équipe créative sur la production.",
-      en: 'Responsible for the narrative and the coherence of client operations. Coordinating the creative team across production.',
+      fr: 'Je dirige l’équipe créative sur les campagnes de Bonnet Rouge et Peak, les 40 ans d’Ecobank et les marques du groupe Cadyst. Je valide les pistes, les prises de vue et les déclinaisons en affichage, en magasin et sur les réseaux.',
+      en: 'I lead the creative team on campaigns for Bonnet Rouge and Peak, Ecobank’s 40th anniversary and Cadyst brands. I review concepts, shoots and adaptations across outdoor, retail and social media.',
     },
     tags: ['Creative direction', 'Brand narrative', 'Agency'],
   },
@@ -39,7 +38,7 @@ const PARCOURS: TLEntry[] = [
     rolePrefix: { fr: 'Creative Group Head — ', en: 'Creative Group Head — ' },
     roleEm: { fr: 'CEO', en: 'CEO' },
     desc: {
-      fr: "Direction du programme Shinkiro, qui articule méthode ADVE, outils métier et exécution. Conception de La Barre : poste de travail du directeur de la création, revue par pièce, décisions versionnées et suivi des retours. Conseil et production pour les marques d’Afrique centrale.",
+      fr: 'Direction du programme Shinkiro, qui articule méthode ADVE, outils métier et exécution. Conception de La Barre : poste de travail du directeur de la création, revue par pièce, décisions versionnées et suivi des retours. Conseil et production pour les marques d’Afrique centrale.',
       en: 'Leading Shinkiro, connecting the ADVE method, professional tools and execution. Conceiving La Barre: a creative director’s workspace for asset review, versioned decisions and feedback tracking. Consulting and production for Central-African brands.',
     },
     tags: ['Strategy', 'Product design', 'Shinkiro'],
@@ -50,7 +49,7 @@ const PARCOURS: TLEntry[] = [
     rolePrefix: { fr: 'Responsable ', en: 'Head of ' },
     roleEm: { fr: "du développement d'activité", en: 'business development' },
     desc: {
-      fr: "Studio co-animé avec le photographe Stéphane Nounamo depuis 2020. Pilotage commercial et créatif : direction artistique, partenariats, prises de vue corporate et événementielles.",
+      fr: 'Studio co-animé avec le photographe Stéphane Nounamo depuis 2020. Pilotage commercial et créatif : direction artistique, partenariats, prises de vue corporate et événementielles.',
       en: 'Studio co-run with photographer Stéphane Nounamo since 2020. Commercial and creative steering: art direction, partnerships, corporate and event shoots.',
     },
     tags: ['Photo', 'Studio', 'Business dev'],
@@ -80,8 +79,8 @@ const PARCOURS: TLEntry[] = [
   {
     when: '2019 — 2021',
     org: { fr: 'Bimstr · Bimstr Agency', en: 'Bimstr · Bimstr Agency' },
-    rolePrefix: { fr: 'Directeur artistique assistant & ', en: 'Assistant art director & ' },
-    roleEm: { fr: 'graphiste', en: 'graphic designer' },
+    rolePrefix: { fr: 'Directeur artistique assistant puis ', en: 'Assistant art director then ' },
+    roleEm: { fr: 'lead designer', en: 'lead designer' },
     desc: {
       fr: "Photographe événementiel, designer (visuels d'agence + identités clients : logo, charte, web), motion designer (vidéos pub, lyrics videos). Clients notables : IFC, Cible RH, SABC, Chococam (Tartina).",
       en: 'Event photographer, designer (agency visuals + client identities: logo, guidelines, web), motion designer (ad videos, lyric videos). Notable clients: IFC, Cible RH, SABC, Chococam (Tartina).',
@@ -90,7 +89,10 @@ const PARCOURS: TLEntry[] = [
   },
   {
     when: '2021 — 2022',
-    org: { fr: 'Universal Music Africa · freelance', en: 'Universal Music Africa · freelance' },
+    org: {
+      fr: 'Universal Music Africa · via Imperial',
+      en: 'Universal Music Africa · via Imperial',
+    },
     rolePrefix: { fr: 'Direction artistique & ', en: 'Art direction & ' },
     roleEm: { fr: "image d'artistes", en: 'artist imagery' },
     desc: {
@@ -101,7 +103,10 @@ const PARCOURS: TLEntry[] = [
   },
   {
     when: '2020 — 2023',
-    org: { fr: 'Chococam (Tiger Brands) · via Bimstr puis UPgraders', en: 'Chococam (Tiger Brands) · via Bimstr then UPgraders' },
+    org: {
+      fr: 'Chococam (Tiger Brands) · via Bimstr puis UPgraders',
+      en: 'Chococam (Tiger Brands) · via Bimstr then UPgraders',
+    },
     rolePrefix: { fr: 'Production & ', en: 'Production & ' },
     roleEm: { fr: 'image de marque', en: 'brand imagery' },
     roleSuffix: { fr: ' — multi-références', en: ' — multi-reference' },
@@ -113,11 +118,14 @@ const PARCOURS: TLEntry[] = [
   },
   {
     when: '2018',
-    org: { fr: 'Studio Graphique 44 · Will & Brothers', en: 'Studio Graphique 44 · Will & Brothers' },
+    org: {
+      fr: 'Studio Graphique 44 · Will & Brothers',
+      en: 'Studio Graphique 44 · Will & Brothers',
+    },
     rolePrefix: { fr: 'Brand Strategist + ', en: 'Brand Strategist + ' },
     roleEm: { fr: 'Business Developer', en: 'Business Developer' },
     desc: {
-      fr: "Implémentation Studio44 (identité graphique, plan comptable, templates juridiques). Chez W&B : prospection, visuels de communication, contenus vidéo.",
+      fr: 'Implémentation Studio44 (identité graphique, plan comptable, templates juridiques). Chez W&B : prospection, visuels de communication, contenus vidéo.',
       en: 'Standing up Studio44 (visual identity, chart of accounts, legal templates). At W&B: prospecting, communication visuals, video content.',
     },
     tags: ['Identity', 'Consulting', 'BD'],
@@ -155,7 +163,10 @@ const SKILLS: SkillBlock[] = [
     title: { fr: 'Stratégie & Marque', en: 'Strategy & Brand' },
     rows: [
       { label: { fr: 'Brand systems', en: 'Brand systems' }, meta: yrs('15') },
-      { label: { fr: 'Méthode ADVE/RTIS', en: 'ADVE/RTIS method' }, meta: { fr: 'propriétaire', en: 'proprietary' } },
+      {
+        label: { fr: 'Méthode ADVE/RTIS', en: 'ADVE/RTIS method' },
+        meta: { fr: 'propriétaire', en: 'proprietary' },
+      },
       { label: { fr: 'Go-to-market FMCG / DTC', en: 'Go-to-market FMCG / DTC' }, meta: yrs('6') },
       { label: { fr: 'Storytelling éditorial', en: 'Editorial storytelling' }, meta: yrs('8') },
     ],
@@ -165,7 +176,10 @@ const SKILLS: SkillBlock[] = [
     rows: [
       { label: { fr: 'Direction photo & vidéo', en: 'Photo & video direction' }, meta: yrs('7') },
       { label: { fr: 'Identités visuelles', en: 'Visual identities' }, meta: yrs('15') },
-      { label: { fr: "Direction d'image (musique)", en: 'Image direction (music)' }, meta: yrs('7') },
+      {
+        label: { fr: "Direction d'image (musique)", en: 'Image direction (music)' },
+        meta: yrs('7'),
+      },
       { label: { fr: 'Scenography & events', en: 'Scenography & events' }, meta: yrs('6') },
     ],
   },
@@ -174,18 +188,39 @@ const SKILLS: SkillBlock[] = [
     rows: [
       { label: { fr: 'Photographie', en: 'Photography' }, meta: { fr: 'natif', en: 'native' } },
       { label: { fr: 'Vidéo / motion', en: 'Video / motion' }, meta: yrs('12') },
-      { label: { fr: 'Suite Adobe + Figma', en: 'Adobe Suite + Figma' }, meta: { fr: 'quotidien', en: 'daily' } },
-      { label: { fr: "Direction d'équipe créa", en: 'Creative team leadership' }, meta: { fr: '7+ pers', en: '7+ people' } },
+      {
+        label: { fr: 'Suite Adobe + Figma', en: 'Adobe Suite + Figma' },
+        meta: { fr: 'quotidien', en: 'daily' },
+      },
+      {
+        label: { fr: "Direction d'équipe créa", en: 'Creative team leadership' },
+        meta: { fr: '7+ pers', en: '7+ people' },
+      },
     ],
   },
   {
     title: { fr: 'Tech & IA', en: 'Tech & AI' },
     rows: [
-      { label: { fr: 'Conception UX/UI métier', en: 'Professional UX/UI design' }, meta: { fr: 'La Barre', en: 'La Barre' } },
-      { label: { fr: 'Pipelines IA gouvernés', en: 'Governed AI pipelines' }, meta: { fr: 'UPgraders', en: 'UPgraders' } },
-      { label: { fr: 'Shopify · Quanta Hive', en: 'Shopify · Quanta Hive' }, meta: { fr: 'opérationnel', en: 'operational' } },
-      { label: { fr: 'Prompts-systèmes versionnés', en: 'Versioned system prompts' }, meta: { fr: 'signature', en: 'signature' } },
-      { label: { fr: 'Notion · Linear · Git', en: 'Notion · Linear · Git' }, meta: { fr: 'quotidien', en: 'daily' } },
+      {
+        label: { fr: 'Conception UX/UI métier', en: 'Professional UX/UI design' },
+        meta: { fr: 'La Barre', en: 'La Barre' },
+      },
+      {
+        label: { fr: 'Pipelines IA gouvernés', en: 'Governed AI pipelines' },
+        meta: { fr: 'UPgraders', en: 'UPgraders' },
+      },
+      {
+        label: { fr: 'Shopify · Quanta Hive', en: 'Shopify · Quanta Hive' },
+        meta: { fr: 'opérationnel', en: 'operational' },
+      },
+      {
+        label: { fr: 'Prompts-systèmes versionnés', en: 'Versioned system prompts' },
+        meta: { fr: 'signature', en: 'signature' },
+      },
+      {
+        label: { fr: 'Notion · Linear · Git', en: 'Notion · Linear · Git' },
+        meta: { fr: 'quotidien', en: 'daily' },
+      },
     ],
   },
 ];
@@ -213,64 +248,119 @@ const CLIENTS = [
 export function CvClient() {
   const t = useT();
   const { lang } = useLang();
+  const fr = lang === 'fr';
 
   return (
-    <div className={`${styles.folioRoot} ${pageStudio.root}`}>
+    <div className={styles.folioRoot} lang={lang}>
       <FolioTopbar active="cv" />
 
       <main id="contenu" className={styles.page}>
         <section className={styles.cvHead} id="profil">
           <div>
             <div className={styles.cvEyebrow}>{t.cv.eyebrow}</div>
-            <div className={styles.cvDownloads} data-print-hide="true">
-              <CvDownload placement="resume" />
-              <a className={styles.pdfBtn} href="/cv.pptx" download="Alexandre-Djengue-CV.pptx">
-                CV · PPTX ↓
-              </a>
-              <Link className={styles.pdfBtn} href="/tech">
-                {lang === 'fr' ? 'Folio tech' : 'Tech folio'} →
-              </Link>
-            </div>
             <h1 className={styles.cvName}>
               Alexandre <em>Djengue</em>
             </h1>
-            <p className={styles.cvTag}>{t.cv.tag}</p>
+            <p className={styles.cvTag}>{fr ? 'Directeur de la création' : 'Creative Director'}</p>
+            <p className={styles.summary}>
+              {fr
+                ? 'Je dirige le département création de MATANGA Agency à Douala. Chez UPgraders, que j’ai cofondée, je conçois aussi les outils qui accompagnent les équipes du brief à la production.'
+                : 'I lead the creative department at MATANGA Agency in Douala. At UPgraders, the agency I co-founded, I also design the tools teams use from brief to production.'}
+            </p>
+            <div className={styles.cvDownloads} data-print-hide="true">
+              <CvDownload placement="resume" />
+              <a
+                className={styles.portfolio}
+                href="/folio.pdf"
+                download="Alexandre-Djengue-Portfolio.pdf"
+              >
+                {fr ? 'Télécharger le portfolio' : 'Download portfolio'} <small>PDF</small> ↓
+              </a>
+            </div>
+            <div className={styles.versions}>
+              <a href="/cv.pptx" download="Alexandre-Djengue-CV.pptx">
+                {fr ? 'Archive CV · PPTX' : 'Archived CV · PPTX'} ↓
+              </a>
+              <Link href="/tech">
+                {fr ? 'Outils et expériences' : 'Tools and experiments'} <Arrow diagonal />
+              </Link>
+            </div>
           </div>
-          <dl className={styles.cvMeta}>
+          <figure className={styles.portrait}>
+            <Image
+              src="/portrait-p2.jpg"
+              width={1333}
+              height={2000}
+              sizes="(max-width: 760px) 82vw, 36vw"
+              alt="Alexandre Djengue"
+              priority
+            />
+            <figcaption>
+              Xtincell <span>Douala, Cameroun</span>
+            </figcaption>
+          </figure>
+        </section>
+        <dl className={styles.cvMeta}>
+          <div>
             <dt>{t.cv.born}</dt>
             <dd>{t.cv.bornV}</dd>
+          </div>
+          <div>
             <dt>{t.cv.base}</dt>
             <dd>{t.cv.baseV}</dd>
+          </div>
+          <div>
             <dt>WhatsApp {CONTACT.whatsappLabel}</dt>
             <dd>
               <a href={CONTACT.whatsappLink} target="_blank" rel="noreferrer">
                 {CONTACT.whatsappDisplay}
               </a>
             </dd>
+          </div>
+          <div>
             <dt>WhatsApp {CONTACT.whatsappSecondaryLabel}</dt>
             <dd>
               <a href={CONTACT.whatsappSecondaryLink} target="_blank" rel="noreferrer">
                 {CONTACT.whatsappSecondaryDisplay}
               </a>
             </dd>
+          </div>
+          <div>
             <dt>Email</dt>
             <dd>
               <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
             </dd>
+          </div>
+          <div>
             <dt>LinkedIn</dt>
-            <dd><a href={CONTACT.linkedinLink} target="_blank" rel="noreferrer">{CONTACT.linkedinDisplay}</a></dd>
+            <dd>
+              <a href={CONTACT.linkedinLink} target="_blank" rel="noreferrer">
+                {CONTACT.linkedinDisplay}
+              </a>
+            </dd>
+          </div>
+          <div>
             <dt>{t.cv.igweb}</dt>
             <dd>{t.cv.igwebV}</dd>
-          </dl>
-        </section>
-        <PageIndex items={[{ id: 'profil', fr: 'Profil', en: 'Profile' }, { id: 'parcours', fr: 'Parcours', en: 'Experience' }, { id: 'competences', fr: 'Compétences', en: 'Skills' }, { id: 'references', fr: 'Références', en: 'References' }, { id: 'langues', fr: 'Langues', en: 'Languages' }]} />
+          </div>
+        </dl>
+        <PageIndex
+          items={[
+            { id: 'profil', fr: 'Profil', en: 'Profile' },
+            { id: 'produit', fr: 'Projets', en: 'Projects' },
+            { id: 'parcours', fr: 'Parcours', en: 'Experience' },
+            { id: 'competences', fr: 'Compétences', en: 'Skills' },
+            { id: 'references', fr: 'Références', en: 'References' },
+            { id: 'langues', fr: 'Langues', en: 'Languages' },
+          ]}
+        />
 
         <section className={styles.section} id="approche">
-          <div className={styles.sectionHead}>
+          <h2 className={styles.sectionHead}>
             <span className="num">{t.cv.s1num}</span>
             {t.cv.s1a}
             <span className="title">{t.cv.s1b}</span>
-          </div>
+          </h2>
           <div className={styles.sectionBody}>
             <p className={styles.lede} dangerouslySetInnerHTML={{ __html: t.cv.s1lede }} />
             <ul className={styles.pillars}>
@@ -299,28 +389,60 @@ export function CvClient() {
           </div>
         </section>
 
-        <section className={styles.productCase} aria-labelledby="la-barre-cv" id="produit">
-          <div>
-            <p>{lang === 'fr' ? 'Réalisation produit / 2026' : 'Product work / 2026'}</p>
-            <h2 id="la-barre-cv">{lang === 'fr' ? 'La Barre, au sein de Shinkiro.' : 'La Barre, within Shinkiro.'}</h2>
-            <p>{lang === 'fr'
-              ? 'Concevoir l’outil de son métier : relier brief, création et décision dans un même espace de travail. Conception produit, direction UX/UI et développement assisté par IA.'
-              : 'Designing the tool of my own profession: connecting briefs, creative work and decisions in one workspace. Product conception, UX/UI direction and AI-assisted development.'}</p>
-          </div>
-          <Link href="/work/la-barre">{lang === 'fr' ? 'Voir le cas La Barre' : 'View the La Barre case study'} ↗</Link>
+        <section
+          className={styles.productCase}
+          id="produit"
+          aria-label={fr ? 'Projets choisis' : 'Selected projects'}
+        >
+          {(
+            [
+              [
+                'shinkiro',
+                'Shinkiro',
+                '/work/cases/shinkiro/flotte.webp',
+                fr ? 'Direction du programme' : 'Programme lead',
+              ],
+              [
+                'la-barre',
+                'La Barre',
+                '/scenes/la-barre-02.webp',
+                fr ? 'Conception produit et UX/UI' : 'Product and UX/UI design',
+              ],
+              [
+                'neo-kinara',
+                'NEO-KINARA',
+                '/medias-wiki/projets/neo-kinara/03.webp',
+                fr ? 'Création d’univers' : 'Worldbuilding',
+              ],
+            ] as const
+          ).map(([slug, name, image, role]) => (
+            <Link key={slug} href={'/work/' + slug}>
+              <Image src={image} alt="" width={800} height={550} unoptimized />
+              <div>
+                <span>{role}</span>
+                <strong>
+                  {name} <Arrow diagonal />
+                </strong>
+              </div>
+            </Link>
+          ))}
         </section>
 
         <section className={styles.section} id="parcours">
-          <div className={styles.sectionHead}>
+          <h2 className={styles.sectionHead}>
             <span className="num">{t.cv.s2num}</span>
             {t.cv.s2a}
             <span className="title">{t.cv.s2b}</span>
-          </div>
+          </h2>
           <div className={styles.sectionBody}>
             <ul className={styles.tl}>
               {PARCOURS.map((entry) => (
                 <li key={`${entry.when}-${pick(entry.org, lang)}`}>
-                  <div className="when">{entry.when}</div>
+                  <div className="when">
+                    {entry.when.endsWith('…')
+                      ? (fr ? 'Depuis ' : 'Since ') + entry.when.slice(0, 4)
+                      : entry.when}
+                  </div>
                   <div className="what">
                     <span className="org">{pick(entry.org, lang)}</span>
                     <span className="role">
@@ -344,16 +466,16 @@ export function CvClient() {
         </section>
 
         <section className={styles.section} id="competences">
-          <div className={styles.sectionHead}>
+          <h2 className={styles.sectionHead}>
             <span className="num">{t.cv.s3num}</span>
             {t.cv.s3a}
             <span className="title">{t.cv.s3b}</span>
-          </div>
+          </h2>
           <div className={styles.sectionBody}>
             <div className={styles.skills}>
               {SKILLS.map((block) => (
                 <div className={styles.skillBlock} key={pick(block.title, lang)}>
-                  <h4>{pick(block.title, lang)}</h4>
+                  <h3>{pick(block.title, lang)}</h3>
                   <ul>
                     {block.rows.map((row) => (
                       <li key={pick(row.label, lang)}>
@@ -369,11 +491,11 @@ export function CvClient() {
         </section>
 
         <section className={styles.section} id="references">
-          <div className={styles.sectionHead}>
+          <h2 className={styles.sectionHead}>
             <span className="num">{t.cv.s4num}</span>
             {t.cv.s4a}
             <span className="title">{t.cv.s4b}</span>
-          </div>
+          </h2>
           <div className={styles.sectionBody}>
             <div className={styles.clients}>
               {CLIENTS.map((c) => (
@@ -384,11 +506,11 @@ export function CvClient() {
         </section>
 
         <section className={styles.section} id="langues">
-          <div className={styles.sectionHead}>
+          <h2 className={styles.sectionHead}>
             <span className="num">{t.cv.s5num}</span>
             {t.cv.s5a}
             <span className="title">{t.cv.s5b}</span>
-          </div>
+          </h2>
           <div className={styles.sectionBody}>
             <ul className={styles.pillars}>
               <li>
@@ -421,12 +543,17 @@ export function CvClient() {
           </div>
         </section>
 
-
-
         <div className={styles.socialRow}>
           <span className={styles.slLabel}>{t.social.everywhere}</span>
           <a className={styles.sbtn} href={CONTACT.instagram} target="_blank" rel="noreferrer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" width="16" height="16">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              width="16"
+              height="16"
+            >
               <rect x="3" y="3" width="18" height="18" rx="5" />
               <circle cx="12" cy="12" r="4" />
               <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />

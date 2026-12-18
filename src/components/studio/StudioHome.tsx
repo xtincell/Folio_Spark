@@ -626,10 +626,13 @@ export function StudioHome() {
             </p>
             <div className={s.profileActions}>
               <CvDownload placement="profile" />
-              <Link href="/cv">
-                {L('Voir le parcours', 'View résumé')} <Arrow diagonal />
-              </Link>
+              <a href="/folio.pdf" download="Alexandre-Djengue-Portfolio.pdf">
+                {L('Télécharger le portfolio', 'Download portfolio')} · PDF ↓
+              </a>
             </div>
+            <Link href="/cv">
+              {L('Voir le parcours', 'View résumé')} <Arrow diagonal />
+            </Link>
             <p>
               {L(
                 'Pour Bonnet Rouge, le travail commence avant le shooting. Avec l’équipe, je prépare les gestes et les expressions dont on aura besoin pour les prochaines campagnes. Je dirige ensuite la séance et je sélectionne les images que les directeurs artistiques pourront réutiliser.',
@@ -698,7 +701,7 @@ export function StudioHome() {
               'Projects, context, credits. And the archives that tell the rest of the story.',
             )}
           </p>
-          <a className={s.textLink} href="/folio.pdf" download>
+          <a className={s.textLink} href="/folio.pdf" download="Alexandre-Djengue-Portfolio.pdf">
             {L('Télécharger le folio', 'Download portfolio')} (PDF) ↓
           </a>
         </div>

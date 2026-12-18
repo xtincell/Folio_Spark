@@ -1283,3 +1283,15 @@ a.cvDownload[data-placement='profile'] {
     display: inline;
   }
 }
+.downloads a[href='/folio.pdf'] {
+  color: var(--ink);
+  background: var(--orange);
+  border: 0;
+  font-weight: 600;
+  padding: 0.9em 1.1em;
+  min-height: 46px;
+}
+.downloads a[href='/folio.pdf']:hover {
+  background: var(--ink);
+  color: var(--paper);
+}

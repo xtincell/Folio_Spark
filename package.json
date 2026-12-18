@@ -17,6 +17,7 @@
     "check:interactions": "node scripts/check-studio-interactions.mjs",
     "wiki": "node scripts/wiki-build.mjs",
     "wiki:check": "node scripts/wiki-build.mjs --check",
+    "cv:pdf": "tsx scripts/build-cv-pdf.mjs",
     "folio:pdf": "tsx scripts/build-folio-pdf.mjs",
     "prebuild": "npm run folio:pdf",
     "predev": "npm run folio:pdf"

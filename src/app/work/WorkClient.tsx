@@ -98,11 +98,11 @@ export function WorkClient({
             )}
           </p>
           <div className={s.downloads}>
-            <a href="/folio.pdf" download>
-              {L('Folio PDF ↓', 'Portfolio PDF (French) ↓')}
+            <a href="/folio.pdf" download="Alexandre-Djengue-Portfolio.pdf">
+              {L('Télécharger le portfolio · PDF ↓', 'Download portfolio · PDF ↓')}
             </a>
             <a href="/folio.pptx" download>
-              Folio PPTX ↓
+              {L('Archive PPTX', 'PPTX archive')} ↓
             </a>
           </div>
         </div>
