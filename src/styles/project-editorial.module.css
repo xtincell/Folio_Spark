@@ -356,3 +356,101 @@
     font-size: 12px;
   }
 }
+.selectionGrid {
+  display: grid;
+  gap: 5vw 3vw;
+}
+.selection .selectionGrid article {
+  grid-column: auto;
+  max-width: 100%;
+}
+.selectionGrid article:not(:first-child) .studyLink {
+  display: block;
+  height: 100%;
+  padding: 0 0 2.7vw;
+}
+.selectionGrid article:first-child {
+  grid-column: 1/-1;
+}
+.selectionGrid article:first-child .studyLink {
+  grid-template-columns: 1.7fr 1fr;
+  padding: 0 0 4vw;
+  gap: 4vw;
+}
+.selectionGrid .studyLink .print,
+.selectionGrid article:nth-child(even) .studyLink .print {
+  transform: none;
+  overflow: hidden;
+  box-shadow: none;
+  padding: 0;
+  background: #181715;
+}
+.selectionGrid article:not(:first-child) .print {
+  margin-bottom: 1.7vw;
+}
+.print:before {
+  display: none;
+}
+.print img {
+  aspect-ratio: 1.67;
+  object-fit: cover;
+  transition: scale 0.72s;
+}
+.print span {
+  position: absolute;
+  right: 2%;
+  bottom: 4%;
+  background: #151310db;
+  padding: 0.45em 0.84em;
+  color: white;
+  font: 400 11px/1.5 var(--mono);
+  text-transform: uppercase;
+}
+.selectionGrid article:not(:first-child) h3 {
+  font-size: clamp(40px, 4.6vw, 106px);
+}
+.selectionGrid .studyLink .readingReason {
+  max-width: 39ch;
+}
+@media (max-width: 760px) {
+  .selectionGrid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .selectionGrid article:first-child .studyLink {
+    display: block;
+  }
+  .selectionGrid .studyLink .print {
+    margin-bottom: 20px !important;
+  }
+  .selectionGrid article .studyLink.studyLink {
+    padding-bottom: 36px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .studyLink:hover .print img {
+    scale: 1.05;
+  }
+  @supports (animation-timeline: view()) {
+    .print {
+      animation: expose linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+    @keyframes expose {
+      from {
+        clip-path: inset(0 0 24%);
+        translate: 0 26px;
+      }
+      to {
+        clip-path: inset(0);
+        translate: 0 0;
+      }
+    }
+  }
+}
+.originalTitle {
+  font: 400 clamp(36px, 4vw, 96px)/1 var(--title);
+  margin: 18px 0;
+  letter-spacing: -0.035em;
+}

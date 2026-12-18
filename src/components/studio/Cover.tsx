@@ -1,5 +1,6 @@
 'use client';
 
+import { Projection } from './Projection';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useLang } from '@/lib/i18n';
@@ -81,7 +82,7 @@ export function Cover() {
   const { lang } = useLang();
   const fr = lang === 'fr';
   return (
-    <section id="top" className={s.cover} lang={lang}>
+    <Projection coverClass={s.cover!}>
       <div className={s.intro}>
         <p className={s.kicker}>
           {fr ? 'Directeur de la création' : 'Creative director'}
@@ -109,6 +110,6 @@ export function Cover() {
       </div>
       <Collage />
       <span className={s.srOnly}>Alexandre « Xtincell » Djengue</span>
-    </section>
+    </Projection>
   );
 }

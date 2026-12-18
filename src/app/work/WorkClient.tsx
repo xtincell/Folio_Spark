@@ -8,8 +8,7 @@ import Link from 'next/link';
 import { useLang, pick } from '@/lib/i18n';
 import { StudioShell, ProjectCard, Arrow } from '@/components/studio/Studio';
 import s from '@/styles/studio.module.css';
-import { PROJECT_PRESENTATIONS } from '@/lib/project-presentations';
-import { SELECTED_PROJECTS } from '@/components/folio/data/project-editorial';
+import { dossiers } from '@/components/studio/dossiers';
 import e from '@/styles/project-editorial.module.css';
 
 export function WorkClient({
@@ -67,7 +66,7 @@ export function WorkClient({
       ),
     [projects, filter, query, lang],
   );
-  const selected = SELECTED_PROJECTS.flatMap((reading) => {
+  const selected = dossiers.flatMap((reading) => {
     const project = projects.find((p) => p.slug === reading.slug);
     return project ? [{ project, reading }] : [];
   });
@@ -94,8 +93,8 @@ export function WorkClient({
         <div className={s.pageIntro}>
           <p>
             {L(
-              'Cinq projets pour entrer dans ma pratique. Les campagnes, le terrain, le commerce, la marque et l’outil. L’index complet reste à portée de main.',
-              'Five projects to explore my practice: campaigns, the field, retail, brand and tools. The full index is always within reach.',
+              'Du panneau dans la rue à la carte à jouer, onze projets racontés à travers les décisions que j’ai prises avec mes équipes.',
+              'From street billboards to playing cards, eleven projects told through the decisions I made with my teams.',
             )}
           </p>
           <div className={s.downloads}>
@@ -126,30 +125,29 @@ export function WorkClient({
       </nav>
       {view === 'selection' ? (
         <section className={e.selection} aria-label={L('La sélection', 'Selected work')}>
-          <h2 className={s.srOnly}>{L('Cinq projets choisis', 'Five selected projects')}</h2>
+          <h2 className={s.srOnly}>{L('Onze projets choisis', 'Eleven selected projects')}</h2>
           <div className={e.selectionGrid}>
             {selected.map(({ project, reading }, i) => (
               <article key={project.slug}>
                 <Link href={'/work/' + project.slug} className={e.studyLink}>
                   <div className={e.print}>
                     <Image
-                      src={PROJECT_PRESENTATIONS[project.slug] || project.hero}
+                      src={reading.cover}
+                      unoptimized
                       width={1440}
                       height={1080}
                       sizes="(max-width:760px) 92vw, 48vw"
                       alt={pick(project.name, lang)}
                       priority={i === 0}
                     />
-                    <span>
-                      {L('Mise en situation · ImageGen', 'Presentation mockup · ImageGen')}
-                    </span>
+                    <span>{L('Mise en situation', 'Presentation mockup')}</span>
                   </div>
                   <div>
                     <small>
-                      0{i + 1} / 0{selected.length}　·　{project.year}
+                      {String(i + 1).padStart(2, '0')} / {selected.length}　·　{project.year}
                     </small>
-                    <h3>{pick(project.name, lang).split(' — ')[0]}</h3>
-                    <p className={e.readingReason}>{pick(reading.reason, lang)}</p>
+                    <h3>{reading.name}</h3>
+                    <p className={e.readingReason}>{reading.question[lang === 'fr' ? 0 : 1]}</p>
                     <span className={e.readCase}>
                       {L('Lire l’étude de cas', 'Read the case study')} <Arrow diagonal />
                     </span>

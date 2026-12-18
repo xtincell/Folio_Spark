@@ -172,6 +172,162 @@ export const SELECTED_PROJECTS: ProjectReading[] = [
 
 const additionalReadings: ProjectReading[] = [
   {
+    slug: 'goodlocs',
+    reason: {
+      fr: 'On reconnaît ife au premier regard. Et le soin au premier geste.',
+      en: 'The lettering says ife. The gesture says which product.',
+    },
+    title: {
+      fr: 'On reconnaît ife au premier regard. Et le soin au premier geste.',
+      en: 'The lettering says ife. The gesture says which product.',
+    },
+    challenge: {
+      fr: 'Sur le présentoir, les flacons forment une famille. Sur une publication, l’huile peut se retrouver seule, réduite à quelques centimètres. Que reste-t-il de la gamme à cette taille ?',
+      en: 'The bottles sit together on display. In a social post the oil might appear alone, just a few centimetres tall. What still identifies it as part of the range?',
+    },
+    choice: {
+      fr: 'Le nom reste en clair sur fond noir. Pour différencier les soins, la photo laisse voir le flacon en entier, jusqu’à l’embout. Même en petit, on distingue le produit qui se pulvérise de celui qui se dose goutte à goutte.',
+      en: 'The name stays light against a black label. The shot includes each bottle right up to the tip. Even in a small image you can tell which product sprays and which you apply drop by drop.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/goodlocs/04.webp',
+        caption: {
+          fr: 'Les silhouettes se détachent sur les socles blancs.',
+          en: 'White plinths set off the silhouettes.',
+        },
+      },
+      {
+        src: '/work/cases/goodlocs/03.webp',
+        caption: {
+          fr: 'Dans l’offre promotionnelle, le flacon tient dans un seul des deux cadres.',
+          en: 'In the promotional offer, the bottle fills just one of the two frames.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'robuste-packaging',
+    reason: { fr: 'Un lapin, trois formules.', en: 'One rabbit, three formulas.' },
+    title: { fr: 'Un lapin, trois formules.', en: 'One rabbit, three formulas.' },
+    challenge: {
+      fr: 'Une fois le sac pour lapin repéré, le choix continue. Un éleveur qui cherche la formule « Croissance » doit encore la distinguer de « Démarrage ».',
+      en: 'Finding rabbit feed is only the first step. A breeder looking for the grower feed still has to distinguish it from the starter formula.',
+    },
+    choice: {
+      fr: 'Le haut du sac répond à la première question avec la silhouette de l’animal. La seconde se joue plus bas, sous le mot « Lapin », où le nom de la formule reprend la couleur du bandeau. Le lapin garde sa place, même quand la recette change.',
+      en: 'The animal at the top answers the first question. Farther down, the formula name below “Lapin” matches the colour of the band. The rabbit stays in the same place as the recipe changes.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/robuste-packaging/01.webp',
+        caption: {
+          fr: 'Simulation des trois références pour lapin, alignées à la même échelle.',
+          en: 'Mockup of all three rabbit feed options shown at the same scale.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'cap-esterias',
+    reason: {
+      fr: 'Le soleil donne sa couleur au verre.',
+      en: 'The sun lends its colour to the glass.',
+    },
+    title: {
+      fr: 'Le soleil donne sa couleur au verre.',
+      en: 'The sun lends its colour to the glass.',
+    },
+    challenge: {
+      fr: 'Sur l’affiche, les trois amies attirent le regard. Comment donner envie de goûter le rosé et permettre de retrouver la bouteille en rayon ?',
+      en: 'The three friends catch your eye on the poster. How can it make you want to taste the rosé and recognise the bottle on the shelf?',
+    },
+    choice: {
+      fr: 'La lumière du soir passe à travers les verres et reprend la teinte du vin. Le goulot rejoint le cercle des mains. Sur le packshot, la lumière devient neutre pour qu’on puisse comparer les robes et les étiquettes.',
+      en: 'The evening light passes through the glasses, echoing the wine’s colour. The neck of the bottle reaches into the circle of hands. A neutral pack shot lets us compare the wines and their labels.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/cap-esterias/01.webp',
+        caption: {
+          fr: 'L’affiche réunit le geste, le produit et la signature.',
+          en: 'The toast, the product and the campaign line share the poster.',
+        },
+      },
+      {
+        src: '/work/cases/cap-esterias/04.webp',
+        caption: { fr: 'Les trois bouteilles sur fond blanc.', en: 'The three bottles on white.' },
+      },
+    ],
+  },
+  {
+    slug: 'ecobank',
+    reason: {
+      fr: 'Ce qui reste fixe quand le sujet change.',
+      en: 'What stays put when the subject changes.',
+    },
+    title: {
+      fr: 'Ce qui reste fixe quand le sujet change.',
+      en: 'What stays put when the subject changes.',
+    },
+    challenge: {
+      fr: 'Comment faire cohabiter un message aux familles, un quiz sur les retraits et la signature des quarante ans d’Ecobank Centrafrique ?',
+      en: 'How can a message to families, a cash withdrawal quiz and Ecobank Central African Republic’s fortieth anniversary belong together?',
+    },
+    choice: {
+      fr: 'Le haut de l’image porte la banque et son anniversaire. Le bas signe la prise de parole. Entre les deux, la composition se plie au message. L’écran se partage pour montrer la distance entre un parent et son enfant. Le ciel au-dessus de l’agence laisse la place à la question du quiz.',
+      en: 'The bank and its anniversary sit at the top, with the signature below. In between, the layout adapts. A split screen shows the distance between a parent and a child. The sky above the branch leaves room for a quiz question.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/ecobank/06.webp',
+        caption: {
+          fr: 'Une conversation à distance en deux plans.',
+          en: 'A long-distance conversation in two shots.',
+        },
+      },
+      {
+        src: '/work/cases/ecobank/07.webp',
+        caption: {
+          fr: 'La question se lit dans le ciel au-dessus de l’agence.',
+          en: 'The question sits in the sky above the branch.',
+        },
+      },
+    ],
+  },
+  {
+    slug: 'tcg-bonnet-rouge',
+    reason: {
+      fr: 'Les coins appartiennent aux joueurs.',
+      en: 'The corners belong to the players.',
+    },
+    title: { fr: 'Les coins appartiennent aux joueurs.', en: 'The corners belong to the players.' },
+    challenge: {
+      fr: 'Quand les cartes se chevauchent, le joueur ne voit parfois qu’un coin. Où raconter l’histoire de Bonnet Rouge sans gêner la lecture de sa main ?',
+      en: 'When the cards overlap, a player may see only a corner. Where can Bonnet Rouge tell its story while keeping the hand easy to read?',
+    },
+    choice: {
+      fr: 'Deux réserves blanches laissent les valeurs à découvert. Le pagne rouge encadre les scènes de vie camerounaises. Sur le roi, l’illustration change même de sens pour accueillir les deux côtés de la table.',
+      en: 'Two white corners keep the values clear. Red fabric frames scenes of everyday life in Cameroon. The king even turns the illustration sideways to fit both sides of the table.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/tcg-bonnet-rouge/06.webp',
+        caption: {
+          fr: 'Le roi, avec ses deux indices tête-bêche.',
+          en: 'The king, with its values at opposite corners.',
+        },
+      },
+      {
+        src: '/work/cases/tcg-bonnet-rouge/01.webp',
+        caption: {
+          fr: 'Simulation de la partie avec le paquet, la pioche et les règles.',
+          en: 'Mockup of a game with the pack, draw pile and rules.',
+        },
+      },
+    ],
+  },
+  {
     slug: 'nsia',
     reason: {
       fr: 'Parler aux membres d’une tontine depuis un panneau de rue.',

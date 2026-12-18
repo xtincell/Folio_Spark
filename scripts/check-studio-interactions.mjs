@@ -20,6 +20,14 @@ try {
   assert.equal(await page.evaluate(button => document.activeElement === button, menu), true);
   console.log('PASS mobile menu: Escape closes and restores focus');
 
+  await page.click('button[aria-label="Projection suivante"]')
+  await page.waitForSelector('#top a[href="/work/friesland-campina"]')
+  await page.click('button[aria-label="Projection précédente"]')
+  await page.waitForSelector('button[aria-label="Portrait d’Alexandre"][aria-pressed=true]')
+  await page.click('#puissance-lactee button[aria-label]')
+  await page.waitForFunction(()=>document.querySelector('#puissance-lactee [data-slot="0"]')?.src.endsWith('05.webp'))
+  console.log('PASS cover controls and interactive deck')
+
   await page.waitForSelector('[data-study]');
   assert.equal(await page.$$eval('[data-study]', rows => rows.length), 6);
   for (const story of await page.$$('[data-study]')) {
@@ -54,7 +62,7 @@ try {
   await page.waitForFunction(() => document.documentElement.lang === 'en');
   assert.match(await page.$eval('h1', h => h.textContent), /The idea/);
   await page.waitForSelector('section[aria-label="Selected work"]');
-  assert.equal(await page.$$eval('section[aria-label="Selected work"] a[href^="/work/"]', links => links.length), 5);
+  assert.equal(await page.$$eval('section[aria-label="Selected work"] a[href^="/work/"]', links => links.length), 11);
   await page.click('nav[aria-label="Choose a way to explore"] button:nth-of-type(2)');
   await page.waitForSelector('input[type="search"]');
   const total = await page.$eval('[role="status"]', el => Number.parseInt(el.textContent));
@@ -83,6 +91,16 @@ try {
   await page.waitForSelector('dialog[open]', { hidden: true });
   assert.equal(await page.evaluate(button => document.activeElement === button, image), true);
   console.log('PASS image viewer: opens, focuses close, Escape restores focus');
+
+  await page.click('#sequence button[aria-label="A different market."]')
+  await page.waitForFunction(()=>document.querySelector('#sequence img[aria-hidden=false]')?.src.endsWith('/scenes/friesland-campina-hero.webp'))
+  await page.click('#sequence button[class*="mode"]')
+  await page.waitForFunction(()=>document.querySelector('#sequence img[aria-hidden=false]')?.src.endsWith('/work/cases/friesland-campina/hero.webp'))
+  await page.click('#sequence button[aria-label^="Enlarge"]')
+  await page.waitForSelector('dialog[open]')
+  assert.ok(await page.$eval('dialog[open] img',img=>img.src.endsWith('/work/cases/friesland-campina/hero.webp')))
+  await page.keyboard.press('Escape')
+  console.log('PASS case study sequence, original artwork and zoom')
 
   await go('/');
   await page.waitForSelector('video');

@@ -29,7 +29,15 @@ Les polices sont locales. La typographie manuscrite du nom est une composition e
 
 La page d’accueil présente six études à travers trois chapitres. Chaque carrousel doit garder ses textes FR et EN, son crédit et son lien vers le dossier complet. Les légendes des simulations doivent rester visibles. Le travail de Brand Manager et les créations retail de 2025 chez Motion19 restent distincts.
 
-Dans `/work`, cinq planches présentent la sélection et l’index donne accès aux 39 dossiers publics. Les informations métier viennent de `cases.ts`. Les lectures commentées de FrieslandCampina, du KOF, de Motion19, de SPAWT, de La Barre et de NSIA sont dans `project-editorial.ts`. Le premier visuel du dossier est une création source. La planche de présentation vient ensuite avec sa légende. Ne jamais déduire des résultats commerciaux de ces images.
+La pellicule de couverture alterne le portrait et sept projets. La sélection manuelle suspend la lecture, tout comme l’ouverture du film. La préférence de mouvement réduit laisse les commandes disponibles. La table de jeu à la fin de « La fabrique » met en main trois cartes du dossier Puissance Lactée.
+
+Dans `/work`, la sélection réunit onze études. L’index conserve les 39 projets publics. Les informations métier viennent de `cases.ts`. Les choix de création documentés par des pièces sont dans `project-editorial.ts`. Le rôle vient de la fiche ou, pour les fiches courtes, de la discipline renseignée.
+
+Chaque étude débute par une mise en situation, puis montre l’original, les crédits, une question de création et les étapes commentées. `src/components/studio/dossiers.ts` associe chacune des 36 étapes à un fichier, à ses deux légendes et à son statut. Les commentaires portent sur le travail visible. Aucun résultat commercial ne peut être déduit d’une simulation.
+
+## Mises en situation
+
+Les cinq décors vierges de `scripts/folio/scenes` ont été créés avec ImageGen. Le script `render.mjs` y projette les fichiers source des projets, avec correction de perspective et modulation de la lumière. Les 17 rendus de `public/scenes` sont indépendants du PDF. Dans une séquence, le préfixe `@` désigne une de ces projections. Le bouton « Voir l’original » retrouve le fichier correspondant dans `public/work/cases`. Pour les autres images, la légende indique s’il s’agit d’un original ou d’une simulation.
 
 ## Vérifier une évolution
 

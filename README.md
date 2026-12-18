@@ -11,6 +11,7 @@ npm install
 npm run dev               # http://localhost:1009
 npm run build             # production build
 npm run typecheck         # strict TS check
+node scripts/folio/scenes/render.mjs  # Recomposer les 17 mockups web depuis les originaux
 npm run lint              # next lint
 ```
 
@@ -32,8 +33,8 @@ Pour actualiser une fiche, vérifier d’abord les masters de campagne ou la ver
 
 | Route | Description |
 | --- | --- |
-| `/` | Portrait, trois chapitres, six études de cas, carnet, profil, showreel et publications |
-| `/work` | Sélection et index filtrable des projets |
+| `/` | Portrait animé, trois chapitres, six études de cas, cartes à jouer, carnet, profil, showreel et publications |
+| `/work` | Onze études en images et index filtrable des 39 projets |
 | `/work/[slug]` | Dossier, rôle, crédits et visuels |
 | `/galerie` | Collections photographiques et liens Pixieset |
 | `/cv` | Parcours professionnel et CV imprimable |

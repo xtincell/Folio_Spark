@@ -7,6 +7,8 @@ import { useLang, pick, type Bi } from '@/lib/i18n';
 import { agencyForCase } from '@/components/folio/agencyCredit';
 import { StudioShell, Arrow, SectionHeading, ProjectCard } from '@/components/studio/Studio';
 import s from '@/styles/studio.module.css';
+import { findDossier } from '@/components/studio/dossiers';
+import { CaseOpening, CaseSequence } from '@/components/studio/CaseSequence';
 import { PageIndex } from '@/components/studio/PageIndex';
 import { PROJECT_PRESENTATIONS } from '@/lib/project-presentations';
 import { readingForProject } from '@/components/folio/data/project-editorial';
@@ -38,6 +40,7 @@ export function CaseStudyClient({
   const dialog = useRef<HTMLDialogElement>(null);
   const [zoom, setZoom] = useState<{ src: string; alt: string } | null>(null);
   const title = pick(c.name, lang);
+  const book = findDossier(c.slug);
   const reading = readingForProject(c.slug);
   const evidence = reading?.evidence ?? [];
   const gallery = c.gallery.filter(
@@ -63,6 +66,13 @@ export function CaseStudyClient({
           },
         ]
       : []),
+    ...(c.slug === 'friesland-campina'
+      ? ['03', '06'].map((id) => ({
+          src: '/scenes/friesland-campina-' + id + '.webp',
+          alt: { fr: 'Affichage en rue · simulation ' + id, en: 'Street billboard · mockup ' + id },
+          span: 'full' as const,
+        }))
+      : []),
     ...gallery,
   ];
   const heroAlt = c.heroAlt ? pick(c.heroAlt, lang) : title;
@@ -74,12 +84,28 @@ export function CaseStudyClient({
       alt: item.alt ? pick(item.alt, lang) : title + ' · ' + (i + 1),
     })),
   ];
+  if (book) {
+    const scenes = [
+      { src: book.cover, alt: book.name + ' · ' + L('Simulation', 'Mockup') },
+      ...book.frames.map((f) => ({
+        src: f.src,
+        alt: f.title[lang === 'fr' ? 0 : 1] + (f.simulated ? L(' · Simulation', ' · Mockup') : ''),
+      })),
+    ];
+    for (const scene of scenes)
+      if (!images.some((item) => item.src === scene.src)) images.push(scene);
+  }
+  function openScene(src: string) {
+    setZoom(images.find((item) => item.src === src) ?? { src, alt: title });
+    dialog.current?.showModal();
+  }
   const current = zoom ? images.findIndex((item) => item.src === zoom.src) : -1;
   function advance(delta: number) {
     setZoom(images[(current + images.length + delta) % images.length]!);
   }
   const steps = [
     { id: 'projet', fr: 'Le projet', en: 'Project' },
+    ...(book ? [{ id: 'sequence', fr: 'En images', en: 'In pictures' }] : []),
     ...(reading?.title ? [{ id: 'parti-pris', fr: 'Le parti pris', en: 'Approach' }] : []),
     ...(narrative.length
       ? [
@@ -95,26 +121,35 @@ export function CaseStudyClient({
   ];
   return (
     <StudioShell>
+      {book && <CaseOpening book={book} year={c.year} open={() => openScene(book.cover)} />}
       <header className={s.caseHeader}>
-        <nav className={s.breadcrumb} aria-label={L('Fil d’Ariane', 'Breadcrumb')}>
-          <Link href="/work">← {L('Retour aux projets', 'Back to projects')}</Link>
-          <span>/</span>
-          <span>
-            {L('Étude de cas', 'Case study')} · {pick(HAT_LABEL[c.hat], lang)}
-          </span>
-        </nav>
+        {!book && (
+          <nav className={s.breadcrumb} aria-label={L('Fil d’Ariane', 'Breadcrumb')}>
+            <Link href="/work">← {L('Retour aux projets', 'Back to projects')}</Link>
+            <span>/</span>
+            <span>
+              {L('Étude de cas', 'Case study')} · {pick(HAT_LABEL[c.hat], lang)}
+            </span>
+          </nav>
+        )}
         <div className={s.caseSpread}>
           <div className={s.caseHeading}>
             <span>
               {c.year}
               {agency && ' · ' + agency}
             </span>
-            <h1>{title.split(' — ')[0]}</h1>
+            {book ? (
+              title.split(' — ')[0]!.toLowerCase() !== book.name.toLowerCase() && (
+                <h2 className={e.originalTitle}>{title.split(' — ')[0]}</h2>
+              )
+            ) : (
+              <h1>{title.split(' — ')[0]}</h1>
+            )}
             {title.includes(' — ') && <p>{title.split(' — ').slice(1).join(' — ')}</p>}
-            {c.role && (
+            {(c.role || book) && (
               <div>
                 <strong>{L('Mon rôle', 'My role')}</strong>
-                <p>{pick(c.role, lang)}</p>
+                <p>{pick(c.role ?? HAT_LABEL[c.hat], lang)}</p>
               </div>
             )}
           </div>
@@ -188,6 +223,7 @@ export function CaseStudyClient({
           </div>
         </dl>
       </section>
+      {book && <CaseSequence book={book} open={openScene} />}
       {reading?.title && (
         <section id="parti-pris" className={e.decision} aria-labelledby="decision-title">
           <header className={e.decisionHead}>

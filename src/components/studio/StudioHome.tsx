@@ -7,7 +7,9 @@ import { useLang, pick } from '@/lib/i18n';
 import { PRESS } from '@/components/folio/data/press';
 import { StudioShell, Arrow } from './Studio';
 import { Showreel } from './Showreel';
+import { findDossier } from './dossiers';
 import { Cover } from './Cover';
+import { CardTable } from './CardTable';
 
 import s from '@/styles/portrait.module.css';
 
@@ -111,11 +113,12 @@ function Story({ n, children }: { n: number; children?: ReactNode }) {
   const fr = lang === 'fr';
   const [index, setIndex] = useState(0);
   const touch = useRef<{ x: number; y: number } | null>(null);
-  const move = (delta: number) =>
-    setIndex((current) => (current + delta + story.frames.length) % story.frames.length);
-  const frame = story.frames[index]!;
-  const caption = frame[fr ? 1 : 2];
-  const product = story.slug === 'spawt';
+  const book = findDossier(story.slug)!;
+  const count = story.frames.length + 1;
+  const move = (delta: number) => setIndex((current) => (current + delta + count) % count);
+  const frame = story.frames[index - 1];
+  const caption = frame ? frame[fr ? 1 : 2] : fr ? 'Mise en situation' : 'Presentation mockup';
+  const product = frame && story.slug === 'spawt';
   const href = '/work/' + story.slug;
   return (
     <article className={s.study} data-study={story.slug} aria-label={story.name}>
@@ -124,7 +127,7 @@ function Story({ n, children }: { n: number; children?: ReactNode }) {
           className={s.artwork}
           href={href}
           aria-label={story.name}
-          data-project={story.slug}
+          data-project={frame ? story.slug : 'mockup'}
           onTouchStart={(event) => {
             const finger = event.touches[0];
             touch.current =
@@ -143,9 +146,10 @@ function Story({ n, children }: { n: number; children?: ReactNode }) {
           }}
         >
           <Image
-            key={frame[0]}
-            src={'/work/cases/' + story.slug + '/' + frame[0] + '.webp'}
-            alt={caption}
+            key={index}
+            unoptimized={!frame}
+            src={frame ? '/work/cases/' + story.slug + '/' + frame[0] + '.webp' : book.cover}
+            alt={story.name + ' · ' + caption}
             fill
             sizes="(max-width:760px) 95vw, 55vw"
             style={{ objectFit: 'contain' }}
@@ -165,7 +169,7 @@ function Story({ n, children }: { n: number; children?: ReactNode }) {
         </Link>
         <div className={s.frames}>
           <span aria-live="polite">
-            0{index + 1} / 0{story.frames.length}　{caption}
+            0{index + 1} / 0{count}　{caption}
           </span>
           <div>
             {[-1, 1].map((delta) => (
@@ -500,7 +504,7 @@ export function StudioHome() {
                 </summary>
                 <p>
                   {L(
-                    'Examiner une création et suivre les engagements sont deux activités différentes. La refonte les sépare. La revue rassemble la pièce, sa version, son responsable et le brief ; les retours client restent attachés aux livrables concernés.',
+                    'Examiner une création et suivre les engagements sont deux activités différentes. La refonte les sépare. La revue rassemble la pièce, sa version, son responsable et le brief. Les retours client restent attachés aux livrables concernés.',
                     'Reviewing creative work and tracking commitments are different activities. The redesign separates them. The review brings together the asset, its version, owner and brief; client feedback stays attached to the relevant deliverables.',
                   )}
                 </p>
@@ -514,6 +518,7 @@ export function StudioHome() {
         </div>
       </div>
 
+      <CardTable />
       <section className={s.notebook} id="carnet" lang={lang} aria-labelledby="carnet-title">
         <div className={s.notebookIndex}>
           <span className={s.overline}>
