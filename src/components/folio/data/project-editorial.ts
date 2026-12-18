@@ -32,8 +32,8 @@ export const SELECTED_PROJECTS: ProjectReading[] = [
       {
         src: '/work/cases/shinkiro/revue.webp',
         caption: {
-          fr: 'Portail Shinkiro · Le passage du diagnostic à la revue, puis à la production.',
-          en: 'Shinkiro portal · Moving from diagnosis to review and then to production.',
+          fr: 'Portail Shinkiro · Revue de deux versions d’une affiche dans l’exercice La Barre.',
+          en: 'Shinkiro portal · Reviewing two versions of a poster in the La Barre exercise.',
         },
       },
       {

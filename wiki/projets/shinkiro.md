@@ -6,7 +6,7 @@ casquette: "strategie"
 debut: 2026
 fin: 2026
 client: "upgraders"
-selection_images: ["public/work/cases/shinkiro/atelier.webp", "public/work/cases/shinkiro/bureau.webp", "public/work/cases/shinkiro/mobile.webp", "public/work/cases/shinkiro/accueil.webp", "public/work/cases/shinkiro/suite.webp", "public/work/cases/shinkiro/revue.webp", "public/work/cases/shinkiro/phase-method.webp", "public/work/cases/shinkiro/phase-company.webp", "public/work/cases/shinkiro/phase-execution.webp", "public/work/cases/shinkiro/phase-tools.webp", "public/work/cases/shinkiro/la-barre.webp", "public/work/cases/shinkiro/argos.webp"]
+selection_images: ["public/work/cases/shinkiro/atelier.webp", "public/work/cases/shinkiro/bureau.webp", "public/work/cases/shinkiro/mobile.webp", "public/work/cases/shinkiro/accueil.webp", "public/work/cases/shinkiro/suite.webp", "public/work/cases/shinkiro/revue.webp", "public/work/cases/shinkiro/catalogue.webp", "public/work/cases/shinkiro/galahad.webp", "public/work/cases/shinkiro/livraison.webp", "public/work/cases/shinkiro/phase-method.webp", "public/work/cases/shinkiro/phase-company.webp", "public/work/cases/shinkiro/phase-execution.webp", "public/work/cases/shinkiro/phase-tools.webp", "public/work/cases/shinkiro/la-barre.webp", "public/work/cases/shinkiro/argos.webp"]
 folio: "/work/shinkiro"
 repos: ["shinkiro"]
 sources: ["github:xtincell"]
@@ -49,6 +49,9 @@ Programme porté par UPgraders qui unifie méthode (ADVE), entreprise, exécutio
 <a href="../../public/work/cases/shinkiro/accueil.webp"><img src="../../public/work/cases/shinkiro/accueil.webp" alt="Shinkiro" width="240"></a>
 <a href="../../public/work/cases/shinkiro/suite.webp"><img src="../../public/work/cases/shinkiro/suite.webp" alt="Shinkiro" width="240"></a>
 <a href="../../public/work/cases/shinkiro/revue.webp"><img src="../../public/work/cases/shinkiro/revue.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/catalogue.webp"><img src="../../public/work/cases/shinkiro/catalogue.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/galahad.webp"><img src="../../public/work/cases/shinkiro/galahad.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/livraison.webp"><img src="../../public/work/cases/shinkiro/livraison.webp" alt="Shinkiro" width="240"></a>
 <a href="../../public/work/cases/shinkiro/phase-method.webp"><img src="../../public/work/cases/shinkiro/phase-method.webp" alt="Shinkiro" width="240"></a>
 <a href="../../public/work/cases/shinkiro/phase-company.webp"><img src="../../public/work/cases/shinkiro/phase-company.webp" alt="Shinkiro" width="240"></a>
 <a href="../../public/work/cases/shinkiro/phase-execution.webp"><img src="../../public/work/cases/shinkiro/phase-execution.webp" alt="Shinkiro" width="240"></a>

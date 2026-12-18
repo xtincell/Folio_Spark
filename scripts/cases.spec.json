@@ -34,12 +34,24 @@
         "en": "The suite. Search and filters for all 17 components."
       },
       "/work/cases/shinkiro/revue.webp": {
-        "fr": "La Barre dans Shinkiro. Cadrer, examiner, produire et apprendre.",
-        "en": "La Barre in Shinkiro. Define, review, produce and learn."
+        "fr": "Exercice de revue. Comparer les deux affiches de Shinkiro et trancher.",
+        "en": "Review exercise. Compare two Shinkiro posters and choose a direction."
       },
       "/work/cases/shinkiro/la-barre.webp": {
         "fr": "Démonstration de La Barre avec la campagne fictive Orvelle.",
         "en": "La Barre demonstration with the fictional Orvelle campaign."
+      },
+      "/work/cases/shinkiro/catalogue.webp": {
+        "fr": "Le catalogue, ici pour déployer une campagne dans plusieurs pays.",
+        "en": "The catalogue, shown here for a campaign across several countries."
+      },
+      "/work/cases/shinkiro/galahad.webp": {
+        "fr": "Galahad et les offres qui mobilisent ses agents.",
+        "en": "Galahad and the services that use its agents."
+      },
+      "/work/cases/shinkiro/livraison.webp": {
+        "fr": "Les pièces à réunir selon le support et l’étape de validation.",
+        "en": "Required assets by format and approval stage."
       }
     },
     "name_fr": "Shinkiro — du brief au jugement créatif",
@@ -50,10 +62,10 @@
     "client_en": "UPgraders",
     "context_fr": "Quand un brief passe de la stratégie à la création puis à la production, une question revient. Pourquoi a-t-on retenu cette piste ? Shinkiro part de ce moment fragile, où l’intention d’une marque risque de se perdre entre deux personnes, deux versions ou deux logiciels.",
     "context_en": "When a brief moves from strategy to creative work and production, one question keeps coming up. Why did we choose this direction? Shinkiro starts at that handover, where brand intent can get lost between people, versions or software.",
-    "process_fr": "J’ai pris la revue d’une création comme point de passage. La Fusée fournit le contexte de marque. La Barre place la proposition devant la personne qui doit trancher, avec le brief et les retours. Une décision peut alors être formulée pour la production. Radar sert au suivi des tâches. Argos conserve les références qui pourront nourrir le prochain projet. Pour rendre ce partage des responsabilités visible, le portail suit la fabrication d’un robot. On passe du dessin d’une seule main à la revue du modèle assemblé.",
-    "process_en": "I used creative review as the meeting point. La Fusée provides the brand context. La Barre puts the proposal, brief and feedback in front of the decision maker. The production team can then act on a clear decision. Radar tracks tasks. Argos keeps references for the next project. The portal illustrates those responsibilities through the design of a robot, from sketching one hand to reviewing the assembled model.",
-    "result_fr": "Le portail rassemble 17 composants et précise ce que chacun prend en charge. Dans La Barre, une fois la marque reliée, le brief reprend son contexte et distingue les éléments à confirmer. Le programme a été clos le 18 novembre 2026. La transmission des décisions à Radar et la reprise automatique du bilan dans le brief suivant restaient à construire.",
-    "result_en": "The portal maps 17 components and their responsibilities. Once a brand is linked, La Barre brings its context into the brief and flags what still needs confirmation. The programme closed on 18 November 2026. Automatic transfer of decisions to Radar and reuse of the previous review in the next brief remained unfinished.",
+    "process_fr": "Dans La Barre, la personne qui tranche a la création, le brief et les retours sous les yeux. Le portail permet d’essayer ce geste sur deux affiches. L’une montre le robot seul, l’autre montre aussi son concepteur. Laquelle respecte le brief ?",
+    "process_en": "La Barre brings the artwork, brief and feedback together for the person making the decision. Try it on the portal with two posters. One shows the robot alone. The other includes its designer. Which one meets the brief?",
+    "result_fr": "Le portail réunit 17 composants. Depuis le 12 novembre 2026, Radar lit les décisions dans La Barre. À la clôture du programme, le 18 novembre, la reprise automatique du bilan dans le brief suivant restait à construire.",
+    "result_en": "The portal maps 17 components. Radar started reading decisions from La Barre on 12 November 2026. When the programme closed on 18 November, the next brief still needed a way to bring in the previous review automatically.",
     "proofs": [
       {
         "url": "https://xtincell.powerupgraders.com/shinkiro/index.html",
@@ -77,6 +89,14 @@
         "label": {
           "fr": "La Barre dans Shinkiro",
           "en": "La Barre in Shinkiro"
+        }
+      },
+      {
+        "url": "https://github.com/xtincell/shinkiro/blob/main/docs/adr/SHK-0005-cablage-la-barre-radar.md",
+        "host": "GitHub",
+        "label": {
+          "fr": "La lecture des décisions par Radar",
+          "en": "How Radar reads decisions"
         }
       }
     ]

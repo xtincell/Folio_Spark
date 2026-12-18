@@ -37,7 +37,7 @@ Chaque étude identifie son visuel de couverture et présente le rôle, une ques
 
 ## Outils et expériences
 
-Shinkiro et NEO-KINARA ouvrent la sélection et figurent dans « La fabrique ». Ils ouvrent également le portfolio PDF, avec une page chacun. Le [portail Shinkiro](https://github.com/xtincell/shinkiro/tree/917ecc1/portail) illustre la direction de création par la conception d’un robot. Les illustrations utilisent les portraits d’Alexandre comme références. Les mises en situation sur écran et sur téléphone intègrent des captures de cette version du portail. Les portraits et la maquette de NEO-KINARA sont des recherches visuelles du fonds du projet. Le mini-jeu de l’ordinateur est indépendant de NEO-KINARA.
+Shinkiro et NEO-KINARA ouvrent la sélection et figurent dans « La fabrique ». Ils ouvrent également le portfolio PDF, avec une page chacun. Le [portail Shinkiro](https://github.com/xtincell/shinkiro/tree/6fdc413/portail) illustre la direction de création par la conception d’un robot. Les illustrations utilisent les portraits d’Alexandre comme références. Les mises en situation sur écran et sur téléphone intègrent des captures de cette version du portail. Les portraits et la maquette de NEO-KINARA sont des recherches visuelles du fonds du projet. Le mini-jeu de l’ordinateur est indépendant de NEO-KINARA.
 
 Les neuf autres fiches de `/tech` et leurs légendes se trouvent dans `src/app/tech/content.ts`. Les cinq galeries distinguent les versions d’un produit. Les quatre illustrations et l’ordinateur créés avec ImageGen sont sur fond transparent dans `public/tech`.
 
@@ -49,4 +49,4 @@ Les cinq décors vierges de `scripts/folio/scenes` ont été créés avec ImageG
 
 Relire les deux langues et parcourir le site au clavier et sur écran tactile. Vérifier les liens du sommaire, les six carrousels, le carnet, le changement de langue, la sélection, les filtres, les crédits et la visionneuse, le film et le brouillon de brief. Conserver une version statique si la personne demande la réduction des animations. Le détail des contrôles est dans le README.
 
-La copie navigable dans `public/shinkiro/` provient de `portail/site/` au commit `917ecc1` du dépôt Shinkiro. Elle conserve la licence UPgraders, ajoute un retour à l’étude et demande aux moteurs de ne pas l’indexer. Elle permet de consulter la version montrée dans les captures même si le domaine du programme évolue.
+La copie navigable dans `public/shinkiro/` provient de `portail/site/` au commit `6fdc413` du dépôt Shinkiro. Elle conserve la licence UPgraders, ajoute un retour à l’étude et demande aux moteurs de ne pas l’indexer. Elle permet de consulter la version montrée dans les captures même si le domaine du programme évolue.

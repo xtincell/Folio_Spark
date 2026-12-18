@@ -14242,6 +14242,9 @@
         "public/work/cases/shinkiro/accueil.webp",
         "public/work/cases/shinkiro/suite.webp",
         "public/work/cases/shinkiro/revue.webp",
+        "public/work/cases/shinkiro/catalogue.webp",
+        "public/work/cases/shinkiro/galahad.webp",
+        "public/work/cases/shinkiro/livraison.webp",
         "public/work/cases/shinkiro/phase-method.webp",
         "public/work/cases/shinkiro/phase-company.webp",
         "public/work/cases/shinkiro/phase-execution.webp",
@@ -14287,6 +14290,18 @@
         },
         {
           "src": "/work/cases/shinkiro/revue.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/catalogue.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/galahad.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/livraison.webp",
           "alt": "Shinkiro"
         },
         {
