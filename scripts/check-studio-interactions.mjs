@@ -20,9 +20,9 @@ try {
   assert.equal(await page.evaluate(button => document.activeElement === button, menu), true);
   console.log('PASS mobile menu: Escape closes and restores focus');
 
-  await page.waitForSelector('#direction article');
-  assert.equal(await page.$$eval('#direction article', rows => rows.length), 4);
-  for (const story of await page.$$('#direction article')) {
+  await page.waitForSelector('[data-study]');
+  assert.equal(await page.$$eval('[data-study]', rows => rows.length), 6);
+  for (const story of await page.$$('[data-study]')) {
     const [previous, next] = await story.$$('button');
     const image = () => story.$eval('img', img => img.alt);
     const start = await image();
@@ -33,11 +33,26 @@ try {
   }
   console.log('PASS selected project frames move in both directions');
 
+  for (const id of ['regard', 'direction', 'fabrique']) {
+    await page.click('a[href="#' + id + '"]');
+    await page.waitForFunction(id => document.querySelector('a[aria-current="location"]')?.hash === '#' + id, {}, id);
+  }
+  const notes = await page.$$('button[aria-controls="personal-note"]');
+  assert.equal(notes.length,3);
+  const titles = new Set();
+  for (const note of notes) {
+    await note.click();
+    await page.waitForFunction(node => node.getAttribute('aria-pressed') === 'true', {}, note);
+    titles.add(await page.$eval('#personal-note h3', h => h.textContent));
+  }
+  assert.equal(titles.size, 3);
+  console.log('PASS three chapters and all personal notes');
+
   await page.click('button[aria-label="Switch to English"]');
   await page.waitForFunction(() => document.documentElement.lang === 'en');
   await go('/work');
   await page.waitForFunction(() => document.documentElement.lang === 'en');
-  assert.match(await page.$eval('h1', h => h.textContent), /Work/);
+  assert.match(await page.$eval('h1', h => h.textContent), /The idea/);
   await page.waitForSelector('section[aria-label="Selected work"]');
   assert.equal(await page.$$eval('section[aria-label="Selected work"] a[href^="/work/"]', links => links.length), 5);
   await page.click('nav[aria-label="Choose a way to explore"] button:nth-of-type(2)');
@@ -59,6 +74,11 @@ try {
   await image.click();
   await page.waitForSelector('dialog[open]');
   assert.equal(await page.evaluate(() => document.activeElement?.tagName), 'BUTTON');
+  const original = await page.$eval('dialog[open] img', el => el.src);
+  await page.keyboard.press('ArrowRight');
+  await page.waitForFunction(src => document.querySelector('dialog[open] img')?.src !== src, {}, original);
+  await page.keyboard.press('ArrowLeft');
+  await page.waitForFunction(src => document.querySelector('dialog[open] img')?.src === src, {}, original);
   await page.keyboard.press('Escape');
   await page.waitForSelector('dialog[open]', { hidden: true });
   assert.equal(await page.evaluate(button => document.activeElement === button, image), true);
@@ -80,7 +100,7 @@ try {
   await page.keyboard.press('Escape');
   await page.waitForSelector('dialog[open]', { hidden: true });
   await page.waitForFunction(() => document.querySelector('video').paused);
-  assert.equal(await page.evaluate(() => document.activeElement?.id), 'showreel');
+  assert.equal(await page.evaluate(() => document.activeElement?.id), 'play-reel');
   console.log('PASS manual video play/pause, Escape pauses the reel and restores focus');
 
   await go('/tarifs');

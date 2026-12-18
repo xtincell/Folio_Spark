@@ -4,7 +4,6 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-import { FlameMark } from '@/components/folio/FlameMark';
 import { useLang, pick } from '@/lib/i18n';
 import { CONTACT } from '@/components/folio/data/contact';
 import { type CaseStudy, HAT_LABEL } from '@/components/folio/data/cases';
@@ -79,15 +78,16 @@ export function StudioHeader({ overlay = false }: { overlay?: boolean }) {
     };
   }, [open]);
   const mainLinks = [
-    ['/work', L('Projets', 'Work')],
+    ['/work', L('Études de cas', 'Case studies')],
     ['/galerie', L('Photographie', 'Photography')],
+    ['/tech', L('Outils', 'Tools')],
     ['/#profil', L('À propos', 'About')],
   ] as const;
   const links = [
     ...mainLinks,
     ['/cv', L('Parcours & CV', 'Résumé')],
     ['/tarifs', L('Tarifs & prestations', 'Pricing & services')],
-    ['/tech', L('Outils & expériences', 'Tools & experiments')],
+    ['/#carnet', L('Carnet personnel', 'Notebook')],
     ['/wiki', L('Archives', 'Archives (FR)')],
     ['/#contact', 'Contact'],
   ] as const;
@@ -109,8 +109,7 @@ export function StudioHeader({ overlay = false }: { overlay?: boolean }) {
         className={s.brand}
         aria-label={L('Alexandre Djengue — accueil', 'Alexandre Djengue — home')}
       >
-        <FlameMark size={43} animated={false} />
-        Alexandre Djengue
+        <Image src="/logo-spark.png" alt="Xtincell" width={160} height={90} priority />
       </Link>
       <nav className={s.desktopNav} aria-label={L('Navigation principale', 'Main navigation')}>
         {navLinks(mainLinks)}
@@ -159,11 +158,20 @@ export function StudioFooter() {
   return (
     <footer className={s.footer} id="contact" lang={lang}>
       <div className={s.footerTop}>
-        <span>Alexandre Djengue · Douala</span>
+        <span>
+          {L(
+            'Une collaboration commence par une conversation',
+            'A collaboration begins with a conversation',
+          )}
+        </span>
         <a href="#contenu">{L('Retour en haut', 'Back to top')} ↑</a>
       </div>
       <Link className={s.footerHeadline} href="/tarifs#point-de-depart">
-        {L('Parlons projet', 'Let’s talk')}
+        <span>
+          {L('Qu’est-ce qu’on', 'What could we')}
+          <br />
+          <i>{L('pourrait faire ?', 'make possible?')}</i>
+        </span>
         <Arrow diagonal />
       </Link>
       <div className={s.footerContact}>
@@ -179,7 +187,7 @@ export function StudioFooter() {
         </a>
       </div>
       <nav className={s.footerBottom} aria-label={L('Autres liens', 'More links')}>
-        <span>© Xtincell 2026</span>
+        <span>© 2026 Alexandre « Xtincell » Djengue · Douala</span>
         <Link href="/tarifs">{L('Tarifs & prestations', 'Pricing & services')}</Link>
         <Link href="/cv">CV</Link>
         <Link href="/tech">{L('Outils', 'Tools')}</Link>
@@ -188,6 +196,9 @@ export function StudioFooter() {
         <Link href="/upgraders">UPgraders</Link>
         <Link href="/conditions">{L('Conditions', 'Terms')}</Link>
       </nav>
+      <p className={s.colophon}>
+        {L('De l’instinct. Et de la méthode.', 'Instinct. With a method.')}
+      </p>
     </footer>
   );
 }

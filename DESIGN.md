@@ -1,29 +1,36 @@
-# Xtincell · Directeur de la création
+# Xtincell · Parce qu’il y a toujours un moyen.
 
-## Couverture
+## Le fil
 
-Le portrait d’Alexandre traverse les lettres de XTINCELL. Le trait orange reprend la couleur de la flamme. Le nom, le métier, Douala et le film restent visibles dès le premier écran.
+Le regard, la direction et la fabrique forment un parcours dans le travail d’Alexandre. Le regard passe du concert de Lydol au terrain du KOF. La direction passe des créations de MATANGA aux responsabilités chez Motion19. La fabrique part de la cuisine et du métier pour aboutir à SPAWT et La Barre. Le carnet permet de repasser du travail à la personne, puis « Diriger sans perdre la main » donne une direction à la suite.
 
-La composition vit dans `src/components/studio/Cover.tsx` et `src/styles/portrait.module.css`. Le tracé de découpe suit précisément le portrait de `public/portrait-p2.jpg`. Si la photo change, reprendre le tracé, les cadrages portrait et paysage et la vignette de partage `public/studio/xtincell.jpg`.
+Les textes fondateurs figurent dans [la note éditoriale](docs/folio-editorial-2026-10.md) et [la note sur les dossiers](docs/folio-selection-2026-10-27.md).
 
-## Identité
+## Composition
 
-| Usage | Valeur |
+La couverture assemble des pièces indépendantes. Le portrait noir et blanc vient de `public/portrait.jpg`. Son détourage SVG est tracé à la main dans `Cover.tsx`. Les négatifs portent des photographies d’Alexandre. L’autre portrait apparaît au chapitre « Diriger sans perdre la main ». Le logo d’origine reste en tête. Les pièces de la couverture peuvent être déplacées sans redessiner ni régénérer le visage.
+
+Les huit découpes et le disque dans `public/atelier` sont des illustrations de présentation générées avec ImageGen, isolées sur fond transparent. L’appareil, la main au crayon, la manette et le joker reprennent des éléments du récit. La bande encrée est une réserve pour les futures compositions. Les textures servent aux marges et aux légendes. Conserver les œuvres originales et leur cadrage. Ne pas intégrer ces illustrations aux créations client.
+
+| Usage | Choix |
 | --- | --- |
-| Papier | `#f6f5ef` |
-| Encre | `#121210` |
-| Texte secondaire | `#5a5a54` |
-| Trait | `#c7c6bf` |
-| Accent | `#ff4819` |
+| Fond de couverture | Noir encre `#131311` |
+| Papier | Ivoire `#f6efdf` |
+| Accent sur fond sombre | Orange `#ff6224` |
+| Accent sur papier | Terre cuite `#a43708` |
+| Titres | Instrument Serif, romain et italique |
+| Lecture | Space Grotesk |
+| Légendes | JetBrains Mono |
+| Annotations | Caveat |
 
-Anton compose le nom. Inter porte les titres, le texte et les commandes. Les polices locales et leurs licences sont dans `public/fonts`. Les couleurs et marges partagées viennent de `src/styles/studio.module.css`. UPgraders conserve sa propre identité.
+Les polices sont locales. La typographie manuscrite du nom est une composition et ne reproduit pas une signature authentique.
 
-## Projets et crédits
+## Études de cas
 
-La sélection de l’accueil montre une décision de création par projet. Chaque entrée de `stories` dans `StudioHome.tsx` associe trois images, les légendes françaises et anglaises, un crédit et un lien vers le dossier complet. Garder les visuels dans leur format d’origine et préciser les simulations. Vérifier le rôle d’Alexandre et le crédit d’agence à chaque mise à jour.
+La page d’accueil présente six études à travers trois chapitres. Chaque carrousel doit garder ses textes FR et EN, son crédit et son lien vers le dossier complet. Les légendes des simulations doivent rester visibles. Le travail de Brand Manager et les créations retail de 2025 chez Motion19 restent distincts.
 
-Les dossiers de `/work` utilisent le catalogue `cases.ts` et les textes de `project-editorial.ts`. Les collections photographiques conservent leurs liens Pixieset. Les couvertures locales sont référencées dans `src/lib/gallery-assets.ts`.
+Dans `/work`, cinq planches présentent la sélection et l’index donne accès aux 39 dossiers publics. Les informations métier viennent de `cases.ts`. Les lectures commentées de FrieslandCampina, du KOF, de Motion19, de SPAWT, de La Barre et de NSIA sont dans `project-editorial.ts`. Le premier visuel du dossier est une création source. La planche de présentation vient ensuite avec sa légende. Ne jamais déduire des résultats commerciaux de ces images.
 
-## Contrôles
+## Vérifier une évolution
 
-Pour chaque langue, vérifier la couverture, les légendes, la recherche, le film et la préparation d’un brief. Sur mobile, les flèches doublent le balayage. Au clavier, Échap ferme le menu, la visionneuse ou le film et rend le focus au déclencheur. Préserver les commandes quand la réduction des animations est activée.
+Relire les deux langues et parcourir le site au clavier et sur écran tactile. Vérifier les liens du sommaire, les six carrousels, le carnet, le changement de langue, la sélection, les filtres, les crédits et la visionneuse, le film et le brouillon de brief. Conserver une version statique si la personne demande la réduction des animations. Le détail des contrôles est dans le README.

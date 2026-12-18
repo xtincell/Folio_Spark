@@ -32,7 +32,7 @@ Pour actualiser une fiche, vérifier d’abord les masters de campagne ou la ver
 
 | Route | Description |
 | --- | --- |
-| `/` | Portrait, showreel, quatre projets, profil, carnet et publications |
+| `/` | Portrait, trois chapitres, six études de cas, carnet, profil, showreel et publications |
 | `/work` | Sélection et index filtrable des projets |
 | `/work/[slug]` | Dossier, rôle, crédits et visuels |
 | `/galerie` | Collections photographiques et liens Pixieset |

@@ -4,7 +4,7 @@ import { useRef, useState } from 'react';
 import { useLang } from '@/lib/i18n';
 import s from '@/styles/portrait.module.css';
 
-export function Showreel() {
+export function Showreel({ poster = false }: { poster?: boolean } = {}) {
   const modal = useRef<HTMLDialogElement>(null);
   const player = useRef<HTMLVideoElement>(null);
   const [failed, setFailed] = useState(false);
@@ -13,8 +13,8 @@ export function Showreel() {
   return (
     <>
       <button
-        className={s.teaser}
-        id="showreel"
+        className={poster ? s.screen : s.teaser}
+        id={poster ? undefined : 'play-reel'}
         type="button"
         aria-haspopup="dialog"
         aria-label={fr ? 'Lire le showreel' : 'Play showreel'}
@@ -23,15 +23,15 @@ export function Showreel() {
           void player.current?.play().catch(() => player.current?.focus());
         }}
       >
-        <span className={s.preview}>
-          <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
-            <circle cx="24" cy="24" r="23" stroke="white" fill="#0003" />
-            <path fill="white" d="M20 16v16l12-8Z" />
-          </svg>
-        </span>
-        <span>
-          Showreel <time>00:48</time>
-        </span>
+        <svg width="37" height="37" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" stroke="currentColor" fill="none" />
+          <path fill="currentColor" d="M20 16v16l12-8Z" />
+        </svg>
+        {!poster && (
+          <>
+            Showreel <time>00:48</time>
+          </>
+        )}
       </button>
       <dialog
         className={s.film}

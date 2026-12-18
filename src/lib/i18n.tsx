@@ -293,7 +293,7 @@ const fr = {
     cv: {
       title: 'CV — Alexandre Djengue · Xtincell',
       eyebrow: 'Curriculum Vitae · 2026 · 15 ans de pratique',
-      tag: 'Directeur de la création · Douala',
+      tag: 'Direction créative · Photographie · Conception d’outils.',
       born: 'Né',
       bornV: '1991 · Douala',
       base: 'Base',
@@ -304,7 +304,7 @@ const fr = {
       s1a: 'Profil',
       s1b: 'en bref',
       s1lede:
-        "Je dirige le département création de MATANGA Agency à Douala et j’ai cofondé UPgraders. Chez Motion19, j’ai recruté l’équipe digitale et piloté la production. Je viens des télécoms, du graphisme et de la photographie de scène.",
+        "Formé en télécommunications et réseaux, j’ai construit ma pratique dans le design, la photographie et la vidéo. Aujourd’hui directeur créatif et artistique chez MATANGA et cofondateur d’UPgraders, je relie le cadrage, la fabrication des images et les outils de travail.",
       tShaped: 'Du regard à la fabrication',
       tShapedD:
         "Selon le projet, je définis une direction, produis les images ou conçois les outils. Le périmètre de chaque intervention est précisé dans le folio.",
@@ -538,7 +538,7 @@ const en: Dict = {
     cv: {
       title: 'Résumé — Alexandre Djengue · Xtincell',
       eyebrow: 'Résumé · 2026 · 15 years of practice',
-      tag: 'Creative Director · Douala',
+      tag: 'Creative direction · Photography · Tool design.',
       born: 'Born',
       bornV: '1991 · Douala',
       base: 'Base',
@@ -549,7 +549,7 @@ const en: Dict = {
       s1a: 'Profile',
       s1b: 'in brief',
       s1lede:
-        'I lead the creative department at MATANGA Agency in Douala and co-founded UPgraders. At Motion19, I hired the digital team and led production. My background is in telecommunications, graphic design and live music photography.',
+        'Trained in telecommunications and networks, I built my practice in design, photography and video. Now a Creative &amp; Art Director at MATANGA and co-founder of UPgraders, I connect project framing, image production and the tools we work with.',
       tShaped: 'From seeing to making',
       tShapedD:
         'Depending on the project, I set a direction, produce images or design tools. The portfolio specifies my role in each piece of work.',

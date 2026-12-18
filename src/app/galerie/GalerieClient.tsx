@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import { useEffect, useState } from 'react';
 import { LOCAL_GALLERY_COVERS } from '@/lib/gallery-assets';
 import { GALLERIES, galleryUrl } from '@/components/folio/data/galleries';
@@ -78,9 +79,23 @@ export function GalerieClient() {
   return (
     <StudioShell>
       <header className={s.pageHead}>
-        <h1>{L('Photographie', 'Photography')}<sup>{GALLERIES.length}</sup></h1>
+        <span className={s.eyebrow}>
+          {L('Photographie / Collections', 'Photography / Collections')} —{' '}
+          {GALLERIES.length}
+        </span>
+        <Image src="/atelier/camera.webp" width={658} height={565} unoptimized alt="" className={s.bookMark}/>
+<h1>
+          {L('L’œil.', 'The eye.')}
+          <br />
+          <em>{L('Et ce qui reste.', 'And what stays.')}</em>
+        </h1>
         <div className={s.pageIntro}>
-          <p>{L('De la scène aux coulisses, mes portraits d’artistes, festivals et reportages. Retrouvez les séries complètes sur Pixieset.', 'From front of stage to backstage, my portraits, festivals and documentary work. Explore the full series on Pixieset.')}</p>
+          <p>
+            {L(
+              'Un regard sur les gens, les lieux, les moments. Portraits, mariages, festivals et reportages : les collections complètes vous attendent sur Pixieset.',
+              'An eye for people, places, moments. Portraits, weddings, festivals and documentary work: explore the complete collections on Pixieset.'
+            )}
+          </p>
           <a
             className={s.pillLink}
             href="https://xtincell.pixieset.com"

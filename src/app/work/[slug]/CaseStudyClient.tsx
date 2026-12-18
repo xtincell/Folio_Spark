@@ -7,6 +7,7 @@ import { useLang, pick, type Bi } from '@/lib/i18n';
 import { agencyForCase } from '@/components/folio/agencyCredit';
 import { StudioShell, Arrow, SectionHeading, ProjectCard } from '@/components/studio/Studio';
 import s from '@/styles/studio.module.css';
+import { PageIndex } from '@/components/studio/PageIndex';
 import { PROJECT_PRESENTATIONS } from '@/lib/project-presentations';
 import { readingForProject } from '@/components/folio/data/project-editorial';
 import e from '@/styles/project-editorial.module.css';
@@ -40,22 +41,67 @@ export function CaseStudyClient({
   const reading = readingForProject(c.slug);
   const evidence = reading?.evidence ?? [];
   const gallery = c.gallery.filter(
-    (img) => img.src !== c.hero && !evidence.some((item) => item.src === img.src)
+    (img) => img.src !== c.hero && !evidence.some((item) => item.src === img.src),
   );
   const agency = agencyForCase(c.slug);
   const mockup = PROJECT_PRESENTATIONS[c.slug];
-  const caption = c.heroMockup && pick(c.heroMockup.caption, lang);
+
   const narrative = [
     { key: 'process', title: L('La démarche', 'The process'), body: c.process },
     { key: 'result', title: L('Le résultat', 'The result'), body: c.result },
   ].filter((block) => block.body);
+  const shots = [
+    ...(mockup
+      ? [
+          {
+            src: mockup,
+            alt: {
+              fr: (c.heroMockup?.caption.fr || c.name.fr) + ' · Mise en situation avec ImageGen.',
+              en: (c.heroMockup?.caption.en || c.name.en) + ' · ImageGen presentation mockup.',
+            },
+            span: 'full' as const,
+          },
+        ]
+      : []),
+    ...gallery,
+  ];
+  const heroAlt = c.heroAlt ? pick(c.heroAlt, lang) : title;
+  const images = [
+    { src: c.hero, alt: heroAlt },
+    ...evidence.map((item) => ({ src: item.src, alt: pick(item.caption, lang) })),
+    ...shots.map((item, i) => ({
+      src: item.src,
+      alt: item.alt ? pick(item.alt, lang) : title + ' · ' + (i + 1),
+    })),
+  ];
+  const current = zoom ? images.findIndex((item) => item.src === zoom.src) : -1;
+  function advance(delta: number) {
+    setZoom(images[(current + images.length + delta) % images.length]!);
+  }
+  const steps = [
+    { id: 'projet', fr: 'Le projet', en: 'Project' },
+    ...(reading?.title ? [{ id: 'parti-pris', fr: 'Le parti pris', en: 'Approach' }] : []),
+    ...(narrative.length
+      ? [
+          {
+            id: 'suite',
+            fr: c.result ? 'Résultat' : 'Démarche',
+            en: c.result ? 'Outcome' : 'Process',
+          },
+        ]
+      : []),
+    ...(shots.length ? [{ id: 'pieces', fr: 'Les pièces', en: 'Artwork' }] : []),
+    ...(c.proofs?.length ? [{ id: 'sources', fr: 'Liens', en: 'Links' }] : []),
+  ];
   return (
     <StudioShell>
       <header className={s.caseHeader}>
         <nav className={s.breadcrumb} aria-label={L('Fil d’Ariane', 'Breadcrumb')}>
           <Link href="/work">← {L('Retour aux projets', 'Back to projects')}</Link>
           <span>/</span>
-          <span>{pick(HAT_LABEL[c.hat], lang)}</span>
+          <span>
+            {L('Étude de cas', 'Case study')} · {pick(HAT_LABEL[c.hat], lang)}
+          </span>
         </nav>
         <div className={s.caseSpread}>
           <div className={s.caseHeading}>
@@ -72,31 +118,31 @@ export function CaseStudyClient({
               </div>
             )}
           </div>
-          <div>
-            <figure className={s.caseHero} style={mockup ? { background: '#fff' } : undefined}>
+          <div className={e.casePrint}>
+            <button
+              type="button"
+              className={s.caseHero}
+              aria-label={L('Agrandir', 'Enlarge') + ' · ' + heroAlt}
+              onClick={() => {
+                setZoom(images[0]!);
+                dialog.current?.showModal();
+              }}
+            >
               <Image
-                src={mockup || c.hero}
+                src={c.hero}
                 width={1800}
                 height={1100}
                 priority
-                sizes="92vw"
+                sizes="(max-width: 800px) 92vw, 52vw"
                 quality={88}
-                alt={mockup && caption ? caption : title}
+                alt={heroAlt}
               />
-            </figure>
-            {mockup && (
-              <p className={s.generatedCaption}>
-                {caption}{' '}
-                {L(
-                  'Supports simulés avec ImageGen.',
-                  'Presentation mockups created with ImageGen.'
-                )}
-              </p>
-            )}
+            </button>
           </div>
         </div>
       </header>
-      <section className={s.caseIntro}>
+      <PageIndex items={steps} />
+      <section className={s.caseIntro} id="projet">
         <div>
           <h2>{L('Le projet', 'The project')}</h2>
           <p>{pick(c.context, lang)}</p>
@@ -143,7 +189,7 @@ export function CaseStudyClient({
         </dl>
       </section>
       {reading?.title && (
-        <section className={e.decision} aria-labelledby="decision-title">
+        <section id="parti-pris" className={e.decision} aria-labelledby="decision-title">
           <header className={e.decisionHead}>
             <span className={s.eyebrow}>
               {L('Un choix, dans les images', 'A decision, shown in the work')}
@@ -191,7 +237,7 @@ export function CaseStudyClient({
         </section>
       )}
       {!!narrative.length && (
-        <section className={s.caseNarrative}>
+        <section className={s.caseNarrative} id="suite">
           {narrative.map((block) => (
             <article key={block.key}>
               <h2>{block.title}</h2>
@@ -200,14 +246,12 @@ export function CaseStudyClient({
           ))}
         </section>
       )}
-      <section className={s.caseGallery} aria-label={L('Visuels du projet', 'Project visuals')}>
-        {(mockup
-          ? [
-              { src: c.hero, alt: c.heroAlt, span: c.galleryLeadSpan ?? ('full' as const) },
-              ...gallery,
-            ]
-          : gallery
-        ).map((img, i) => {
+      <section
+        id="pieces"
+        className={s.caseGallery}
+        aria-label={L('Visuels du projet', 'Project visuals')}
+      >
+        {shots.map((img, i) => {
           const alt = 'alt' in img && img.alt ? pick(img.alt, lang) : `${title} — ${i + 1}`;
           return (
             <figure
@@ -241,7 +285,7 @@ export function CaseStudyClient({
         })}
       </section>
       {c.proofs && c.proofs.length > 0 && (
-        <section className={s.caseProofs}>
+        <section className={s.caseProofs} id="sources">
           <h2>{L('Le projet, en situation.', 'The project, out in the world.')}</h2>
           <div>
             {c.proofs.map((proof) => (
@@ -305,6 +349,10 @@ export function CaseStudyClient({
       <dialog
         ref={dialog}
         className={s.lightbox}
+        onKeyDown={(event) => {
+          if (event.key === 'ArrowRight') advance(1);
+          if (event.key === 'ArrowLeft') advance(-1);
+        }}
         onClick={(event) => {
           if (event.target === event.currentTarget) dialog.current?.close();
         }}
@@ -313,7 +361,30 @@ export function CaseStudyClient({
         <button type="button" onClick={() => dialog.current?.close()} autoFocus>
           {L('Fermer', 'Close')} ×
         </button>
-        {zoom && <img src={zoom.src} alt={zoom.alt} />}
+        {zoom && (
+          <>
+            <img src={zoom.src} alt={zoom.alt} />
+            <div className={e.viewerNav}>
+              <button
+                type="button"
+                aria-label={L('Image précédente', 'Previous image')}
+                onClick={() => advance(-1)}
+              >
+                ←
+              </button>
+              <span aria-live="polite">
+                {current + 1} / {images.length}　{zoom.alt}
+              </span>
+              <button
+                type="button"
+                aria-label={L('Image suivante', 'Next image')}
+                onClick={() => advance(1)}
+              >
+                →
+              </button>
+            </div>
+          </>
+        )}
       </dialog>
     </StudioShell>
   );

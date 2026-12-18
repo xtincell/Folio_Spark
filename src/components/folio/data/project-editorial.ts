@@ -15,46 +15,198 @@ export type ProjectReading = {
 export const SELECTED_PROJECTS: ProjectReading[] = [
   {
     slug: 'friesland-campina',
-    reason: { fr: 'Tenir une marque à travers des moments de vie différents.', en: 'Keeping a brand recognisable across different moments in life.' },
+    reason: {
+      fr: 'Tenir une marque à travers des moments de vie différents.',
+      en: 'Keeping a brand recognisable across different moments in life.',
+    },
     title: { fr: 'Changer de scène. Garder la marque.', en: 'A different scene. The same brand.' },
-    challenge: { fr: 'Le partage en famille et la rentrée scolaire ne racontent pas la même chose. Les deux visuels doivent pourtant se lire comme du Bonnet Rouge.', en: 'Family time and going back to school tell different stories. Both visuals still need to read as Bonnet Rouge.' },
-    choice: { fr: 'La scène et l’accroche changent. Le logo en haut à gauche, les boîtes mises en avant et la vague rouge et jaune en pied gardent leur place. Ces repères relient les créations sans répéter la même image.', en: 'The scene and headline change. The logo at the top left, the prominent tins and the red-and-yellow wave at the bottom keep their place. These cues connect the pieces without repeating the same image.' },
+    challenge: {
+      fr: 'Le partage en famille et la rentrée scolaire ne racontent pas la même chose. Les deux visuels doivent pourtant se lire comme du Bonnet Rouge.',
+      en: 'Family time and going back to school tell different stories. Both visuals still need to read as Bonnet Rouge.',
+    },
+    choice: {
+      fr: 'La scène et l’accroche changent. Le logo en haut à gauche, les boîtes mises en avant et la vague rouge et jaune en pied gardent leur place. Ces repères relient les créations sans répéter la même image.',
+      en: 'The scene and headline change. The logo at the top left, the prominent tins and the red-and-yellow wave at the bottom keep their place. These cues connect the pieces without repeating the same image.',
+    },
     evidence: [
-      { src: '/work/cases/friesland-campina/03.webp', caption: { fr: 'Journée mondiale du lait : la famille et le lait occupent la scène.', en: 'World Milk Day: family and milk take centre stage.' } },
-      { src: '/work/cases/friesland-campina/04.webp', caption: { fr: 'Rentrée scolaire : les mêmes repères de marque dans un autre contexte.', en: 'Back to school: the same brand cues in a different setting.' } },
+      {
+        src: '/work/cases/friesland-campina/03.webp',
+        caption: {
+          fr: 'Journée mondiale du lait : la famille et le lait occupent la scène.',
+          en: 'World Milk Day: family and milk take centre stage.',
+        },
+      },
+      {
+        src: '/work/cases/friesland-campina/04.webp',
+        caption: {
+          fr: 'Rentrée scolaire : les mêmes repères de marque dans un autre contexte.',
+          en: 'Back to school: the same brand cues in a different setting.',
+        },
+      },
     ],
   },
   {
     slug: 'kof-festival',
-    reason: { fr: 'Passer du regard de photographe à la direction d’un festival.', en: 'Moving from photographing a festival to directing its visual identity.' },
-    title: { fr: 'Une identité qui sert aussi à se repérer.', en: 'An identity that also helps people find their way.' },
-    challenge: { fr: 'Le festival rassemble plusieurs activités et plusieurs niveaux de pass. L’identité doit aussi porter ces informations pratiques.', en: 'The festival brings together several activities and pass tiers. The identity also has to carry practical information.' },
-    choice: { fr: 'Sur cette planche de pass, le logo et la structure du billet se répètent. Les couleurs et les illustrations distinguent les versions, tandis que les informations d’accès gardent leur propre zone.', en: 'On this pass presentation, the logo and ticket structure repeat. Colours and illustrations distinguish the versions, while access information has its own area.' },
-    evidence: [{ src: '/work/cases/kof-festival/05.webp', caption: { fr: 'Présentation des pass du cinquième anniversaire : un cadre commun, plusieurs versions.', en: 'Fifth-anniversary pass presentation: a shared structure with several versions.' } }],
+    reason: {
+      fr: 'Passer du regard de photographe à la direction d’un festival.',
+      en: 'Moving from photographing a festival to directing its visual identity.',
+    },
+    title: {
+      fr: 'Une identité qui sert aussi à se repérer.',
+      en: 'An identity that also helps people find their way.',
+    },
+    challenge: {
+      fr: 'Le festival rassemble plusieurs activités et plusieurs niveaux de pass. L’identité doit aussi porter ces informations pratiques.',
+      en: 'The festival brings together several activities and pass tiers. The identity also has to carry practical information.',
+    },
+    choice: {
+      fr: 'Sur cette planche de pass, le logo et la structure du billet se répètent. Les couleurs et les illustrations distinguent les versions, tandis que les informations d’accès gardent leur propre zone.',
+      en: 'On this pass presentation, the logo and ticket structure repeat. Colours and illustrations distinguish the versions, while access information has its own area.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/kof-festival/05.webp',
+        caption: {
+          fr: 'Présentation des pass du cinquième anniversaire : un cadre commun, plusieurs versions.',
+          en: 'Fifth-anniversary pass presentation: a shared structure with several versions.',
+        },
+      },
+    ],
   },
   {
     slug: 'motion19-store',
-    reason: { fr: 'Rendre une offre technique lisible dans les contenus retail.', en: 'Making a technical offer legible in retail content.' },
-    title: { fr: 'Le produit et son prix, dans le même regard.', en: 'Product and price, seen together.' },
-    challenge: { fr: 'Dans une publication commerciale, le matériel doit être identifiable et l’offre consultable sans chercher ailleurs dans le visuel.', en: 'In a retail post, the equipment needs to be identifiable and the offer readable without searching elsewhere in the image.' },
-    choice: { fr: 'Chaque appareil est associé à son nom et à son prix. Le bleu isole l’information tarifaire ; la marque et les coordonnées restent sur les bords du visuel. La composition fait tenir plusieurs références sans les séparer de leur offre.', en: 'Each camera is paired with its name and price. Blue separates pricing from the rest; the brand and contact information stay at the edges. Several models share one composition without losing their offers.' },
-    evidence: [{ src: '/work/cases/motion19-store/03.webp', caption: { fr: 'Black Friday 2025 : quatre appareils, chacun avec sa référence et son prix.', en: 'Black Friday 2025: four cameras, each with its model and price.' } }],
+    reason: {
+      fr: 'Rendre une offre technique lisible dans les contenus retail.',
+      en: 'Making a technical offer legible in retail content.',
+    },
+    title: {
+      fr: 'Le produit et son prix, dans le même regard.',
+      en: 'Product and price, seen together.',
+    },
+    challenge: {
+      fr: 'Dans une publication commerciale, le matériel doit être identifiable et l’offre consultable sans chercher ailleurs dans le visuel.',
+      en: 'In a retail post, the equipment needs to be identifiable and the offer readable without searching elsewhere in the image.',
+    },
+    choice: {
+      fr: 'Chaque appareil est associé à son nom et à son prix. Le bleu isole l’information tarifaire ; la marque et les coordonnées restent sur les bords du visuel. La composition fait tenir plusieurs références sans les séparer de leur offre.',
+      en: 'Each camera is paired with its name and price. Blue separates pricing from the rest; the brand and contact information stay at the edges. Several models share one composition without losing their offers.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/motion19-store/03.webp',
+        caption: {
+          fr: 'Black Friday 2025 : quatre appareils, chacun avec sa référence et son prix.',
+          en: 'Black Friday 2025: four cameras, each with its model and price.',
+        },
+      },
+    ],
   },
   {
     slug: 'spawt',
-    reason: { fr: 'Relier la découverte culinaire à une adresse concrète à Abidjan.', en: 'Connect food discovery to a real place in Abidjan.' },
+    reason: {
+      fr: 'Relier la découverte culinaire à une adresse concrète à Abidjan.',
+      en: 'Connect food discovery to a real place in Abidjan.',
+    },
     title: { fr: 'Du quartier à la table.', en: 'From the neighbourhood to the table.' },
-    challenge: { fr: 'Aider à choisir une table en quelques gestes sur téléphone.', en: 'Help people choose a table in a few taps on their phone.' },
-    choice: { fr: 'La fiche donne d’abord le quartier et le budget. Le menu permet de regarder les plats et leurs prix, puis le détail d’un avis éclaire la cuisine, le cadre et le service.', en: 'The profile starts with location and budget. The menu lists dishes and prices, while individual reviews cover the food, atmosphere and service.' },
+    challenge: {
+      fr: 'Aider à choisir une table en quelques gestes sur téléphone.',
+      en: 'Help people choose a table in a few taps on their phone.',
+    },
+    choice: {
+      fr: 'La fiche donne d’abord le quartier et le budget. Le menu permet de regarder les plats et leurs prix, puis le détail d’un avis éclaire la cuisine, le cadre et le service.',
+      en: 'The profile starts with location and budget. The menu lists dishes and prices, while individual reviews cover the food, atmosphere and service.',
+    },
     evidence: [
-      { src: '/work/cases/spawt/android-menu.webp', caption: { fr: 'Dans l’application Android, le menu de Le Cha affiche les plats et leurs prix en F CFA.', en: 'In the Android app, Le Cha’s menu shows dishes and their prices in CFA francs.' } },
-      { src: '/work/cases/spawt/kaiten.webp', caption: { fr: 'Sur la vitrine web mobile, la fiche de Kaiten est accessible depuis un navigateur.', en: 'On the mobile website, the Kaiten profile is accessible from a browser.' } },
+      {
+        src: '/work/cases/spawt/android-menu.webp',
+        caption: {
+          fr: 'Dans l’application Android, le menu de Le Cha affiche les plats et leurs prix en F CFA.',
+          en: 'In the Android app, Le Cha’s menu shows dishes and their prices in CFA francs.',
+        },
+      },
+      {
+        src: '/work/cases/spawt/kaiten.webp',
+        caption: {
+          fr: 'Sur la vitrine web mobile, la fiche de Kaiten est accessible depuis un navigateur.',
+          en: 'On the mobile website, the Kaiten profile is accessible from a browser.',
+        },
+      },
     ],
   },
   {
     slug: 'la-barre',
-    reason: { fr: 'Transformer les gestes du directeur créatif en outil de travail.', en: 'Turning the creative director’s workflow into a working tool.' },
+    title: {
+      fr: 'Que faut-il avoir sous les yeux pour trancher ?',
+      en: 'What do you need in front of you to make a call?',
+    },
+    challenge: {
+      fr: 'Quand je relis une création, j’ai besoin de la pièce et du brief. Quand je fais le point sur les engagements, j’ai besoin de voir plusieurs projets à la fois.',
+      en: 'To review a piece of work I need the asset and the brief. To check commitments I need a view across projects.',
+    },
+    choice: {
+      fr: 'J’ai séparé ces deux moments. Le bureau de revue garde le visuel au centre et les retours à portée de main. La liste des projets rend la vue d’ensemble accessible sans encombrer l’espace de revue.',
+      en: 'I split these two moments. The review desk keeps the artwork in the centre with feedback close at hand. A separate project list gives an overview without crowding out the work.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/la-barre/02.webp',
+        caption: {
+          fr: 'Le bureau de revue réunit la création, son brief et les retours.',
+          en: 'The review desk brings the artwork, brief and feedback together.',
+        },
+      },
+      {
+        src: '/work/cases/la-barre/03.webp',
+        caption: {
+          fr: 'La liste permet de passer d’un projet à l’autre et de suivre les engagements.',
+          en: 'The list lets you move between projects and monitor commitments.',
+        },
+      },
+    ],
+    reason: {
+      fr: 'Transformer les gestes du directeur créatif en outil de travail.',
+      en: 'Turning the creative director’s workflow into a working tool.',
+    },
   },
 ];
 
-export const readingForProject = (slug: string) => SELECTED_PROJECTS.find(project => project.slug === slug);
+const additionalReadings: ProjectReading[] = [
+  {
+    slug: 'nsia',
+    reason: {
+      fr: 'Parler aux membres d’une tontine depuis un panneau de rue.',
+      en: 'Reaching savings circle members on a billboard.',
+    },
+    title: {
+      fr: 'Le métier se lit avant le premier mot.',
+      en: 'Recognise the trade before reading the headline.',
+    },
+    challenge: {
+      fr: 'Comment faire comprendre aux membres d’une tontine que cette assurance les concerne, le temps d’un passage devant l’affiche ?',
+      en: 'How can people in savings circles recognise that this insurance is for them in the time it takes to pass a billboard?',
+    },
+    choice: {
+      fr: 'J’ai gardé les outils de travail dans le champ. Les étals puis l’atelier situent la personne. Le texte et l’appel WhatsApp occupent le même bandeau marine dans les deux langues.',
+      en: 'I kept the tools of each trade in the frame. The market stalls and workshop tell us about the person. The copy and WhatsApp prompt appear on the same navy band in both languages.',
+    },
+    evidence: [
+      {
+        src: '/work/cases/nsia/02.webp',
+        caption: {
+          fr: 'Au marché, la commerçante se détache sur son étal.',
+          en: 'At the market, a trader stands out against her stall.',
+        },
+      },
+      {
+        src: '/work/cases/nsia/04.webp',
+        caption: {
+          fr: 'À l’atelier, le geste de l’artisan reste visible au-dessus du bandeau.',
+          en: 'In the workshop, the craftsman’s hands stay visible above the banner.',
+        },
+      },
+    ],
+  },
+];
+export const readingForProject = (slug: string) =>
+  SELECTED_PROJECTS.find((project) => project.slug === slug) ??
+  additionalReadings.find((project) => project.slug === slug);
