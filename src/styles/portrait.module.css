@@ -905,6 +905,7 @@
     margin-bottom: 20px;
   }
   .nextChapter figure {
+    order: 1;
     width: 78%;
     margin: 0 auto 30px;
   }
@@ -1257,5 +1258,21 @@
   }
   .features span {
     padding: 22px;
+  }
+}
+
+.profileActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9em 1.4em;
+  margin: 1.5em 0 1.8em;
+}
+.profileActions a {
+  margin: 0;
+}
+@media (max-width: 560px) {
+  .profileActions a[download] {
+    width: 100%;
   }
 }

@@ -45,6 +45,33 @@ export function Spark({ className = '' }: { className?: string }) {
     </svg>
   );
 }
+export function CvDownload({ placement }: { placement: 'header' | 'profile' | 'resume' }) {
+  const { lang } = useLang();
+  const label = lang === 'fr' ? 'Télécharger le CV' : 'Download CV';
+  return (
+    <a
+      className={s.cvDownload}
+      data-placement={placement}
+      href="/cv.pdf"
+      download="Alexandre-Djengue-CV.pdf"
+      type="application/pdf"
+      aria-label={label + (lang === 'fr' ? ' (PDF)' : ' (PDF in French)')}
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"
+          stroke="currentColor"
+          strokeWidth="1.9"
+          strokeLinejoin="round"
+          strokeLinecap="round"
+        />
+      </svg>
+      <span>{label}</span>
+      {placement === 'header' ? <span className={s.cvShort}>CV · PDF</span> : <small>PDF</small>}
+    </a>
+  );
+}
+
 export function StudioHeader({ overlay = false }: { overlay?: boolean }) {
   const { lang, setLang } = useLang();
   const path = usePathname();
@@ -126,6 +153,7 @@ export function StudioHeader({ overlay = false }: { overlay?: boolean }) {
         <Link className={s.headerContact} href="#contact" onClick={() => setOpen(false)}>
           Contact <Arrow diagonal />
         </Link>
+        {path !== '/cv' && <CvDownload placement="header" />}
         <button
           ref={toggleRef}
           type="button"

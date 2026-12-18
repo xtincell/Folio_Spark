@@ -5,7 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useLang, pick } from '@/lib/i18n';
 import { PRESS } from '@/components/folio/data/press';
-import { StudioShell, Arrow } from './Studio';
+import { StudioShell, Arrow, CvDownload } from './Studio';
 import { Showreel } from './Showreel';
 import { findDossier } from './dossiers';
 import { Cover } from './Cover';
@@ -624,6 +624,12 @@ export function StudioHome() {
                 'I’m Alexandre Djengue. I sign my work Xtincell. I lead the creative department at MATANGA Agency in Douala and co-founded UPgraders.',
               )}
             </p>
+            <div className={s.profileActions}>
+              <CvDownload placement="profile" />
+              <Link href="/cv">
+                {L('Voir le parcours', 'View résumé')} <Arrow diagonal />
+              </Link>
+            </div>
             <p>
               {L(
                 'Pour Bonnet Rouge, le travail commence avant le shooting. Avec l’équipe, je prépare les gestes et les expressions dont on aura besoin pour les prochaines campagnes. Je dirige ensuite la séance et je sélectionne les images que les directeurs artistiques pourront réutiliser.',
@@ -655,9 +661,6 @@ export function StudioHome() {
                 'Choose commitments I can keep. Leave room to create, learn and live.',
               )}
             </p>
-            <Link href="/cv">
-              CV <Arrow diagonal />
-            </Link>{' '}
             <Link href="/tarifs">
               {L('Travailler ensemble', 'Working together')}
               <Arrow diagonal />

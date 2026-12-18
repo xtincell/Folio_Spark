@@ -12,6 +12,18 @@ await page.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduc
 const go = path => page.goto(base + path, { waitUntil: 'networkidle2', timeout: 90000 });
 try {
   await go('/');
+  const cv = 'a[href="/cv.pdf"][download="Alexandre-Djengue-CV.pdf"]';
+  for (const section of ['header', '#profil']) {
+    const link = await page.waitForSelector(section + ' ' + cv, {visible: true});
+    assert.ok((await link.boundingBox()).height >= 44);
+    if (section === 'header') assert.ok(await link.isIntersectingViewport());
+  }
+  const pdf = await page.evaluate(async () => {
+    const res = await fetch('/cv.pdf');
+    return new TextDecoder().decode((await res.arrayBuffer()).slice(0, 5));
+  });
+  assert.equal(pdf, '%PDF-');
+  console.log('PASS direct CV download in the header and profile, PDF available');
   const menu = await page.$('button[aria-controls="studio-menu"]');
   await menu.click();
   await page.waitForSelector('#studio-menu');
@@ -131,6 +143,8 @@ try {
   await page.click('button[aria-label="Passer en français"]');
   await page.waitForFunction(() => document.documentElement.lang === 'fr');
   console.log('PASS switch back to French');
+  await go('/cv');
+  await page.waitForSelector('main ' + cv, {visible: true});
   await go('/tech');
   await page.click('#shinkiro button[aria-label="Volet suivant"]');
   await page.waitForSelector('#layer-1:not([hidden])');

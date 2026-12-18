@@ -1,7 +1,7 @@
 'use client';
 
 import { PageIndex } from '@/components/studio/PageIndex';
-import { StudioFooter } from '@/components/studio/Studio';
+import { CvDownload, StudioFooter } from '@/components/studio/Studio';
 import pageStudio from '@/styles/studioPages.module.css';
 
 import Link from 'next/link';
@@ -223,9 +223,7 @@ export function CvClient() {
           <div>
             <div className={styles.cvEyebrow}>{t.cv.eyebrow}</div>
             <div className={styles.cvDownloads} data-print-hide="true">
-              <a className={styles.pdfBtn} href="/cv.pdf" download="Alexandre-Djengue-CV.pdf">
-                CV · PDF ↓
-              </a>
+              <CvDownload placement="resume" />
               <a className={styles.pdfBtn} href="/cv.pptx" download="Alexandre-Djengue-CV.pptx">
                 CV · PPTX ↓
               </a>
