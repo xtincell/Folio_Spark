@@ -30,7 +30,7 @@ export const SELECTED_PROJECTS: ProjectReading[] = [
     },
     evidence: [
       {
-        src: '/work/cases/shinkiro/portail-la-barre.webp',
+        src: '/work/cases/shinkiro/revue.webp',
         caption: {
           fr: 'Portail Shinkiro · Le passage du diagnostic à la revue, puis à la production.',
           en: 'Shinkiro portal · Moving from diagnosis to review and then to production.',

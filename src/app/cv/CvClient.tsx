@@ -399,7 +399,7 @@ export function CvClient() {
               [
                 'shinkiro',
                 'Shinkiro',
-                '/work/cases/shinkiro/flotte.webp',
+                '/work/cases/shinkiro/atelier.webp',
                 fr ? 'Direction du programme' : 'Programme lead',
               ],
               [

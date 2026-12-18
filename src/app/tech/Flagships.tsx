@@ -39,18 +39,18 @@ export function Flagships() {
         </div>
         <div className={s.atlas}>
           <div>
-            <div className={s.engraving}>
+            <div className={s.illustration}>
               <Image
                 key={frame.src}
                 src={frame.src}
                 alt={frame.title[i]}
                 unoptimized
-                width={640}
-                height={427}
+                width={615}
+                height={615}
               />
             </div>
             <div className={s.legend}>
-              <span>{i ? 'Shinkiro · Portal artwork' : 'Shinkiro · Gravures du portail'}</span>
+              <span>{i ? 'Shinkiro · The workshop' : 'Shinkiro · L’atelier'}</span>
               <div>
                 {[-1, 1].map((n) => (
                   <button

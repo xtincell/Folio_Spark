@@ -14236,14 +14236,16 @@
       "fin": 2026,
       "client": "upgraders",
       "selection_images": [
-        "public/work/cases/shinkiro/flotte.webp",
-        "public/work/cases/shinkiro/portail-index.webp",
-        "public/work/cases/shinkiro/portail-suite.webp",
-        "public/work/cases/shinkiro/portail-la-barre.webp",
-        "public/work/cases/shinkiro/method.webp",
-        "public/work/cases/shinkiro/company.webp",
-        "public/work/cases/shinkiro/execution.webp",
-        "public/work/cases/shinkiro/tools.webp",
+        "public/work/cases/shinkiro/atelier.webp",
+        "public/work/cases/shinkiro/bureau.webp",
+        "public/work/cases/shinkiro/mobile.webp",
+        "public/work/cases/shinkiro/accueil.webp",
+        "public/work/cases/shinkiro/suite.webp",
+        "public/work/cases/shinkiro/revue.webp",
+        "public/work/cases/shinkiro/phase-method.webp",
+        "public/work/cases/shinkiro/phase-company.webp",
+        "public/work/cases/shinkiro/phase-execution.webp",
+        "public/work/cases/shinkiro/phase-tools.webp",
         "public/work/cases/shinkiro/la-barre.webp",
         "public/work/cases/shinkiro/argos.webp"
       ],
@@ -14263,36 +14265,44 @@
         "market-expansion-system"
       ],
       "image": {
-        "src": "/work/cases/shinkiro/flotte.webp",
+        "src": "/work/cases/shinkiro/atelier.webp",
         "alt": "Shinkiro"
       },
       "galerie": [
         {
-          "src": "/work/cases/shinkiro/portail-index.webp",
+          "src": "/work/cases/shinkiro/bureau.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/work/cases/shinkiro/portail-suite.webp",
+          "src": "/work/cases/shinkiro/mobile.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/work/cases/shinkiro/portail-la-barre.webp",
+          "src": "/work/cases/shinkiro/accueil.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/work/cases/shinkiro/method.webp",
+          "src": "/work/cases/shinkiro/suite.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/work/cases/shinkiro/company.webp",
+          "src": "/work/cases/shinkiro/revue.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/work/cases/shinkiro/execution.webp",
+          "src": "/work/cases/shinkiro/phase-method.webp",
           "alt": "Shinkiro"
         },
         {
-          "src": "/work/cases/shinkiro/tools.webp",
+          "src": "/work/cases/shinkiro/phase-company.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/phase-execution.webp",
+          "alt": "Shinkiro"
+        },
+        {
+          "src": "/work/cases/shinkiro/phase-tools.webp",
           "alt": "Shinkiro"
         },
         {
@@ -20398,7 +20408,7 @@
           "href": "/wiki/projets/mammy-watta-travaux"
         },
         {
-          "src": "/work/cases/shinkiro/flotte.webp",
+          "src": "/work/cases/shinkiro/atelier.webp",
           "alt": "Shinkiro",
           "href": "/wiki/projets/shinkiro"
         },

@@ -56,8 +56,8 @@ export const dossiers: Dossier[] = [
   dossier(
     'shinkiro',
     'Shinkiro',
-    'flotte',
-    '#a0e8be',
+    'atelier',
+    '#ffbc38',
     ['Direction du programme · UPgraders', 'Programme lead · UPgraders'],
     [
       'Comment garder le fil d’une décision créative, du diagnostic au livrable ?',
@@ -65,7 +65,7 @@ export const dossiers: Dossier[] = [
     ],
     [
       [
-        'method',
+        'phase-method',
         ['La méthode.', 'The method.'],
         [
           'Une équipe peut répondre brillamment au mauvais problème. Avec ADVE, le travail commence par un diagnostic de marque. La Fusée en garde la trace pour que le brief explique le choix de direction.',
@@ -73,7 +73,7 @@ export const dossiers: Dossier[] = [
         ],
       ],
       [
-        'company',
+        'phase-company',
         ['L’agence.', 'The agency.'],
         [
           'Chez UPgraders, une recommandation doit pouvoir être défendue devant le client, puis confiée à une équipe. C’est là que se décident le périmètre, la responsabilité et le travail attendu.',
@@ -81,7 +81,7 @@ export const dossiers: Dossier[] = [
         ],
       ],
       [
-        'execution',
+        'phase-execution',
         ['L’exécution.', 'Execution.'],
         [
           'Avec Galahad, la recherche, la coordination et le développement peuvent être confiés à des agents. Le choix de la piste à produire reste une décision de direction créative.',
@@ -89,7 +89,7 @@ export const dossiers: Dossier[] = [
         ],
       ],
       [
-        'tools',
+        'phase-tools',
         ['Les outils métier.', 'Creative tools.'],
         [
           'Argos rassemble les références. La Barre réunit la pièce à juger, le brief et les retours. La différence se joue dans ce qu’on demande à la personne devant l’écran. Cherche-t-elle une référence ou doit-elle signer un bon à tirer ?',

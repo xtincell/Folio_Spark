@@ -247,7 +247,7 @@ export function Arcade() {
         {!arcade && (
           <a className={s.portal} href="#shinkiro">
             <Image
-              src="/work/cases/shinkiro/flotte.webp"
+              src="/work/cases/shinkiro/atelier.webp"
               width={1200}
               height={800}
               priority

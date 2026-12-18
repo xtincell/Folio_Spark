@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topologie — Shinkiro</title>
+<meta name="description" content="Topologie">
+<link rel="stylesheet" href="style.css?v=92d1606886d3">
+<link rel="icon" href="visuels/signe.svg">
+</head>
+<body>
+<header class="bandeau"><div class="bandeau-int">
+<a class="marque" href="index.html" aria-label="Shinkiro, accueil"><img src="visuels/signe.svg" width="40" height="32" alt="">SHINKIRO</a>
+<button class="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="suite.html">La suite</a><a href="la-barre.html">La Barre</a><a href="catalogue.html">Le catalogue</a><a href="livrables.html">Livrables</a>
+<details><summary>Documentation</summary><div><a href="topologie.html" aria-current="page">Topologie</a><a href="decisions.html">Décisions</a><a href="dispositif.html">Anti-dérive</a><a href="perimetre.html">Périmètre</a><a href="maturite.html">Maturité</a><a href="interfaces.html">Interfaces</a></div></details></nav>
+</div></header>
+<script>
+const menu=document.querySelector(".menu"), nav=document.querySelector("#nav"), docs=nav.querySelector("details");
+function fermer(){ menu.setAttribute("aria-expanded","false"); docs.open=false; }
+menu.onclick=()=>{ if(menu.getAttribute("aria-expanded")==="true") fermer(); else menu.setAttribute("aria-expanded","true"); };
+document.addEventListener("click",e=>{ if(!nav.contains(e.target)&&e.target!==menu) fermer(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ if(docs.open){docs.open=false; docs.querySelector("summary").focus();}else if(menu.getAttribute("aria-expanded")==="true"){fermer();menu.focus();} } });
+</script>
+<noscript><style>.menu{display:none}.bandeau{position:relative}.bandeau-int .nav{display:flex;position:static;flex-wrap:wrap}</style></noscript>
+<main>
+<h1 id="topologie-de-deploiement"><svg class="picto" width="22" height="22" aria-hidden="true"><use href="visuels/icones.svg#network"/></svg> Topologie de déploiement</h1>
+<p>Le relevé initial du 14 septembre 2026 est complété par les réceptions datées. Une arborescence, une installation réellement servie et un parcours reçu sont trois preuves distinctes.</p>
+<h2 id="correction-du-10-novembre-pas-de-vercel">Correction du 10 novembre — pas de Vercel</h2>
+<p>Le propriétaire le confirme : <strong>Vercel n'est pas utilisé, tout est servi par le VPS.</strong> Le mode « Vercel » du relevé initial est donc une supposition tirée des fichiers, pas un déploiement.</p>
+<ul><li><code>ADVE-project</code> est livré par Coolify. Le <code>vercel.json</code> de son arbre est un reliquat.</li><li><code>Argos-studio</code> n'est déployé nulle part. Son dépôt ne porte ni Dockerfile ni compose : il lui manque l'artefact qui permettrait de le servir depuis le VPS. <code>fleet.yml</code> le déclare désormais <code>coolify</code>, avec son état : non déployé.</li><li><a href="decisions.html#shk-0002-argos-unifie-et-autonome"><code>SHK-0002</code></a> écrit qu'Argos « se déploie seul sur Vercel ». La décision d'autonomie tient ; la plateforme nommée ne tient plus, et l'ADR reste à amender.</li></ul>
+<p>Il reste quatre modes en service, et non cinq.</p>
+<h2 id="correction-du-7-octobre-galahad-et-danmem">Correction du 7 octobre — Galahad et Danmem</h2>
+<p>Danmem est un service HTTP Node sous systemd avec PostgreSQL/pgvector. Il ne partage pas l'image des rôles Galahad. Sa file <code>/jobs</code> existait sur le VPS mais pas dans Git ; sa source et son schéma sont désormais repris dans le canon. Les corrections reçues sur copies ne sont pas déployées au service actif.</p>
+<p><code>galahad/engine/src/memory.js</code> conserve les cartes et l'index de continuité d'un rôle. Danmem conserve les observations partagées et leurs dérivations. L'outbox locale Galahad conserve un résultat non acquitté ; Danmem reste propriétaire du statut du travail. Ces stockages ont des responsabilités distinctes. Leur présence ne reçoit pas l'isolation d'entreprise ni une restauration complète. Voir <a href="https://github.com/xtincell/shinkiro/blob/main/docs/RECEPTION-GALAHAD-DANMEM.md">la réception croisée</a>.</p>
+<p>Les tableaux de modes ci-dessous décrivent le relevé initial, complété pour DataCollector. Ils ne remplacent pas les reçus de livraison : La Fusée est aujourd'hui livrée par Coolify, et Danmem fonctionne sous systemd.</p>
+<h2 id="le-principe-et-son-arbitrage">Le principe, et son arbitrage</h2>
+<blockquote><p><em>Tout ou presque devrait pouvoir être déployé de manière autonome <strong>et</strong> dans la suite Shinkiro.</em></p></blockquote>
+<p>La flotte réunit services, outils et méthodes. Leur autonomie s'éprouve pour chaque installation ; elle ne se déduit pas d'un README ou d'un Dockerfile.</p>
+<div class="table-enveloppe"><table><thead><tr><th>Composant</th><th>Nature et autonomie</th></tr></thead><tbody><tr><td><code>market-expansion-system</code></td><td>C'est une <strong>méthode</strong>, pas un service. Elle se lit, se remplit, s'importe dans Radar. Lui donner un conteneur n'aurait aucun sens.</td></tr><tr><td><code>danmem</code></td><td>L'exception initiale était fausse : service HTTP distinct, avec sa base. Son installation et sa restauration restent à recevoir.</td></tr></tbody></table></div>
+<p><strong>En revanche, une suite qui monterait d'un seul <code>docker compose up</code> serait une fiction.</strong> La flotte tourne réellement en cinq modes, et les forcer en un seul casserait ce qui fonctionne. La composition existe — elle passe par Coolify, pas par un compose racine.</p>
+<h2 id="les-cinq-modes-et-qui-tourne-dans-chacun">Les cinq modes, et qui tourne dans chacun</h2>
+<div class="table-enveloppe"><table><thead><tr><th>Mode</th><th>Composants</th><th>Artefact constaté</th></tr></thead><tbody><tr><td><strong>Coolify</strong> <em>(le VPS)</em></td><td><code>galahad</code>, <code>hermes-cockpit</code>, <code>la-barre</code></td><td>compose piloté par Coolify, labels Traefik, TLS par FQDN, réseau <code>coolify</code> externe ; <code>la-barre</code> depuis son Dockerfile, sous <code>powerupgraders.com/la-barre</code>, derrière la session de La Fusée</td></tr><tr><td><strong>systemd</strong> <em>(l'hôte)</em></td><td><code>talos</code>, <code>hulysse</code>, <code>danmem</code>, <code>galahad</code> (pare-feu docker)</td><td>unités des rôles ; <code>danmem.service</code> observé sur l'hôte ; <code>deploy/systemd/galahad-docker-firewall.service</code></td></tr><tr><td><del>Vercel</del> <em>(non utilisé — voir la correction du 10 novembre)</em></td><td><code>ADVE-project</code>, <code>Argos-studio</code></td><td><code>next.config.ts</code>, <code>vercel.json</code>, Prisma</td></tr><tr><td><strong>Docker autonome</strong></td><td><code>radar</code>, <code>galahad-landing</code></td><td>Dockerfile sans orchestration imposée</td></tr><tr><td><strong>Statique / Pages</strong></td><td><code>indice-maturite</code>, <code>la-barre</code> (hors production), <code>charadesign-generator</code>, <code>generateur-approches</code>, <code>character-engine</code>, <code>la-fusee-blueprint</code>, front <code>datacollector</code></td><td><code>index.html</code> ouvrable, ou Pages</td></tr></tbody></table></div>
+<p>DataCollector ne possède pas de Dockerfile. Son front HTML appelle un serveur Flask distinct (<code>server.py</code>, dépendances Python) ; ouvrir le HTML ne reçoit pas la collecte. La CLI et l'API partagent désormais le reçu et la sauvegarde, sans appel agentique. Le serveur de développement reste en boucle locale, sans debug. Son déploiement de service TPE et son admission métier restent à recevoir.</p>
+<h3 id="lsi-cd-front-statique-et-fournisseurs-distincts">LSI-CD : front statique et fournisseurs distincts</h3>
+<p>Le build Vite produit le front ; le proxy fournisseur constaté est un plugin du serveur de développement. Un build réussi ne reçoit pas les routes API en production. La correction de sauvegarde de la PR #2 est intégrée au canon, mais aucune livraison de service ni recette native n'est reçue pour l'atelier. Voir <a href="https://github.com/xtincell/shinkiro/blob/main/docs/RECEPTION-ATELIERS-SPECIALISES.md">la réception des spécialistes</a>.</p>
+<h3 id="coolify-est-la-plateforme-et-ce-n-est-ecrit-nulle-part-ailleurs">Coolify est la plateforme, et ce n'est écrit nulle part ailleurs</h3>
+<p>Trois preuves concordantes dans le code :</p>
+<ul><li><code>hermes-cockpit/docker-compose.yaml</code> — <em>« déploiement Coolify, build-pack dockercompose »</em>, réseau <code>coolify</code> déclaré en externe.</li><li><code>galahad/deploy/patrol/prune-coolify-images.sh</code> — la patrouille <strong>purge les images Coolify</strong> sur l'hôte.</li><li><code>galahad/engine/skills/diagnostic-coolify.json</code> — une compétence d'agent dédiée au <strong>diagnostic Coolify</strong>.</li></ul>
+<p>Le routage est prêt pour les deux frontaux : <code>galahad/routing/</code> contient un <code>Caddyfile.example</code> <strong>et</strong> un <code>traefik-dynamic.example.yml</code>.</p>
+<h2 id="le-point-d-entree-n-est-pas-toujours-a-la-racine">Le point d'entrée n'est pas toujours à la racine</h2>
+<p>Trois composants ont leur application dans un sous-dossier. Sans cette information, un agent les croit non déployables — c'est le piège le plus bête de la flotte.</p>
+<div class="table-enveloppe"><table><thead><tr><th>Composant</th><th>Racine réelle</th><th>Stack</th></tr></thead><tbody><tr><td><code>Argos-studio</code></td><td><code>app/</code></td><td>Next, Prisma, Tailwind, Biome — plus <code>workers/</code></td></tr><tr><td><code>charadesign-generator</code></td><td><code>lsi-cd-app/</code></td><td>Vite</td></tr><tr><td><code>la-fusee-blueprint</code></td><td><code>views/</code></td><td><code>LA_FUSEE_PHILO_VIEW.html</code>, 52 Ko</td></tr></tbody></table></div>
+<h2 id="trois-chevauchements-structurels">Trois chevauchements structurels</h2>
+<p>Ils ne sont pas des bugs. Ce sont des décisions qui n'ont jamais été écrites, et chacune coûtera cher à qui l'ignore.</p>
+<h3 id="1-depots-historiques-et-moteurs-servis">1 · Dépôts historiques et moteurs servis</h3>
+<p><strong>Réception du 7 octobre.</strong> La mesure ci-dessous porte sur les dépôts de septembre. Les services Talos et Hulysse présentent aujourd’hui quinze modules identiques, dont onze correspondent au Galahad initial. Missions et Agora constituent les ajouts servis. Les capacités donneuses des dépôts historiques restent à recevoir avant convergence de déploiement. Voir <a href="https://github.com/xtincell/shinkiro/blob/main/docs/RECEPTION-TALOS-HULYSSE.md">la réception des rôles</a>. La conclusion historique qui suit ne doit pas être appliquée au code servi.</p>
+<h4 id="mesure-git-de-septembre">Mesure Git de septembre</h4>
+<p>Cette section affirmait le contraire : <em>« le moteur existe en trois exemplaires … c'est la dette structurelle n°1 »</em>. Personne ne l'avait mesurée — trois répertoires portant les mêmes noms de fichiers avaient suffi à conclure, et un plan de fusion par <code>git subtree</code> en avait découlé.</p>
+<p>La mesure, reproductible par <code>scripts/mesure-divergence.mjs</code> :</p>
+<div class="table-enveloppe"><table><thead><tr><th>Paire</th><th>Fichiers partagés</th><th>Divergence</th></tr></thead><tbody><tr><td><code>talos</code> ↔ <code>hulysse</code></td><td>10</td><td><strong>17 %</strong></td></tr><tr><td><code>galahad</code> ↔ <code>talos</code></td><td>9</td><td>73 %</td></tr><tr><td><code>galahad</code> ↔ <code>hulysse</code></td><td>9</td><td>71 %</td></tr></tbody></table></div>
+<p><code>talos</code> et <code>hulysse</code> sont bien le même moteur : <code>journal.js</code>, <code>ollama.js</code> et <code>telegram.js</code> sont <strong>identiques à l'octet</strong>, <code>tools.js</code> ne diffère que par ses commentaires. Ce qui les sépare est fonctionnel — <code>cron</code>, <code>heartbeat</code> et le pont MCP chez l'un ; <code>goals</code> et <code>veille</code> chez l'autre.</p>
+<p><code>galahad</code> est autre chose. Aucun fichier identique à son homologue. Là où les deux autres appellent <code>ollama.js</code>, il appelle <code>brain.js</code>, agnostique au fournisseur. Il porte <code>roles.js</code>, <code>skill-runner.js</code>, <code>integrations.js</code> et <code>jobs.js</code>, que ni l'un ni l'autre n'a. Son <code>agent-loop.js</code> fait 47 lignes contre 105 et 96 : une session roulante contre des fils persistés avec compaction.</p>
+<p>Et la promesse citée à l'appui de l'ancienne section ne disait pas ce qu'on lui faisait dire. <em>« Une seule image, trois rôles »</em> désigne <strong>chef, guardian et traveler</strong> — trois personas de <code>galahad</code>, déjà livrés par <code>roles.js</code> en pure configuration. Elle est tenue, et n'a jamais porté sur <code>talos</code> ni <code>hulysse</code>.</p>
+<p><strong>La convergence porte donc sur <code>talos</code> et <code>hulysse</code>, et sur eux seuls.</strong> Voir <a href="decisions.html#shk-0003-deux-moteurs-pas-trois"><code>SHK-0003</code></a>. Le signal <code>divergence-perimee</code> refait la mesure dès que les deux dépôts sont clonés côte à côte : un chiffre déclaré à plus de dix points du réel est une dérive.</p>
+<h3 id="2-deux-cockpits">2 · Deux cockpits</h3>
+<p><code>galahad/cockpit/index.html</code> et le dépôt <code>hermes-cockpit</code>. Le relevé du 10 novembre 2026 les a lus tous les deux : ils se recouvrent très peu.</p>
+<div class="table-enveloppe"><table><thead><tr><th>Capacité</th><th><code>galahad/cockpit</code></th><th><code>hermes-cockpit</code></th></tr></thead><tbody><tr><td>Charge, mémoire, disque et modèle d'un rôle</td><td>oui</td><td>non</td></tr><tr><td>Présence des agents</td><td>partiel : les services compose de l'installation</td><td>oui : tout l'hôte, par le socket Docker et <code>/proc</code></td></tr><tr><td>Procédures : catalogue, lancement, reprise, abandon, verdict humain, reçus</td><td><strong>lui seul</strong></td><td>non</td></tr><tr><td>Construction de l'image, écriture du <code>.env</code>, déploiement compose</td><td><strong>lui seul</strong></td><td>non</td></tr><tr><td>Modèle d'un agent</td><td>lecture</td><td>lecture, et demande de changement pour <code>talos</code> et <code>hulysse</code></td></tr><tr><td>Projets et domaines Coolify, registre des projets</td><td>non</td><td><strong>lui seul</strong></td></tr><tr><td>Tâches, notes, calendrier, coffre, alerte de repli</td><td>non</td><td><strong>lui seul</strong></td></tr><tr><td>Mémoire Danmem</td><td>non</td><td><strong>lui seul</strong>, par fichier</td></tr><tr><td>Espace de travail partagé</td><td>non</td><td><strong>lui seul</strong></td></tr><tr><td>Portail client de l'employeur</td><td>non</td><td><strong>lui seul</strong></td></tr><tr><td>Santé de Radar</td><td>non</td><td>non</td></tr><tr><td>Exposition</td><td>boucle locale, sans compte, une installation</td><td>Traefik et TLS, authentification Basic, l'hôte entier</td></tr></tbody></table></div>
+<p>Deux recouvrements seulement : la présence des agents, par deux mécanismes, et la lecture du modèle.</p>
+<p><strong>Le partage, confirmé le 11 novembre 2026 (arbitrage 5.2)</strong> : <code>galahad/cockpit</code> est le poste d'exécution d'une installation ; <code>hermes-cockpit</code> est le poste d'observation et d'exploitation de l'hôte. Le signal <code>frontiere-cockpits</code> le défend dans le code : le premier ne touche ni au socket Docker, ni à Coolify, ni à <code>/proc</code> de l'hôte ; le second ne lance ni procédure <code>/operate</code>, ni construction d'image, ni déploiement compose.</p>
+<p>Trois défauts entretiennent encore la confusion :</p>
+<ul><li>les deux pages portent presque le même titre, « Galahad · Cockpit » et « Galahad — Cockpit » ;</li><li>le second affiche le Guardian en ligne dès qu'un processus de l'hôte exécute <code>src/index.js</code>, ce que fait aussi <code>hulysse</code> (<code>hermes-cockpit</code> <code>portal.mjs:90</code>) ;</li><li>les exemples de routage de <code>galahad</code> décrivent un cockpit statique, alors qu'il dépend de <code>/status</code> et <code>/operate</code>, et que son serveur refuse tout hôte non local.</li></ul>
+<p>Le relevé initial disait que <code>hermes-cockpit</code> « lit la santé de <code>radar</code> et <code>danmem</code> ». C'était inexact : il ne lit rien de Radar, et lit Danmem par un fichier. Voir <a href="interfaces.html"><code>INTERFACES.md</code></a>.</p>
+<h3 id="3-deux-taxonomies-d-ecart-complementaires-et-non-reliees">3 · Deux taxonomies d'écart, complémentaires et non reliées</h3>
+<div class="table-enveloppe"><table><thead><tr><th>Source</th><th>Classe</th><th>Valeurs</th></tr></thead><tbody><tr><td><code>market-expansion-system/METHODE.md</code></td><td><strong>Ce qui change</strong> selon le marché</td><td>langue · marque · produit/SKU · réglementaire</td></tr><tr><td><code>la-barre/app/ecarts.js</code></td><td><strong>Qui doit la reprise</strong>, et si elle se facture</td><td>brief · plateforme · bigidea · agence · donneur</td></tr></tbody></table></div>
+<p>La seconde est plus avancée que la première : chaque origine porte <code>qui</code> et <code>facturable</code>. Les deux modèles se complètent — l'un dit <em>ce qui diffère</em>, l'autre <em>qui paie</em>. Rien ne les relie aujourd'hui.</p>
+<p>Et <code>la-barre/app/vue-matrice.js</code> <strong>implémente déjà la matrice support × marché</strong>, en trois lectures — calendrier, mur, grille — avec mémoire du mode par dossier. Le Market Expansion System documente une mécanique que La Barre exécute.</p>
+<h2 id="dependances-reelles">Dépendances réelles</h2>
+<pre tabindex="0" class="code"><code>                     ┌──────────────┐
+                     │   Telegram   │  canal opérateur
+                     └──────┬───────┘
+                            │
+   ┌────────────────────────▼────────────────────────┐
+   │  galahad  ·  chef · guardian · traveler         │   Coolify
+   │  bridge Claude · sas-admin (jetons, ports)      │   + systemd
+   │  patrol (cron) · engine/skills                  │
+   └───┬──────────────────┬──────────────────┬───────┘
+       │                  │                  │
+   ┌───▼────┐      ┌──────▼──────┐    ┌──────▼───────┐
+   │ danmem │      │    radar    │    │hermes-cockpit│
+   │mémoire │      │ task_events │◀───│ santé + portail│
+   │ HTTP/PG│      │  Postgres   │    │  pid: host    │
+   └────────┘      └──────┬──────┘    └──────────────┘
+                          │
+                   talos/radar-mcp  ── pont MCP, protocole non documenté
+                          │
+                   ┌──────▼──────┐
+                   │  la-barre   │  consomme le journal (à câbler)
+                   └─────────────┘</code></pre>
+<p><code>radar</code>, Danmem et La Fusée ont des dépendances de persistance. Les endpoints LLM et les sources de collecte restent d'autres dépendances à recevoir. Aucune promesse d'installation ne peut les réduire à une seule dépendance commune.</p>
+<h2 id="ce-qui-reste-a-ecrire">Ce qui reste à écrire</h2>
+<p>État au 12 novembre 2026, 11 h 30 UTC. Les cinq points sont écrits. Le partage cockpit, la jointure des taxonomies et le câblage La Barre → Radar sont tranchés et défendus par un signal. La mesure avant/après est calculée depuis le 12 novembre (Radar #10).</p>
+<ol><li><strong>Le contrat MCP avec Radar.</strong> Écrit dans <a href="interfaces.html"><code>INTERFACES.md</code></a>. Le pont vit dans <code>galahad</code> depuis le 12 novembre (galahad #29) ; Talos est archivé. Trois écarts sont fermés, six restent ouverts ou à vérifier.</li><li><strong>Le partage cockpit.</strong> Qui affiche quoi est écrit plus haut. Le partage est confirmé depuis le 11 novembre (arbitrage 5.2), et défendu par le signal <code>frontiere-cockpits</code>.</li><li><strong>Les couches mémoire.</strong> Qui écrit quoi, et les dix manques avant une restauration recevable, sont dans <a href="interfaces.html"><code>INTERFACES.md</code></a>. La restauration elle-même reste à recevoir.</li><li><strong>La jointure des deux taxonomies d'écart</strong> est faite depuis le 11 novembre (<a href="decisions.html#shk-0004-jointure-des-taxonomies-ecart">SHK-0004</a>, option C) : un même vocabulaire de types, plusieurs types par couple projet × marché, et le format <code>ecarts-marche</code> v1 lu et écrit par la méthode et par La Barre. Le signal <code>ecart-types-alignes</code> défend l'alignement. Depuis le 12 novembre, une adaptation qui sort de son écart déclaré est signalée, et la revue tranche.</li><li><strong>Le câblage <code>la-barre</code> → <code>radar</code>.</strong> Fait le 12 novembre (<a href="decisions.html#shk-0005-cablage-la-barre-radar">SHK-0005</a>, Accepted). La Barre sert ses seules décisions sur <code>/radar/decisions</code>, derrière un jeton machine ; l'instance Radar de l'agence les lit tous les quarts d'heure, par le réseau interne du VPS, et les garde privées. Première lecture réussie le 12 novembre à 11 h 06 UTC : c'est la date de bascule de l'arbitrage 5.6. Le signal <code>decisions-barre-radar</code> défend le contrat. Le calcul des indicateurs est en production (<code>/mesure/avant-apres</code>, Radar #10). L'admission de dossiers décrite dans <a href="interfaces.html"><code>INTERFACES.md</code></a> vit toujours dans l'installation de l'employeur, hors flotte.</li></ol>
+<p><span class="source">docs/TOPOLOGIE.md</span></p>
+</main>
+<footer class="pied">
+<a href="/work/shinkiro">← Retour à l’étude de cas</a>
+<p>Shinkiro · UPgraders &nbsp; / &nbsp; Relevé du 2026-11-18<br>
+Données du programme issues de <code>fleet.yml</code>, <code>fleet.lock.yml</code> et <code>docs/</code>.</p>
+</footer>
+</body>
+</html>

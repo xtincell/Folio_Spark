@@ -54,7 +54,7 @@ Son profil Facebook date son arrivée chez UPgraders de février 2017 et note un
 <a href="../../public/work/historique/01-upgraders-agency/01-upgraders-agency-06.jpg"><img src="../../public/work/historique/01-upgraders-agency/01-upgraders-agency-06.jpg" alt="UPgraders" width="240"></a>
 <a href="../projets/kosskoss-select-travaux.md"><img src="../../public/medias-wiki/projets/kosskoss-select-travaux/01.webp" alt="KossKoss Select — travaux" width="240"></a>
 <a href="../projets/mammy-watta-travaux.md"><img src="../../public/medias-wiki/projets/mammy-watta-travaux/01.webp" alt="Mammy Watta — travaux" width="240"></a>
-<a href="../projets/shinkiro.md"><img src="../../public/work/cases/shinkiro/flotte.webp" alt="Shinkiro" width="240"></a>
+<a href="../projets/shinkiro.md"><img src="../../public/work/cases/shinkiro/atelier.webp" alt="Shinkiro" width="240"></a>
 <a href="../projets/stoneshed-asset-management-travaux.md"><img src="../../public/medias-wiki/projets/stoneshed-asset-management-travaux/01.webp" alt="Stoneshed Asset Management — travaux" width="240"></a>
 <a href="../projets/evt-2026-01-29-vernissage-et-residence-d-artistes-janvier-2026.md"><img src="../../public/medias-wiki/projets/evt-2026-01-29-vernissage-et-residence-d-artistes-janvier-2026/01.webp" alt="Vernissage et résidence d'artistes (janvier 2026)" width="240"></a>
 <a href="../projets/akwa-palace.md"><img src="../../public/work/tier23/akwa-palace-2025/akwa-palace-2025-01.jpg" alt="Akwa Palace — vidéo publicitaire" width="240"></a>

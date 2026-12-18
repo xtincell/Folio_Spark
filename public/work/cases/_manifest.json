@@ -1,16 +1,13 @@
 [
   {
     "slug": "shinkiro",
-    "hero": "/work/cases/shinkiro/portail-index.webp",
+    "hero": "/work/cases/shinkiro/bureau.webp",
     "gallery": [
-      "/work/cases/shinkiro/portail-suite.webp",
-      "/work/cases/shinkiro/portail-la-barre.webp",
-      "/work/cases/shinkiro/la-barre.webp",
-      "/work/cases/shinkiro/argos.webp",
-      "/work/cases/shinkiro/method.webp",
-      "/work/cases/shinkiro/company.webp",
-      "/work/cases/shinkiro/execution.webp",
-      "/work/cases/shinkiro/tools.webp"
+      "/work/cases/shinkiro/mobile.webp",
+      "/work/cases/shinkiro/accueil.webp",
+      "/work/cases/shinkiro/suite.webp",
+      "/work/cases/shinkiro/revue.webp",
+      "/work/cases/shinkiro/la-barre.webp"
     ]
   },
   {

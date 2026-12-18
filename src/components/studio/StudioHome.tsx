@@ -485,7 +485,7 @@ export function StudioHome() {
             <div className={s.features}>
               <Link href="/work/shinkiro">
                 <Image
-                  src="/work/cases/shinkiro/flotte.webp"
+                  src="/work/cases/shinkiro/atelier.webp"
                   width={1200}
                   height={800}
                   alt=""

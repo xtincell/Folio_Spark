@@ -150,6 +150,11 @@ export function CaseStudyClient({
               <div>
                 <strong>{L('Mon rôle', 'My role')}</strong>
                 <p>{pick(c.role ?? HAT_LABEL[c.hat], lang)}</p>
+                {c.slug === 'shinkiro' && (
+                  <a className={e.portalLink} href="/shinkiro/index.html">
+                    {L('Explorer le portail Shinkiro', 'Explore the Shinkiro portal')} <Arrow diagonal />
+                  </a>
+                )}
               </div>
             )}
           </div>

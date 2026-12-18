@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>character-engine — Shinkiro</title>
+<meta name="description" content="Moteur autonome de contraintes de direction artistique pour un personnage, sans nom ni récit générés. Le HTML embarque son schéma ; la bibliothèque externe appo">
+<link rel="stylesheet" href="../style.css?v=92d1606886d3">
+<link rel="icon" href="../visuels/signe.svg">
+</head>
+<body>
+<header class="bandeau"><div class="bandeau-int">
+<a class="marque" href="../index.html" aria-label="Shinkiro, accueil"><img src="../visuels/signe.svg" width="40" height="32" alt="">SHINKIRO</a>
+<button class="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="../suite.html">La suite</a><a href="../la-barre.html">La Barre</a><a href="../catalogue.html">Le catalogue</a><a href="../livrables.html">Livrables</a>
+<details><summary>Documentation</summary><div><a href="../topologie.html">Topologie</a><a href="../decisions.html">Décisions</a><a href="../dispositif.html">Anti-dérive</a><a href="../perimetre.html">Périmètre</a><a href="../maturite.html">Maturité</a><a href="../interfaces.html">Interfaces</a></div></details></nav>
+</div></header>
+<script>
+const menu=document.querySelector(".menu"), nav=document.querySelector("#nav"), docs=nav.querySelector("details");
+function fermer(){ menu.setAttribute("aria-expanded","false"); docs.open=false; }
+menu.onclick=()=>{ if(menu.getAttribute("aria-expanded")==="true") fermer(); else menu.setAttribute("aria-expanded","true"); };
+document.addEventListener("click",e=>{ if(!nav.contains(e.target)&&e.target!==menu) fermer(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ if(docs.open){docs.open=false; docs.querySelector("summary").focus();}else if(menu.getAttribute("aria-expanded")==="true"){fermer();menu.focus();} } });
+</script>
+<noscript><style>.menu{display:none}.bandeau{position:relative}.bandeau-int .nav{display:flex;position:static;flex-wrap:wrap}</style></noscript>
+<main>
+
+<p class="fil"><a href="../index.html">Shinkiro</a> › <a href="../suite.html">La suite</a> ›
+Outils métier</p>
+
+<div class="fiche-entete"><div><h1><svg class="picto" width="22" height="22" aria-hidden="true"><use href="../visuels/icones.svg#drama"/></svg> <code>character-engine</code></h1>
+<div class="ets" style="margin:-.4rem 0 1rem">
+  <span class="et et-verse">verse</span> <span class="et et-partiel">partiel</span> <span class="et et-gele">gele</span>
+  <span class="et">Outils métier</span>
+  <span class="et">proprietaire</span>
+  <span class="et">privé</span>
+</div>
+
+<p class="intro">Moteur autonome de contraintes de direction artistique pour un personnage, sans nom ni récit générés. Le HTML embarque son schéma ; la bibliothèque externe apporte les valeurs, mais aucun profil n'est présent dans le canon.</p>
+</div>
+<img class="planche-couche" src="../visuels/phase-tools.webp" width="640" height="427" alt="">
+</div>
+
+
+
+
+
+<div class="encart encart-manque"><div class="encart-titre">Ce qui manque</div><p>Contradictions manuelles non qualifiées, prompt tronqué et absence de conservation/export du vecteur. Préciser les ancres d'interprétation avant factorisation. Voir docs/RECEPTION-ATELIERS-SPECIALISES.md.</p></div>
+
+
+
+
+
+<h2 id="deploiement">Déploiement</h2>
+<div class="table-enveloppe"><table><tbody><tr><td><code>mode</code></td><td><code>statique</code></td></tr><tr><td><code>entree</code></td><td><code>character_engine.html</code></td></tr></tbody></table></div>
+<p><span class="source">fleet.yml</span> — mode constaté dans le dépôt, jamais supposé.</p>
+
+<h2 id="releve">Ce que le relevé constate</h2>
+<div class="grille grille-3">
+  <div class="carte"><div class="chiffre">17</div><div class="chiffre-lib">fichiers</div></div>
+  <div class="carte"><div class="chiffre">105 Ko</div><div class="chiffre-lib">d'arbre</div></div>
+  <div class="carte"><div class="chiffre">14</div><div class="chiffre-lib">commits / 90 j</div></div>
+</div>
+<div class="table-enveloppe"><table><tbody>
+<tr><td>branche</td><td><code>main</code></td></tr>
+<tr><td>langue</td><td><code>HTML</code></td></tr>
+<tr><td>fichier LICENSE</td><td><span class="et et-actif">présent</span></td></tr>
+<tr><td>topics</td><td><code>layer-tools</code> <code>shinkiro</code></td></tr>
+<tr><td>racines déployables</td><td><code>.</code></td></tr>
+</tbody></table></div>
+<h3>Artefacts détectés</h3>
+<div class="table-enveloppe"><table><tbody><tr><td><code>workflows</code></td><td><code>.github/workflows/verification.yml</code></td></tr></tbody></table></div>
+<p><span class="source">fleet.lock.yml</span> — relevé du 2026-11-18, régénéré par <code>make releve</code>.</p>
+
+
+
+
+
+<h2 id="depot">Le dépôt</h2>
+<p><a href="https://github.com/xtincell/character-engine">https://github.com/xtincell/character-engine</a></p>
+</main>
+<footer class="pied">
+<a href="/work/shinkiro">← Retour à l’étude de cas</a>
+<p>Shinkiro · UPgraders &nbsp; / &nbsp; Relevé du 2026-11-18<br>
+Données du programme issues de <code>fleet.yml</code>, <code>fleet.lock.yml</code> et <code>docs/</code>.</p>
+</footer>
+</body>
+</html>

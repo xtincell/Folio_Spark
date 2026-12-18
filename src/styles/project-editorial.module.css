@@ -454,3 +454,16 @@
   margin: 18px 0;
   letter-spacing: -0.035em;
 }
+.portalLink {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  font-size: clamp(16px, 1.2vw, 24px);
+  font-weight: 600;
+  margin-top: 1.5em;
+  border-bottom: 2px solid #c64815;
+  padding-bottom: 4px;
+}
+.portalLink:hover {
+  color: #a33510;
+}

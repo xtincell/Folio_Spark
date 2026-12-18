@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 · Creative Opportunity Check — Shinkiro</title>
+<meta name="description" content="gratuit, 20 min">
+<link rel="stylesheet" href="../style.css?v=92d1606886d3">
+<link rel="icon" href="../visuels/signe.svg">
+</head>
+<body>
+<header class="bandeau"><div class="bandeau-int">
+<a class="marque" href="../index.html" aria-label="Shinkiro, accueil"><img src="../visuels/signe.svg" width="40" height="32" alt="">SHINKIRO</a>
+<button class="menu" aria-controls="nav" aria-expanded="false">Menu ☰</button>
+<nav class="nav" id="nav" aria-label="Navigation principale"><a href="../suite.html">La suite</a><a href="../la-barre.html">La Barre</a><a href="../catalogue.html">Le catalogue</a><a href="../livrables.html">Livrables</a>
+<details><summary>Documentation</summary><div><a href="../topologie.html">Topologie</a><a href="../decisions.html">Décisions</a><a href="../dispositif.html">Anti-dérive</a><a href="../perimetre.html">Périmètre</a><a href="../maturite.html">Maturité</a><a href="../interfaces.html">Interfaces</a></div></details></nav>
+</div></header>
+<script>
+const menu=document.querySelector(".menu"), nav=document.querySelector("#nav"), docs=nav.querySelector("details");
+function fermer(){ menu.setAttribute("aria-expanded","false"); docs.open=false; }
+menu.onclick=()=>{ if(menu.getAttribute("aria-expanded")==="true") fermer(); else menu.setAttribute("aria-expanded","true"); };
+document.addEventListener("click",e=>{ if(!nav.contains(e.target)&&e.target!==menu) fermer(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ if(docs.open){docs.open=false; docs.querySelector("summary").focus();}else if(menu.getAttribute("aria-expanded")==="true"){fermer();menu.focus();} } });
+</script>
+<noscript><style>.menu{display:none}.bandeau{position:relative}.bandeau-int .nav{display:flex;position:static;flex-wrap:wrap}</style></noscript>
+<main>
+
+<p class="fil"><a href="../index.html">Shinkiro</a> › <a href="../catalogue.html">Le catalogue</a> › 01</p>
+<h1><svg class="picto" width="22" height="22" aria-hidden="true"><use href="../visuels/icones.svg#package-check"/></svg> 01 · Creative Opportunity Check</h1>
+<div class="ets" style="margin:-.4rem 0 1rem"><span class="et et-produit">gratuit, 20 min</span></div>
+<p class="intro"><strong>Indice de maturité créative ADVE.</strong> Le seul produit où l'outil <em>est</em> l'offre.</p>
+<p><span class="source">docs/PORTFOLIO.md</span></p>
+
+<h2 id="livre-par">Ce qui le livre</h2>
+<div class="grille grille-2">
+  <a class="carte" href="../composants/indice-maturite.html">
+    <h3><code>indice-maturite</code></h3>
+    <p class="sous">Le diagnostic déclaratif d'entrée. Couverture explicite, bilan conservable et reprise manuelle ; une réponse manquante ne devient pas une note globale.…</p>
+    <div class="ets"><span class="et et-produit">produit</span> <span class="et et-actif">actif</span></div>
+  </a></div>
+<p><span class="source">fleet.yml</span> — champ <code>produits_portefeuille</code>.</p>
+
+<h2 id="livrables">Les livrables</h2>
+<div class="encart encart-attention"><div class="encart-titre">Non documentés</div>
+<p>Aucune des trois familles extraites ne provient d'un composant déclaré sur ce produit.
+Ce qu'il remet au client reste à écrire — le portail montre le manque plutôt que de le combler.</p></div>
+</main>
+<footer class="pied">
+<a href="/work/shinkiro">← Retour à l’étude de cas</a>
+<p>Shinkiro · UPgraders &nbsp; / &nbsp; Relevé du 2026-11-18<br>
+Données du programme issues de <code>fleet.yml</code>, <code>fleet.lock.yml</code> et <code>docs/</code>.</p>
+</footer>
+</body>
+</html>

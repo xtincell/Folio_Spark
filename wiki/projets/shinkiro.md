@@ -6,7 +6,7 @@ casquette: "strategie"
 debut: 2026
 fin: 2026
 client: "upgraders"
-selection_images: ["public/work/cases/shinkiro/flotte.webp", "public/work/cases/shinkiro/portail-index.webp", "public/work/cases/shinkiro/portail-suite.webp", "public/work/cases/shinkiro/portail-la-barre.webp", "public/work/cases/shinkiro/method.webp", "public/work/cases/shinkiro/company.webp", "public/work/cases/shinkiro/execution.webp", "public/work/cases/shinkiro/tools.webp", "public/work/cases/shinkiro/la-barre.webp", "public/work/cases/shinkiro/argos.webp"]
+selection_images: ["public/work/cases/shinkiro/atelier.webp", "public/work/cases/shinkiro/bureau.webp", "public/work/cases/shinkiro/mobile.webp", "public/work/cases/shinkiro/accueil.webp", "public/work/cases/shinkiro/suite.webp", "public/work/cases/shinkiro/revue.webp", "public/work/cases/shinkiro/phase-method.webp", "public/work/cases/shinkiro/phase-company.webp", "public/work/cases/shinkiro/phase-execution.webp", "public/work/cases/shinkiro/phase-tools.webp", "public/work/cases/shinkiro/la-barre.webp", "public/work/cases/shinkiro/argos.webp"]
 folio: "/work/shinkiro"
 repos: ["shinkiro"]
 sources: ["github:xtincell"]
@@ -15,7 +15,7 @@ etat: "standard"
 # Shinkiro
 
 <!-- wiki:infobox -->
-![Shinkiro](../../public/work/cases/shinkiro/flotte.webp)
+![Shinkiro](../../public/work/cases/shinkiro/atelier.webp)
 
 | Shinkiro | |
 | --- | --- |
@@ -44,13 +44,15 @@ Programme porté par UPgraders qui unifie méthode (ADVE), entreprise, exécutio
 ## Galerie
 
 <!-- wiki:galerie -->
-<a href="../../public/work/cases/shinkiro/portail-index.webp"><img src="../../public/work/cases/shinkiro/portail-index.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/work/cases/shinkiro/portail-suite.webp"><img src="../../public/work/cases/shinkiro/portail-suite.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/work/cases/shinkiro/portail-la-barre.webp"><img src="../../public/work/cases/shinkiro/portail-la-barre.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/work/cases/shinkiro/method.webp"><img src="../../public/work/cases/shinkiro/method.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/work/cases/shinkiro/company.webp"><img src="../../public/work/cases/shinkiro/company.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/work/cases/shinkiro/execution.webp"><img src="../../public/work/cases/shinkiro/execution.webp" alt="Shinkiro" width="240"></a>
-<a href="../../public/work/cases/shinkiro/tools.webp"><img src="../../public/work/cases/shinkiro/tools.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/bureau.webp"><img src="../../public/work/cases/shinkiro/bureau.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/mobile.webp"><img src="../../public/work/cases/shinkiro/mobile.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/accueil.webp"><img src="../../public/work/cases/shinkiro/accueil.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/suite.webp"><img src="../../public/work/cases/shinkiro/suite.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/revue.webp"><img src="../../public/work/cases/shinkiro/revue.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/phase-method.webp"><img src="../../public/work/cases/shinkiro/phase-method.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/phase-company.webp"><img src="../../public/work/cases/shinkiro/phase-company.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/phase-execution.webp"><img src="../../public/work/cases/shinkiro/phase-execution.webp" alt="Shinkiro" width="240"></a>
+<a href="../../public/work/cases/shinkiro/phase-tools.webp"><img src="../../public/work/cases/shinkiro/phase-tools.webp" alt="Shinkiro" width="240"></a>
 <a href="../../public/work/cases/shinkiro/la-barre.webp"><img src="../../public/work/cases/shinkiro/la-barre.webp" alt="Shinkiro" width="240"></a>
 <a href="../../public/work/cases/shinkiro/argos.webp"><img src="../../public/work/cases/shinkiro/argos.webp" alt="Shinkiro" width="240"></a>
 <!-- /wiki:galerie -->

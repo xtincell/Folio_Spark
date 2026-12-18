@@ -17,41 +17,29 @@
       "La Fusée"
     ],
     "imageCaptions": {
-      "/work/cases/shinkiro/portail-index.webp": {
-        "fr": "Accueil du portail Shinkiro, UPgraders.",
-        "en": "Shinkiro portal home, UPgraders."
+      "/work/cases/shinkiro/bureau.webp": {
+        "fr": "Le portail Shinkiro sur le poste de travail. Mise en situation.",
+        "en": "Shinkiro on a studio monitor. Presentation mockup."
       },
-      "/work/cases/shinkiro/portail-suite.webp": {
-        "fr": "Les composants du programme, leur rôle et leur état.",
-        "en": "Programme components, roles and status."
+      "/work/cases/shinkiro/mobile.webp": {
+        "fr": "Accueil et recherche de composants sur mobile. Mise en situation.",
+        "en": "Home and component search on phones. Presentation mockup."
       },
-      "/work/cases/shinkiro/portail-la-barre.webp": {
-        "fr": "Les quatre responsabilités autour de la revue créative.",
-        "en": "Four responsibilities in the creative review process."
+      "/work/cases/shinkiro/accueil.webp": {
+        "fr": "Accueil du portail UPgraders et parcours du brief en quatre étapes.",
+        "en": "UPgraders portal homepage and the four stages of a creative brief."
+      },
+      "/work/cases/shinkiro/suite.webp": {
+        "fr": "La suite. Recherche et filtres parmi les 17 composants.",
+        "en": "The suite. Search and filters for all 17 components."
+      },
+      "/work/cases/shinkiro/revue.webp": {
+        "fr": "La Barre dans Shinkiro. Cadrer, examiner, produire et apprendre.",
+        "en": "La Barre in Shinkiro. Define, review, produce and learn."
       },
       "/work/cases/shinkiro/la-barre.webp": {
-        "fr": "Démonstration de La Barre avec une campagne fictive.",
-        "en": "La Barre demonstration using a fictional campaign."
-      },
-      "/work/cases/shinkiro/argos.webp": {
-        "fr": "Argos Studio, bibliothèque de campagnes.",
-        "en": "Argos Studio, a library of campaigns."
-      },
-      "/work/cases/shinkiro/method.webp": {
-        "fr": "La méthode, illustration du portail.",
-        "en": "Method, portal illustration."
-      },
-      "/work/cases/shinkiro/company.webp": {
-        "fr": "L’entreprise, illustration du portail.",
-        "en": "Company, portal illustration."
-      },
-      "/work/cases/shinkiro/execution.webp": {
-        "fr": "L’exécution, illustration du portail.",
-        "en": "Execution, portal illustration."
-      },
-      "/work/cases/shinkiro/tools.webp": {
-        "fr": "Les outils métier, illustration du portail.",
-        "en": "Creative tools, portal illustration."
+        "fr": "Démonstration de La Barre avec la campagne fictive Orvelle.",
+        "en": "La Barre demonstration with the fictional Orvelle campaign."
       }
     },
     "name_fr": "Shinkiro — du brief au jugement créatif",
@@ -62,11 +50,19 @@
     "client_en": "UPgraders",
     "context_fr": "Quand un brief passe de la stratégie à la création puis à la production, une question revient. Pourquoi a-t-on retenu cette piste ? Shinkiro part de ce moment fragile, où l’intention d’une marque risque de se perdre entre deux personnes, deux versions ou deux logiciels.",
     "context_en": "When a brief moves from strategy to creative work and production, one question keeps coming up. Why did we choose this direction? Shinkiro starts at that handover, where brand intent can get lost between people, versions or software.",
-    "process_fr": "J’ai pris la revue d’une création comme point de passage. La Fusée fournit le contexte de marque. La Barre place la proposition devant la personne qui doit trancher, avec le brief et les retours. Une décision peut alors être formulée pour la production. Radar sert au suivi des tâches. Argos conserve les références qui pourront nourrir le prochain projet.",
-    "process_en": "I used creative review as the meeting point. La Fusée provides the brand context. La Barre puts the proposal, brief and feedback in front of the decision maker. The production team can then act on a clear decision. Radar tracks tasks. Argos keeps references for the next project.",
+    "process_fr": "J’ai pris la revue d’une création comme point de passage. La Fusée fournit le contexte de marque. La Barre place la proposition devant la personne qui doit trancher, avec le brief et les retours. Une décision peut alors être formulée pour la production. Radar sert au suivi des tâches. Argos conserve les références qui pourront nourrir le prochain projet. Pour rendre ce partage des responsabilités visible, le portail suit la fabrication d’un robot. On passe du dessin d’une seule main à la revue du modèle assemblé.",
+    "process_en": "I used creative review as the meeting point. La Fusée provides the brand context. La Barre puts the proposal, brief and feedback in front of the decision maker. The production team can then act on a clear decision. Radar tracks tasks. Argos keeps references for the next project. The portal illustrates those responsibilities through the design of a robot, from sketching one hand to reviewing the assembled model.",
     "result_fr": "Le portail rassemble 17 composants et précise ce que chacun prend en charge. Dans La Barre, une fois la marque reliée, le brief reprend son contexte et distingue les éléments à confirmer. Le programme a été clos le 18 novembre 2026. La transmission des décisions à Radar et la reprise automatique du bilan dans le brief suivant restaient à construire.",
     "result_en": "The portal maps 17 components and their responsibilities. Once a brand is linked, La Barre brings its context into the brief and flags what still needs confirmation. The programme closed on 18 November 2026. Automatic transfer of decisions to Radar and reuse of the previous review in the next brief remained unfinished.",
     "proofs": [
+      {
+        "url": "https://xtincell.powerupgraders.com/shinkiro/index.html",
+        "host": "Xtincell",
+        "label": {
+          "fr": "Explorer le portail Shinkiro",
+          "en": "Explore the Shinkiro portal"
+        }
+      },
       {
         "url": "https://github.com/xtincell/shinkiro",
         "host": "GitHub",

@@ -79,8 +79,8 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
     const sh = slug === 'shinkiro',
       n = index + 2;
     const project = projects.find((item) => item.slug === slug);
-    const color = sh ? '#102c27' : '#241c25',
-      gold = sh ? '#ffdd9d' : '#ffca86';
+    const color = sh ? '#130f1b' : '#241c25',
+      gold = sh ? '#ffbf4c' : '#ffca86';
     const title = sh ? 'Shinkiro' : 'NEO-KINARA';
     const folder = sh ? 'work/cases/shinkiro/' : 'medias-wiki/projets/neo-kinara/';
     page(title, color);
@@ -103,14 +103,15 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
       gold,
     );
     if (sh) {
-      await image(folder + 'flotte.webp', m, 173, inner, 240);
+      await image(folder + 'atelier.webp', m, 173, 360, 240);
+      await image(folder + 'phase-company.webp', m + 366, 173, inner - 366, 240);
     } else {
       await image(folder + '03.webp', m, 173, inner * 0.53, 240);
       await image(folder + '05.webp', m + inner * 0.53 + 5, 173, inner * 0.47 - 5, 240);
     }
     text(
       sh
-        ? 'La flotte de Shinkiro. Illustration du portail UPgraders.'
+        ? 'L’atelier de Shinkiro. Du dessin d’une pièce à l’assemblage du robot, chaque décision engage l’équipe.'
         : 'Recherches de personnages. La ville de NEO-KINARA, entre magie ancestrale et néons.',
       m,
       422,
@@ -142,19 +143,19 @@ export async function opening({ doc, text, rule, root, contact, site, total, pro
     for (const [i, [heading, body]] of cols.entries()) {
       const x = m + i * 279;
       label(heading, x, 457, 254, gold);
-      if (text(body, x, 476, 254, 11.8, { color: paper, lineGap: 2.8 }) > 582)
+      if (text(body, x, 476, 254, 11.8, { color: paper, lineGap: 2.8 }) > (sh ? 566 : 582))
         throw Error('Texte trop long ' + slug);
     }
     if (sh) {
-      await image(folder + 'method.webp', m, 585, 189, 133);
-      await image('work/cases/la-barre/02.webp', m + 195, 585, inner - 195, 133, 'north');
+      await image(folder + 'bureau.webp', m, 568, inner - 222, 150, 'north');
+      await image(folder + 'mobile.webp', m + inner - 216, 568, 216, 150);
     } else {
       await image(folder + '06.webp', m, 585, 239, 133);
       await image(folder + '02.webp', m + 245, 585, inner - 245, 133);
     }
     text(
       sh
-        ? 'La méthode ADVE et le bureau de revue de La Barre.'
+        ? 'Le portail sur ordinateur et sur mobile. Mises en situation à partir des captures d’écran.'
         : 'Concept d’interface et référence de travail pour la narration, le modèle Save the Cat.',
       m,
       728,
